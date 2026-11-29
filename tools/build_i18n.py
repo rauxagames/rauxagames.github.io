@@ -76,6 +76,12 @@ def page_url(page, lang):
     return SITE + PAGES[page]["base"] + (lang + "/" if lang else "")
 
 
+def canon_url(page, lang):
+    """Adreça canònica: la pàgina de ROOT_LANG (/en/) té el mateix contingut que la de sense idioma, així que la
+    canònica de totes dues és la de sense idioma (si no, Google les marca com a duplicades i tria ell)."""
+    return page_url(page, None if lang == ROOT_LANG else lang)
+
+
 def prefix_of(page, fixed):
     return "../" * (PAGES[page]["base"].count("/") + (1 if fixed else 0))
 
@@ -166,7 +172,7 @@ def ld_graph(page, lang, url, title, desc):
 
 
 def seo_block(page, lang, fixed, d, prefix):
-    url = page_url(page, lang if fixed else None)
+    url = canon_url(page, lang if fixed else None)
     title, desc = d["title"], d["metaDesc"]
     img = SITE + PAGES[page]["og"]
     # icona d'iPhone i favicon: el logo de l'estudi a la portada, la icona de cada joc a la seva pàgina
@@ -178,7 +184,7 @@ def seo_block(page, lang, fixed, d, prefix):
     L.append('<meta name="description" content="%s">' % esc_a(desc))
     L.append('<link rel="canonical" href="%s">' % url)
     for l in LANGS:
-        L.append('<link rel="alternate" hreflang="%s" href="%s">' % (l, page_url(page, l)))
+        L.append('<link rel="alternate" hreflang="%s" href="%s">' % (l, canon_url(page, l)))
     L.append('<link rel="alternate" hreflang="x-default" href="%s">' % page_url(page, None))
     L.append('<link rel="icon" type="image/png" sizes="32x32" href="%s%s">' % (prefix, favicon))
     L.append('<link rel="apple-touch-icon" href="%s%s">' % (prefix, icon))
@@ -292,12 +298,12 @@ def sitemap():
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for page in PAGES:
-        for u in [None] + LANGS:
+        for u in [None] + [l for l in LANGS if l != ROOT_LANG]:   # /en/ no hi surt: la seva canònica és l'arrel
             out.append("  <url>")
             out.append("    <loc>%s</loc>" % page_url(page, u))
             out.append("    <lastmod>%s</lastmod>" % LASTMOD)
             for l in LANGS:
-                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, page_url(page, l)))
+                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, canon_url(page, l)))
             out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % page_url(page, None))
             out.append("  </url>")
     for p in ("privacy", "cattower/privacy/"):

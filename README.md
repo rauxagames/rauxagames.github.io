@@ -28,6 +28,9 @@ pàgines generades és `SITE` a `tools/build_i18n.py`. DNS a Northwest: quatre r
   l'HTML, el que indexa Google) i `sitemap.xml` (amb `hreflang`).
 - El bloc entre `<!-- SEO:BEGIN -->` i `<!-- SEO:END -->` (title, description, canonical, hreflang, Open Graph, Twitter,
   JSON-LD) i el de `<!-- LANGLINKS -->` del peu els escriu l'script: no s'editen a mà.
+- Les pàgines `/en/` tenen el mateix contingut que les de sense idioma, així que declaren com a canònica la de sense
+  idioma (`canon_url`), el `hreflang="en"` hi apunta i no surten al `sitemap.xml`. Si no, Google les marca com a
+  duplicades. Segueixen existint per a qui tria «English» al peu.
 - **Sempre que toquis una font de `src/`, torna a executar l'script abans del commit** (és idempotent). Canvia
   `LASTMOD` a l'script quan hi hagi canvis de contingut.
 - Enllaços que l'script i el JS omplen: `data-home-link` (portada), `data-game-link="joc"`, `data-play-link[="joc"]`
