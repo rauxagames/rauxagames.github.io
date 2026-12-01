@@ -28,7 +28,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://rauxagames.com/"
-LASTMOD = "2026-11-26"
+LASTMOD = "2026-12-01"
 ROOT_LANG = "en"   # contingut estàtic de les pàgines x-default (coincideix amb el que veu Googlebot amb JS)
 EMAIL = "rauxa.antdefender@gmail.com"
 
@@ -45,7 +45,7 @@ GAMES = {
     "antdefender": {"name": "AntDefender", "package": "com.rauxagames.antdefender",
                     "privacy": "privacy.html", "privacy_langs": ["ca", "en", "es"], "languages": LANGS},
     "cattower": {"name": "Cat Tower", "package": None,   # posar "com.rauxagames.cattower" quan sigui a Play
-                 "privacy": "cattower/privacy/", "privacy_langs": ["ca", "en", "es"],
+                 "privacy": "cattower/privacy/", "privacy_langs": LANGS,
                  "languages": ["ca"]},   # (el joc, de moment, només en català)
 }
 # Les pàgines: font, carpeta i imatge per compartir (1024 x 500)

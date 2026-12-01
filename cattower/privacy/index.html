@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privadesa — Cat Tower</title>
-<meta name="description" content="Política de privadesa del joc Cat Tower (Rauxa Games): quines dades es tracten, per què, amb qui es comparteixen i com exercir els teus drets. Català, English, Español.">
+<meta name="description" content="Política de privadesa del joc Cat Tower (Rauxa Games): quines dades es tracten, per què, amb qui es comparteixen i com exercir els teus drets. Català, English, Español, Français, Deutsch, Português, Русский, 日本語, 简体中文, हिन्दी, العربية.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://rauxagames.com/cattower/privacy/">
 <link rel="icon" type="image/png" sizes="32x32" href="../../img/rauxa-favicon-32.png">
@@ -95,6 +95,9 @@
   th { color: var(--muted); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
   footer { border-top: 1px solid var(--border); padding: 20px 0 32px; color: var(--muted); font-size: .9rem; }
   footer nav a { margin-right: 16px; }
+  [dir="rtl"] ul { padding-left: 0; padding-right: 22px; }
+  [dir="rtl"] .note { border-left: 0; border-right: 4px solid var(--accent); }
+  [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
 </style>
 <noscript><style>.lang-block { display: block; } .lang-block + .lang-block { margin-top: 48px; border-top: 3px double var(--border); padding-top: 24px; } .langbar { display: none; }</style></noscript>
 </head>
@@ -105,6 +108,14 @@
     <button type="button" data-lang="ca" lang="ca" aria-pressed="true">Català</button>
     <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
     <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
+    <button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button>
+    <button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button>
+    <button type="button" data-lang="pt" lang="pt" aria-pressed="false">Português</button>
+    <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+    <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="zh" lang="zh" aria-pressed="false">简体中文</button>
+    <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+    <button type="button" data-lang="ar" lang="ar" aria-pressed="false">العربية</button>
   </nav>
 </header>
 
@@ -381,6 +392,726 @@
   <p>Si cambiamos cómo tratamos los datos, actualizaremos esta página y la fecha de arriba. Cuando el cambio sea relevante, también lo indicaremos dentro del juego.</p>
 </section>
 
+<!-- ═══════════════════════════════ FRANÇAIS ═════════════════════════════ -->
+<section class="lang-block" id="fr" lang="fr" data-title="Politique de confidentialité — Cat Tower">
+  <h1>Politique de confidentialité de Cat Tower</h1>
+  <p class="updated">Dernière mise à jour : 13 novembre 2026</p>
+
+  <h2>1. Qui sommes-nous</h2>
+  <p><strong>Cat Tower</strong> est un jeu pour Android développé et publié par <strong>Rauxa Games</strong>, dont le siège est en Andorre. Rauxa Games est le responsable du traitement des données décrites dans cette politique.</p>
+  <ul>
+    <li>Contact : <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Identifiant de l'application sur Google Play : <code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. En bref</h2>
+  <ul>
+    <li>Pour jouer, pas besoin de créer un compte ni de nous donner ton nom, ton e-mail ou ton numéro de téléphone.</li>
+    <li>Le jeu est gratuit et ne propose aucun achat intégré. Il est financé par des publicités avec récompense : c'est toi qui choisis de les regarder ou non.</li>
+    <li>Ta progression (niveaux, cartes, pièces) est enregistrée uniquement sur ton téléphone.</li>
+    <li>Pour jouer en 1 contre 1 et apparaître au classement, nous utilisons un identifiant anonyme. Le classement affiche le pseudo, le pays (code à deux lettres) et les trophées.</li>
+    <li>Nous ne vendons de données à personne.</li>
+  </ul>
+
+  <h2>3. Quelles données nous traitons et pourquoi</h2>
+
+  <h3>3.1 Identifiant anonyme de joueur (Unity Authentication)</h3>
+  <p>Lorsque tu utilises le 1 contre 1 ou le classement, le jeu ouvre une session anonyme sur Unity Authentication, un service d'Unity Gaming Services. Unity attribue à l'appareil un <strong>identifiant de joueur aléatoire</strong> ; aucun compte, mot de passe, e-mail ni nom n'y est associé. Si tu effaces les données de l'application, l'appareil reçoit un nouvel identifiant.</p>
+
+  <h3>3.2 Progression du jeu (uniquement sur l'appareil)</h3>
+  <p>Les niveaux terminés, les cartes, les pièces, les chats et les maisons que tu possèdes, les missions et les préférences (musique, langue) sont enregistrés <strong>uniquement sur ton appareil</strong>. Nous n'en conservons aucune copie sur nos serveurs. Si tu désinstalles le jeu ou effaces ses données, cette progression est perdue.</p>
+
+  <h3>3.3 1 contre 1 entre amis et classé (Unity Lobby, Relay et Cloud Code)</h3>
+  <p>Pour jouer contre un autre téléphone, le jeu crée un salon avec un <strong>code</strong> (pour jouer avec un ami) ou en cherche un (classé), et la partie passe par les serveurs relais d'Unity. Pendant la partie, les coups et l'état de la partie sont échangés ; l'adversaire voit ton pseudo et le chat avec lequel tu joues. Pour établir la connexion, les serveurs d'Unity traitent l'adresse IP de l'appareil. Les données de la partie ne sont pas conservées une fois celle-ci terminée.</p>
+  <p>Ton appareil enregistre la liste des identifiants anonymes des joueurs avec qui tu as joué (les « amis »), qui sert à débloquer des maisons dans le jeu.</p>
+
+  <h3>3.4 Classement (Unity Leaderboards)</h3>
+  <p>En 1 contre 1 classé, tu gagnes ou perds des <strong>trophées</strong>, calculés par le serveur (Unity Cloud Code). Avec le score, le classement mondial et celui de ton pays affichent :</p>
+  <ul>
+    <li>Le <strong>pseudo</strong> : par défaut « Gat » suivi de quatre chiffres au hasard ; tu peux le modifier (de 2 à 16 caractères).</li>
+    <li>Le <strong>pays</strong>, sous forme de code ISO à deux lettres (par exemple « AD » ou « ES »). Il est déduit <strong>une seule fois</strong> des paramètres régionaux de l'appareil — ni de la position GPS ni de l'adresse IP — puis reste fixe. S'il ne peut pas être déterminé, « ZZ » est utilisé.</li>
+    <li>Les <strong>trophées</strong>.</li>
+  </ul>
+  <p>Ces informations sont <strong>visibles par les autres joueurs</strong> dans le jeu. Aucune donnée ne t'identifie personnellement, sauf ce que tu décides d'écrire dans ton pseudo : nous te recommandons de ne pas utiliser ton vrai nom.</p>
+
+  <h3>3.5 Publicités (Google AdMob)</h3>
+  <p>Le jeu affiche des <strong>publicités avec récompense</strong> de Google AdMob : tu décides de les regarder ou non en échange d'une récompense dans le jeu (un paquet de cartes ou des chats de renfort). Pour les diffuser, Google peut traiter l'<strong>identifiant publicitaire</strong> de l'appareil, l'adresse IP et des informations techniques sur l'appareil et l'application, conformément à sa propre politique de confidentialité.</p>
+  <p>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le <strong>formulaire de consentement de Google (UMP)</strong> s'affiche avant la première publicité ; tu peux y accepter ou refuser les publicités personnalisées. Tu peux modifier ton choix à tout moment depuis le jeu (« Comment jouer » → « Confidentialité des pubs »). Si tu refuses la personnalisation, tu continueras à voir des publicités, mais elles ne seront pas basées sur ton profil.</p>
+  <p>Plus d'informations : <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Règles de confidentialité de Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Comment Google utilise les informations des sites et applications qui utilisent ses services</a>.</p>
+
+  <h3>3.6 Inviter des amis</h3>
+  <p>Le bouton « Inviter un ami » ouvre le menu de partage du téléphone avec un message déjà rédigé ; c'est toi qui choisis l'application et le destinataire. Le jeu ne lit pas tes contacts.</p>
+  <p>Le jeu ne demande aucune autorisation système particulière : il n'accède ni à la position, ni aux contacts, ni à l'appareil photo, ni au micro, ni aux fichiers.</p>
+
+  <h2>4. Base juridique (RGPD)</h2>
+  <ul>
+    <li><strong>1 contre 1 et classement :</strong> exécution du service que tu nous demandes en jouant (art. 6.1.b du RGPD) et notre intérêt légitime à maintenir un jeu fonctionnel et équitable (art. 6.1.f).</li>
+    <li><strong>Publicités personnalisées :</strong> ton consentement (art. 6.1.a), que tu donnes ou retires dans le formulaire de Google.</li>
+    <li><strong>Publicités non personnalisées :</strong> intérêt légitime à financer un jeu gratuit.</li>
+  </ul>
+
+  <h2>5. Combien de temps nous conservons les données</h2>
+  <ul>
+    <li><strong>Classement (pseudo, pays et trophées) :</strong> tant que ton identifiant de joueur reste actif et que tu ne nous demandes pas de l'effacer.</li>
+    <li><strong>Parties en 1 contre 1 :</strong> elles ne sont pas conservées une fois terminées.</li>
+    <li><strong>Données publicitaires :</strong> selon les durées de conservation de Google.</li>
+  </ul>
+
+  <h2>6. Avec qui nous partageons les données</h2>
+  <p>Uniquement avec les prestataires qui font fonctionner le jeu, et seulement à cette fin :</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services : Authentication, Lobby, Relay, Leaderboards, Cloud Code) — identité anonyme, 1 contre 1, classement.</li>
+    <li><strong>Google</strong> (AdMob et UMP) — publicités et consentement.</li>
+  </ul>
+  <p><strong>Nous ne vendons pas de données</strong> et ne les cédons pas à des tiers à des fins de marketing. Nous ne divulguerions des informations que si une loi ou une autorité compétente nous y obligeait.</p>
+
+  <h2>7. Transferts internationaux</h2>
+  <p>Unity et Google peuvent traiter des données sur des serveurs situés hors de l'Union européenne (par exemple aux États-Unis) ; dans ce cas, ils s'appuient sur les <strong>clauses contractuelles types</strong> approuvées par la Commission européenne et sur les autres garanties prévues par le RGPD.</p>
+
+  <h2>8. Tes droits</h2>
+  <p>Tu as le droit d'accéder à tes données, de les rectifier, d'en demander l'effacement, de t'opposer au traitement ou de le limiter, et de les recevoir dans un format portable. Tu peux aussi introduire une réclamation auprès de l'<a href="https://www.apda.ad" rel="noopener" target="_blank">Agence andorrane de protection des données</a> ou de l'autorité de contrôle de ton pays.</p>
+  <div class="note">
+    <p>Pour les exercer, écris à <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> en indiquant le <strong>pseudo</strong> que tu utilises au classement. Sans cette référence, nous ne pouvons pas retrouver tes données, car nous n'avons aucun autre moyen de t'identifier. Nous répondrons dans un délai d'un mois.</p>
+  </div>
+  <p>Si tu désinstalles le jeu ou effaces ses données depuis les paramètres d'Android, toutes les données de l'appareil sont supprimées. Si tu veux que ta position au classement soit aussi supprimée, demande-le par e-mail et nous le ferons dans un délai d'un mois.</p>
+
+  <h2>9. Mineurs</h2>
+  <p>Cat Tower convient à tous les publics. Nous ne demandons pas l'âge et ne collectons pas de données permettant d'identifier des mineurs, et le jeu ne propose aucun achat. Les publicités sont diffusées via Google AdMob dans le respect de ses règles de contenu. Si tu es parent ou tuteur et que tu penses qu'un mineur nous a fourni des données personnelles (par exemple dans son pseudo), écris-nous et nous les supprimerons.</p>
+
+  <h2>10. Modifications de cette politique</h2>
+  <p>Si nous changeons la façon dont nous traitons les données, nous mettrons à jour cette page et la date indiquée en haut. Si le changement est important, nous le signalerons aussi dans le jeu.</p>
+</section>
+
+<!-- ═══════════════════════════════ DEUTSCH ══════════════════════════════ -->
+<section class="lang-block" id="de" lang="de" data-title="Datenschutzerklärung — Cat Tower">
+  <h1>Datenschutzerklärung von Cat Tower</h1>
+  <p class="updated">Letzte Aktualisierung: 13. November 2026</p>
+
+  <h2>1. Wer wir sind</h2>
+  <p><strong>Cat Tower</strong> ist ein Android-Spiel, das von <strong>Rauxa Games</strong> mit Sitz in Andorra entwickelt und veröffentlicht wird. Rauxa Games ist der Verantwortliche für die Verarbeitung der in dieser Erklärung beschriebenen Daten.</p>
+  <ul>
+    <li>Kontakt: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>App-ID bei Google Play: <code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. Kurz gesagt</h2>
+  <ul>
+    <li>Zum Spielen brauchst du kein Konto, und wir fragen weder nach deinem Namen noch nach deiner E-Mail-Adresse oder Telefonnummer.</li>
+    <li>Das Spiel ist kostenlos und hat keine In-App-Käufe. Es finanziert sich durch Werbung mit Belohnung: Du entscheidest, ob du sie ansiehst.</li>
+    <li>Dein Fortschritt (Level, Karten, Münzen) wird nur auf deinem Handy gespeichert.</li>
+    <li>Für 1 gegen 1 und die Rangliste verwenden wir eine anonyme Kennung. In der Rangliste sind der Spitzname, das Land (Zwei-Buchstaben-Code) und die Pokale zu sehen.</li>
+    <li>Wir verkaufen keine Daten an Dritte.</li>
+  </ul>
+
+  <h2>3. Welche Daten wir verarbeiten und warum</h2>
+
+  <h3>3.1 Anonyme Spielerkennung (Unity Authentication)</h3>
+  <p>Wenn du 1 gegen 1 oder die Rangliste nutzt, startet das Spiel eine anonyme Sitzung bei Unity Authentication, einem Dienst der Unity Gaming Services. Unity weist dem Gerät eine <strong>zufällige Spielerkennung</strong> zu; damit sind weder Konto, Passwort, E-Mail-Adresse noch Name verknüpft. Wenn du die App-Daten löschst, erhält das Gerät eine neue Kennung.</p>
+
+  <h3>3.2 Spielfortschritt (nur auf dem Gerät)</h3>
+  <p>Abgeschlossene Level, Karten, Münzen, deine Katzen und Häuser, Missionen und Einstellungen (Musik, Sprache) werden <strong>nur auf deinem Gerät</strong> gespeichert. Wir bewahren keine Kopie auf unseren Servern auf. Wenn du das Spiel deinstallierst oder seine Daten löschst, geht dieser Fortschritt verloren.</p>
+
+  <h3>3.3 1 gegen 1 mit Freunden und gewertet (Unity Lobby, Relay und Cloud Code)</h3>
+  <p>Um gegen ein anderes Handy zu spielen, erstellt das Spiel einen Raum mit einem <strong>Code</strong> (für das Spiel mit einem Freund) oder sucht einen (gewertet), und die Partie läuft über die Relay-Server von Unity. Während der Partie werden die Spielzüge und der Spielstand ausgetauscht; dein Gegner sieht deinen Spitznamen und die Katze, mit der du spielst. Um die Verbindung herzustellen, verarbeiten die Server von Unity die IP-Adresse des Geräts. Die Daten der Partie werden nach ihrem Ende nicht aufbewahrt.</p>
+  <p>Auf deinem Gerät wird die Liste der anonymen Kennungen der Spieler gespeichert, mit denen du gespielt hast (die „Freunde“); sie dient dazu, im Spiel Häuser freizuschalten.</p>
+
+  <h3>3.4 Rangliste (Unity Leaderboards)</h3>
+  <p>Im gewerteten 1 gegen 1 gewinnst oder verlierst du <strong>Pokale</strong>, die der Server berechnet (Unity Cloud Code). Zusammen mit der Punktzahl werden in der weltweiten Rangliste und in der deines Landes angezeigt:</p>
+  <ul>
+    <li>Der <strong>Spitzname</strong>: standardmäßig „Gat“ und vier zufällige Ziffern; du kannst ihn ändern (2 bis 16 Zeichen).</li>
+    <li>Das <strong>Land</strong> als ISO-Code mit zwei Buchstaben (zum Beispiel „AD“ oder „ES“). Es wird <strong>ein einziges Mal</strong> aus den Regionaleinstellungen des Geräts abgeleitet — nicht aus dem GPS-Standort oder der IP-Adresse — und bleibt danach unverändert. Lässt es sich nicht bestimmen, wird „ZZ“ verwendet.</li>
+    <li>Die <strong>Pokale</strong>.</li>
+  </ul>
+  <p>Diese Angaben sind für die <strong>anderen Spieler</strong> im Spiel <strong>sichtbar</strong>. Sie enthalten nichts, was dich persönlich identifiziert, außer dem, was du selbst als Spitznamen eingibst: Wir empfehlen, nicht deinen echten Namen zu verwenden.</p>
+
+  <h3>3.5 Werbung (Google AdMob)</h3>
+  <p>Das Spiel zeigt <strong>Werbung mit Belohnung</strong> von Google AdMob: Du entscheidest, ob du sie im Tausch gegen eine Belohnung im Spiel ansiehst (ein Kartenpaket oder Verstärkungskatzen). Um sie auszuliefern, kann Google die <strong>Werbe-ID</strong> des Geräts, die IP-Adresse sowie technische Informationen über Gerät und App gemäß seiner eigenen Datenschutzerklärung verarbeiten.</p>
+  <p>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz erscheint vor der ersten Anzeige das <strong>Einwilligungsformular von Google (UMP)</strong>, in dem du personalisierte Werbung annehmen oder ablehnen kannst. Du kannst deine Entscheidung jederzeit im Spiel ändern („So geht's“ → „Werbe-Datenschutz“). Wenn du die Personalisierung ablehnst, siehst du weiterhin Werbung, aber nicht auf Grundlage deines Profils.</p>
+  <p>Weitere Informationen: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Datenschutzerklärung von Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Wie Google Informationen von Websites und Apps verwendet, die seine Dienste nutzen</a>.</p>
+
+  <h3>3.6 Freunde einladen</h3>
+  <p>Die Schaltfläche „Freund einladen“ öffnet das Teilen-Menü des Handys mit einer vorgefertigten Nachricht; du wählst die App und den Empfänger selbst aus. Das Spiel liest deine Kontakte nicht.</p>
+  <p>Das Spiel verlangt keine besonderen Systemberechtigungen: Es greift weder auf Standort, Kontakte, Kamera, Mikrofon noch auf Dateien zu.</p>
+
+  <h2>4. Rechtsgrundlage (DSGVO)</h2>
+  <ul>
+    <li><strong>1 gegen 1 und Rangliste:</strong> Erbringung des Dienstes, den du durch das Spielen anforderst (Art. 6 Abs. 1 lit. b DSGVO), und unser berechtigtes Interesse an einem funktionierenden und fairen Spiel (Art. 6 Abs. 1 lit. f).</li>
+    <li><strong>Personalisierte Werbung:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a), die du im Formular von Google erteilst oder widerrufst.</li>
+    <li><strong>Nicht personalisierte Werbung:</strong> berechtigtes Interesse an der Finanzierung eines kostenlosen Spiels.</li>
+  </ul>
+
+  <h2>5. Wie lange wir die Daten aufbewahren</h2>
+  <ul>
+    <li><strong>Rangliste (Spitzname, Land und Pokale):</strong> solange deine Spielerkennung aktiv ist und du uns nicht um Löschung bittest.</li>
+    <li><strong>1-gegen-1-Partien:</strong> werden nach ihrem Ende nicht aufbewahrt.</li>
+    <li><strong>Werbedaten:</strong> gemäß den Aufbewahrungsfristen von Google.</li>
+  </ul>
+
+  <h2>6. Mit wem wir Daten teilen</h2>
+  <p>Nur mit den Anbietern, die das Spiel betreiben, und ausschließlich zu diesem Zweck:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Lobby, Relay, Leaderboards, Cloud Code) — anonyme Identität, 1 gegen 1, Rangliste.</li>
+    <li><strong>Google</strong> (AdMob und UMP) — Werbung und Einwilligung.</li>
+  </ul>
+  <p><strong>Wir verkaufen keine Daten</strong> und geben sie nicht zu Marketingzwecken an Dritte weiter. Wir würden Informationen nur offenlegen, wenn uns ein Gesetz oder eine zuständige Behörde dazu verpflichtet.</p>
+
+  <h2>7. Internationale Übermittlungen</h2>
+  <p>Unity und Google können Daten auf Servern außerhalb der Europäischen Union verarbeiten (zum Beispiel in den USA); in diesen Fällen stützen sie sich auf die von der Europäischen Kommission genehmigten <strong>Standardvertragsklauseln</strong> und die weiteren in der DSGVO vorgesehenen Garantien.</p>
+
+  <h2>8. Deine Rechte</h2>
+  <p>Du hast das Recht auf Auskunft über deine Daten, auf Berichtigung und Löschung, auf Widerspruch gegen die Verarbeitung oder deren Einschränkung sowie darauf, die Daten in einem übertragbaren Format zu erhalten. Du kannst außerdem Beschwerde bei der <a href="https://www.apda.ad" rel="noopener" target="_blank">andorranischen Datenschutzbehörde</a> oder bei der Aufsichtsbehörde deines Landes einlegen.</p>
+  <div class="note">
+    <p>Um sie auszuüben, schreibe an <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> und nenne den <strong>Spitznamen</strong>, den du in der Rangliste verwendest. Ohne diese Angabe können wir deine Daten nicht finden, weil wir keine andere Möglichkeit haben, dich zu identifizieren. Wir antworten innerhalb eines Monats.</p>
+  </div>
+  <p>Wenn du das Spiel deinstallierst oder seine Daten in den Android-Einstellungen löschst, werden alle Daten auf dem Gerät entfernt. Wenn auch dein Eintrag in der Rangliste gelöscht werden soll, bitte uns per E-Mail darum; wir erledigen das innerhalb eines Monats.</p>
+
+  <h2>9. Minderjährige</h2>
+  <p>Cat Tower ist für alle Altersgruppen geeignet. Wir fragen nicht nach dem Alter und erheben keine Daten, um Minderjährige zu identifizieren, und das Spiel hat keine Käufe. Werbung wird über Google AdMob unter Einhaltung der dortigen Inhaltsrichtlinien angezeigt. Wenn du Elternteil oder Vormund bist und glaubst, dass ein Kind uns personenbezogene Daten mitgeteilt hat (zum Beispiel im Spitznamen), schreibe uns, und wir löschen sie.</p>
+
+  <h2>10. Änderungen dieser Erklärung</h2>
+  <p>Wenn wir die Art der Datenverarbeitung ändern, aktualisieren wir diese Seite und das Datum oben. Bei wesentlichen Änderungen weisen wir auch im Spiel darauf hin.</p>
+</section>
+
+<!-- ═══════════════════════════════ PORTUGUÊS ════════════════════════════ -->
+<section class="lang-block" id="pt" lang="pt" data-title="Política de privacidade — Cat Tower">
+  <h1>Política de privacidade do Cat Tower</h1>
+  <p class="updated">Última atualização: 13 de novembro de 2026</p>
+
+  <h2>1. Quem somos</h2>
+  <p><strong>Cat Tower</strong> é um jogo para Android desenvolvido e publicado pela <strong>Rauxa Games</strong>, com sede em Andorra. A Rauxa Games é a responsável pelo tratamento dos dados descritos nesta política.</p>
+  <ul>
+    <li>Contato: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Identificador do aplicativo no Google Play: <code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. Em poucas palavras</h2>
+  <ul>
+    <li>Para jogar não é preciso criar conta nem nos dar seu nome, e-mail ou telefone.</li>
+    <li>O jogo é gratuito e não tem compras no aplicativo. É financiado por anúncios com recompensa: você escolhe se quer assistir.</li>
+    <li>Seu progresso (níveis, cartas, moedas) fica salvo apenas no seu celular.</li>
+    <li>Para jogar 1 contra 1 e aparecer na classificação, usamos um identificador anônimo. Na classificação aparecem o apelido, o país (código de duas letras) e os troféus.</li>
+    <li>Não vendemos dados a ninguém.</li>
+  </ul>
+
+  <h2>3. Quais dados tratamos e por quê</h2>
+
+  <h3>3.1 Identificador anônimo de jogador (Unity Authentication)</h3>
+  <p>Quando você usa o 1 contra 1 ou a classificação, o jogo inicia uma sessão anônima no Unity Authentication, um serviço do Unity Gaming Services. A Unity atribui ao dispositivo um <strong>código de jogador aleatório</strong>; não há conta, senha, e-mail nem nome associados. Se você apagar os dados do aplicativo, o dispositivo recebe um código novo.</p>
+
+  <h3>3.2 Progresso do jogo (apenas no dispositivo)</h3>
+  <p>Os níveis concluídos, as cartas, as moedas, os gatos e as casas que você tem, as missões e as preferências (música, idioma) ficam salvos <strong>apenas no seu dispositivo</strong>. Não guardamos nenhuma cópia em nossos servidores. Se você desinstalar o jogo ou apagar os dados dele, esse progresso se perde.</p>
+
+  <h3>3.3 1 contra 1 com amigos e competitivo (Unity Lobby, Relay e Cloud Code)</h3>
+  <p>Para jogar contra outro celular, o jogo cria uma sala com um <strong>código</strong> (para jogar com um amigo) ou procura uma (competitivo), e a partida passa pelos servidores de retransmissão da Unity. Durante a partida são trocadas as jogadas e o estado da partida; o adversário vê seu apelido e o gato com que você joga. Para estabelecer a conexão, os servidores da Unity tratam o endereço IP do dispositivo. Os dados da partida não são guardados depois que ela termina.</p>
+  <p>No seu dispositivo fica salva a lista de identificadores anônimos dos jogadores com quem você jogou (os «amigos»), que serve para desbloquear casas no jogo.</p>
+
+  <h3>3.4 Classificação (Unity Leaderboards)</h3>
+  <p>No 1 contra 1 competitivo você ganha ou perde <strong>troféus</strong>, calculados pelo servidor (Unity Cloud Code). Junto com a pontuação, na classificação mundial e na do seu país são publicados:</p>
+  <ul>
+    <li>O <strong>apelido</strong>: por padrão «Gat» e quatro algarismos aleatórios; você pode alterá-lo (de 2 a 16 caracteres).</li>
+    <li>O <strong>país</strong>, como código ISO de duas letras (por exemplo «AD» ou «ES»). Ele é deduzido <strong>uma única vez</strong> das configurações regionais do dispositivo — não da localização por GPS nem do endereço IP — e depois fica fixo. Se não for possível determiná-lo, usa-se «ZZ».</li>
+    <li>Os <strong>troféus</strong>.</li>
+  </ul>
+  <p>Essas informações são <strong>visíveis para os outros jogadores</strong> dentro do jogo. Não aparece nenhum dado que identifique você pessoalmente, exceto o que decidir escrever no apelido: recomendamos não usar seu nome verdadeiro.</p>
+
+  <h3>3.5 Anúncios (Google AdMob)</h3>
+  <p>O jogo exibe <strong>anúncios com recompensa</strong> do Google AdMob: você decide se assiste em troca de uma recompensa dentro do jogo (um pacote de cartas ou gatos de reforço). Para exibi-los, o Google pode tratar o <strong>identificador de publicidade</strong> do dispositivo, o endereço IP e informações técnicas do dispositivo e do aplicativo, de acordo com a sua própria política de privacidade.</p>
+  <p>No Espaço Econômico Europeu, no Reino Unido e na Suíça, antes do primeiro anúncio aparece o <strong>formulário de consentimento do Google (UMP)</strong>, onde você pode aceitar ou recusar os anúncios personalizados. Você pode mudar sua decisão a qualquer momento dentro do jogo («Como jogar» → «Privacidade dos anúncios»). Se recusar a personalização, continuará vendo anúncios, mas não baseados no seu perfil.</p>
+  <p>Mais informações: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Política de Privacidade do Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Como o Google usa as informações de sites ou aplicativos que utilizam seus serviços</a>.</p>
+
+  <h3>3.6 Convidar amigos</h3>
+  <p>O botão «Convide um amigo» abre o menu de compartilhamento do celular com uma mensagem já escrita; é você quem escolhe o aplicativo e para quem enviar. O jogo não lê seus contatos.</p>
+  <p>O jogo não pede nenhuma permissão especial do sistema: não acessa a localização, os contatos, a câmera, o microfone nem os arquivos.</p>
+
+  <h2>4. Base jurídica (RGPD)</h2>
+  <ul>
+    <li><strong>1 contra 1 e classificação:</strong> execução do serviço que você nos pede ao jogar (art. 6.º, n.º 1, alínea b), do RGPD, o Regulamento Geral sobre a Proteção de Dados da UE) e nosso interesse legítimo em manter o jogo funcional e justo (art. 6.º, n.º 1, alínea f)).</li>
+    <li><strong>Anúncios personalizados:</strong> seu consentimento (art. 6.º, n.º 1, alínea a)), que você dá ou retira no formulário do Google.</li>
+    <li><strong>Anúncios não personalizados:</strong> interesse legítimo em financiar um jogo gratuito.</li>
+  </ul>
+
+  <h2>5. Por quanto tempo conservamos os dados</h2>
+  <ul>
+    <li><strong>Classificação (apelido, país e troféus):</strong> enquanto seu código de jogador continuar ativo e você não nos pedir que o apaguemos.</li>
+    <li><strong>Partidas de 1 contra 1:</strong> não são conservadas depois de terminadas.</li>
+    <li><strong>Dados de anúncios:</strong> de acordo com os prazos do Google.</li>
+  </ul>
+
+  <h2>6. Com quem compartilhamos os dados</h2>
+  <p>Apenas com os fornecedores que fazem o jogo funcionar, e unicamente para essa finalidade:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Lobby, Relay, Leaderboards, Cloud Code) — identidade anônima, 1 contra 1, classificação.</li>
+    <li><strong>Google</strong> (AdMob e UMP) — anúncios e consentimento.</li>
+  </ul>
+  <p><strong>Não vendemos dados</strong> nem os cedemos a terceiros para fins de marketing. Só revelaríamos informações se uma lei ou uma autoridade competente nos obrigasse.</p>
+
+  <h2>7. Transferências internacionais</h2>
+  <p>A Unity e o Google podem tratar dados em servidores fora da União Europeia (por exemplo, nos Estados Unidos); nesses casos, baseiam-se nas <strong>cláusulas contratuais-tipo</strong> aprovadas pela Comissão Europeia e nas demais garantias previstas no RGPD.</p>
+
+  <h2>8. Seus direitos</h2>
+  <p>Você tem o direito de acessar seus dados, retificá-los, pedir que sejam apagados, opor-se ao tratamento ou limitá-lo, e de recebê-los em um formato portátil. Também pode apresentar uma reclamação à <a href="https://www.apda.ad" rel="noopener" target="_blank">Agência Andorrana de Proteção de Dados</a> ou à autoridade de controle do seu país.</p>
+  <div class="note">
+    <p>Para exercê-los, escreva para <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> indicando o <strong>apelido</strong> que você usa na classificação. Sem essa referência não conseguimos localizar seus dados, porque não temos outra forma de identificar você. Responderemos no prazo de um mês.</p>
+  </div>
+  <p>Se você desinstalar o jogo ou apagar os dados dele nas configurações do Android, todos os dados do dispositivo são eliminados. Se quiser que sua posição na classificação também seja eliminada, peça por e-mail e faremos isso no prazo de um mês.</p>
+
+  <h2>9. Menores</h2>
+  <p>Cat Tower é adequado para todos os públicos. Não pedimos a idade nem coletamos dados para identificar menores, e o jogo não tem compras. Os anúncios são exibidos por meio do Google AdMob, respeitando suas políticas de conteúdo. Se você é pai, mãe ou responsável e acredita que um menor nos forneceu dados pessoais (por exemplo, no apelido), escreva para nós e os eliminaremos.</p>
+
+  <h2>10. Alterações desta política</h2>
+  <p>Se mudarmos a forma como tratamos os dados, atualizaremos esta página e a data indicada acima. Quando a mudança for relevante, também avisaremos dentro do jogo.</p>
+</section>
+
+<!-- ═══════════════════════════════ РУССКИЙ ══════════════════════════════ -->
+<section class="lang-block" id="ru" lang="ru" data-title="Политика конфиденциальности — Cat Tower">
+  <h1>Политика конфиденциальности Cat Tower</h1>
+  <p class="updated">Последнее обновление: 13 ноября 2026 г.</p>
+
+  <h2>1. Кто мы</h2>
+  <p><strong>Cat Tower</strong> — игра для Android, которую разрабатывает и публикует студия <strong>Rauxa Games</strong>, находящаяся в Андорре. Rauxa Games является оператором (контролёром) данных, описанных в этой политике.</p>
+  <ul>
+    <li>Контакт: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Идентификатор приложения в Google Play: <code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. Коротко</h2>
+  <ul>
+    <li>Чтобы играть, не нужно создавать аккаунт и сообщать нам имя, адрес электронной почты или номер телефона.</li>
+    <li>Игра бесплатная, покупок в приложении нет. Она существует за счёт рекламы с вознаграждением: смотреть её или нет, решаешь ты.</li>
+    <li>Твой прогресс (уровни, карты, монеты) хранится только на твоём телефоне.</li>
+    <li>Для игры 1 на 1 и участия в рейтинге мы используем анонимный идентификатор. В рейтинге видны ник, страна (двухбуквенный код) и кубки.</li>
+    <li>Мы никому не продаём данные.</li>
+  </ul>
+
+  <h2>3. Какие данные мы обрабатываем и зачем</h2>
+
+  <h3>3.1 Анонимный идентификатор игрока (Unity Authentication)</h3>
+  <p>Когда ты играешь 1 на 1 или открываешь рейтинг, игра начинает анонимный сеанс в Unity Authentication — сервисе Unity Gaming Services. Unity присваивает устройству <strong>случайный идентификатор игрока</strong>; с ним не связаны ни аккаунт, ни пароль, ни почта, ни имя. Если стереть данные приложения, устройство получит новый идентификатор.</p>
+
+  <h3>3.2 Игровой прогресс (только на устройстве)</h3>
+  <p>Пройденные уровни, карты, монеты, твои коты и дома, задания и настройки (музыка, язык) хранятся <strong>только на твоём устройстве</strong>. Копий на наших серверах мы не храним. Если удалить игру или стереть её данные, этот прогресс будет потерян.</p>
+
+  <h3>3.3 1 на 1 с друзьями и рейтинговый режим (Unity Lobby, Relay и Cloud Code)</h3>
+  <p>Чтобы сыграть против другого телефона, игра создаёт комнату с <strong>кодом</strong> (для игры с другом) или ищет комнату (рейтинговый режим), а матч идёт через ретрансляционные серверы Unity. Во время матча передаются ходы и состояние матча; соперник видит твой ник и кота, которым ты играешь. Для установления соединения серверы Unity обрабатывают IP-адрес устройства. После окончания матча его данные не сохраняются.</p>
+  <p>На твоём устройстве хранится список анонимных идентификаторов игроков, с которыми ты играл («друзья»); он нужен, чтобы открывать дома в игре.</p>
+
+  <h3>3.4 Рейтинг (Unity Leaderboards)</h3>
+  <p>В рейтинговом режиме 1 на 1 ты получаешь или теряешь <strong>кубки</strong>, которые подсчитывает сервер (Unity Cloud Code). Вместе с результатом в мировом рейтинге и в рейтинге твоей страны публикуются:</p>
+  <ul>
+    <li><strong>Ник</strong>: по умолчанию «Gat» и четыре случайные цифры; его можно изменить (от 2 до 16 символов).</li>
+    <li><strong>Страна</strong> в виде двухбуквенного кода ISO (например, «AD» или «ES»). Она определяется <strong>один раз</strong> по региональным настройкам устройства — не по GPS и не по IP-адресу — и после этого не меняется. Если определить её не удаётся, используется «ZZ».</li>
+    <li><strong>Кубки</strong>.</li>
+  </ul>
+  <p>Эти сведения <strong>видны другим игрокам</strong> в игре. В них нет ничего, что идентифицирует тебя лично, кроме того, что ты сам напишешь в нике: советуем не использовать настоящее имя.</p>
+
+  <h3>3.5 Реклама (Google AdMob)</h3>
+  <p>В игре показывается <strong>реклама с вознаграждением</strong> от Google AdMob: ты сам решаешь, смотреть ли её в обмен на награду в игре (набор карт или котов подкрепления). Для показа рекламы Google может обрабатывать <strong>рекламный идентификатор</strong> устройства, IP-адрес и технические сведения об устройстве и приложении в соответствии со своей политикой конфиденциальности.</p>
+  <p>В Европейской экономической зоне, Великобритании и Швейцарии перед первым объявлением появляется <strong>форма согласия Google (UMP)</strong>, где можно принять персонализированную рекламу или отказаться от неё. Изменить решение можно в любой момент в игре («Как играть» → «Реклама и данные»). Если отказаться от персонализации, реклама всё равно будет показываться, но не на основе твоего профиля.</p>
+  <p>Подробнее: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Политика конфиденциальности Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Как Google использует информацию с сайтов и из приложений, работающих с его сервисами</a>.</p>
+
+  <h3>3.6 Приглашение друзей</h3>
+  <p>Кнопка «Пригласить друга» открывает системное меню «Поделиться» с готовым сообщением; приложение и получателя выбираешь ты. Игра не читает твои контакты.</p>
+  <p>Игра не запрашивает никаких особых системных разрешений: у неё нет доступа к местоположению, контактам, камере, микрофону и файлам.</p>
+
+  <h2>4. Правовое основание (GDPR)</h2>
+  <ul>
+    <li><strong>1 на 1 и рейтинг:</strong> оказание услуги, которую ты запрашиваешь, когда играешь (ст. 6(1)(b) Общего регламента ЕС по защите данных, GDPR), и наш законный интерес в том, чтобы игра работала и была честной (ст. 6(1)(f)).</li>
+    <li><strong>Персонализированная реклама:</strong> твоё согласие (ст. 6(1)(a)), которое ты даёшь или отзываешь в форме Google.</li>
+    <li><strong>Неперсонализированная реклама:</strong> законный интерес в финансировании бесплатной игры.</li>
+  </ul>
+
+  <h2>5. Как долго мы храним данные</h2>
+  <ul>
+    <li><strong>Рейтинг (ник, страна и кубки):</strong> пока твой идентификатор игрока активен и пока ты не попросишь нас удалить данные.</li>
+    <li><strong>Матчи 1 на 1:</strong> после окончания не сохраняются.</li>
+    <li><strong>Рекламные данные:</strong> в соответствии со сроками хранения Google.</li>
+  </ul>
+
+  <h2>6. Кому мы передаём данные</h2>
+  <p>Только поставщикам, которые обеспечивают работу игры, и исключительно для этой цели:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Lobby, Relay, Leaderboards, Cloud Code) — анонимная идентификация, 1 на 1, рейтинг.</li>
+    <li><strong>Google</strong> (AdMob и UMP) — реклама и согласие.</li>
+  </ul>
+  <p><strong>Мы не продаём данные</strong> и не передаём их третьим лицам в маркетинговых целях. Мы раскрыли бы информацию только в том случае, если бы этого потребовал закон или компетентный орган.</p>
+
+  <h2>7. Международная передача данных</h2>
+  <p>Unity и Google могут обрабатывать данные на серверах за пределами Европейского союза (например, в США); в этих случаях они опираются на <strong>стандартные договорные условия</strong>, утверждённые Европейской комиссией, и на другие гарантии, предусмотренные GDPR.</p>
+
+  <h2>8. Твои права</h2>
+  <p>Ты имеешь право получить доступ к своим данным, исправить их, потребовать их удаления, возразить против обработки или ограничить её, а также получить данные в переносимом формате. Кроме того, ты можешь подать жалобу в <a href="https://www.apda.ad" rel="noopener" target="_blank">Агентство по защите данных Андорры</a> или в надзорный орган своей страны.</p>
+  <div class="note">
+    <p>Чтобы воспользоваться этими правами, напиши на <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> и укажи <strong>ник</strong>, под которым ты участвуешь в рейтинге. Без него мы не сможем найти твои данные, потому что у нас нет другого способа тебя идентифицировать. Мы ответим в течение одного месяца.</p>
+  </div>
+  <p>Если удалить игру или стереть её данные в настройках Android, все данные на устройстве будут удалены. Если ты хочешь, чтобы твоя позиция в рейтинге тоже была удалена, напиши нам по почте, и мы сделаем это в течение одного месяца.</p>
+
+  <h2>9. Несовершеннолетние</h2>
+  <p>Cat Tower подходит для любого возраста. Мы не спрашиваем возраст и не собираем данные, позволяющие идентифицировать несовершеннолетних, а в игре нет покупок. Реклама показывается через Google AdMob с соблюдением его правил в отношении контента. Если ты родитель или опекун и считаешь, что ребёнок сообщил нам персональные данные (например, в нике), напиши нам, и мы их удалим.</p>
+
+  <h2>10. Изменения этой политики</h2>
+  <p>Если мы изменим порядок обработки данных, мы обновим эту страницу и дату вверху. О существенных изменениях мы также сообщим в игре.</p>
+</section>
+
+<!-- ═══════════════════════════════ 日本語 ════════════════════════════════ -->
+<section class="lang-block" id="ja" lang="ja" data-title="プライバシーポリシー — Cat Tower">
+  <h1>Cat Tower プライバシーポリシー</h1>
+  <p class="updated">最終更新日:2026年11月13日</p>
+
+  <h2>1. 運営者について</h2>
+  <p><strong>Cat Tower</strong> は、アンドラに拠点を置く <strong>Rauxa Games</strong> が開発・配信する Android 向けゲームです。本ポリシーに記載するデータの管理者は Rauxa Games です。</p>
+  <ul>
+    <li>お問い合わせ:<a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Google Play のアプリ ID:<code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. かんたんに言うと</h2>
+  <ul>
+    <li>遊ぶためにアカウントを作る必要はなく、名前・メールアドレス・電話番号をお聞きすることもありません。</li>
+    <li>ゲームは無料で、アプリ内課金はありません。リワード広告で運営しており、見るかどうかはあなたが選べます。</li>
+    <li>進行状況(レベル、カード、コイン)は、お使いのスマートフォンにのみ保存されます。</li>
+    <li>1対1で遊んだりランキングに載ったりするために、匿名の識別子を使用します。ランキングにはニックネーム、国(2文字のコード)、トロフィーが表示されます。</li>
+    <li>データを誰かに販売することはありません。</li>
+  </ul>
+
+  <h2>3. 取り扱うデータとその目的</h2>
+
+  <h3>3.1 匿名のプレイヤー ID(Unity Authentication)</h3>
+  <p>1対1やランキングを利用すると、ゲームは Unity Gaming Services のサービスである Unity Authentication に匿名でサインインします。Unity は端末に<strong>ランダムなプレイヤー ID</strong> を割り当てます。この ID にアカウント、パスワード、メールアドレス、名前は紐づいていません。アプリのデータを消去すると、端末には新しい ID が割り当てられます。</p>
+
+  <h3>3.2 ゲームの進行状況(端末内のみ)</h3>
+  <p>クリアしたレベル、カード、コイン、持っているねことおうち、ミッション、設定(音楽、言語)は、<strong>お使いの端末にのみ</strong>保存されます。当方のサーバーにコピーは保存しません。ゲームをアンインストールするかデータを消去すると、この進行状況は失われます。</p>
+
+  <h3>3.3 友だちとの1対1とランク戦(Unity Lobby、Relay、Cloud Code)</h3>
+  <p>ほかのスマートフォンと対戦するために、ゲームは<strong>コード</strong>付きのルームを作成するか(友だちと遊ぶ場合)、ルームを探します(ランク戦)。対戦は Unity の中継サーバーを経由して行われます。対戦中は操作と対戦の状態がやり取りされ、相手にはあなたのニックネームと使っているねこが表示されます。接続を確立するために、Unity のサーバーは端末の IP アドレスを処理します。対戦データは、対戦終了後には保存されません。</p>
+  <p>端末には、一緒に遊んだプレイヤー(「友だち」)の匿名 ID の一覧が保存されます。これはゲーム内でおうちを解放するために使われます。</p>
+
+  <h3>3.4 ランキング(Unity Leaderboards)</h3>
+  <p>ランク戦の1対1では<strong>トロフィー</strong>が増減し、サーバー(Unity Cloud Code)が計算します。世界ランキングとあなたの国のランキングには、スコアとともに次の情報が公開されます。</p>
+  <ul>
+    <li><strong>ニックネーム</strong>:初期設定は「Gat」とランダムな4桁の数字で、変更できます(2〜16文字)。</li>
+    <li><strong>国</strong>:2文字の ISO コード(例:「AD」「ES」)。端末の地域設定から<strong>一度だけ</strong>判定され(GPS の位置情報や IP アドレスは使いません)、その後は固定されます。判定できない場合は「ZZ」になります。</li>
+    <li><strong>トロフィー</strong>。</li>
+  </ul>
+  <p>これらの情報は、ゲーム内で<strong>ほかのプレイヤーに表示されます</strong>。ニックネームにご自身で入力した内容を除き、個人を特定できる情報は含まれません。本名は使わないことをおすすめします。</p>
+
+  <h3>3.5 広告(Google AdMob)</h3>
+  <p>ゲームでは Google AdMob の<strong>リワード広告</strong>を表示します。ゲーム内の報酬(カードパックや応援のねこ)と引き換えに見るかどうかは、あなたが決められます。広告を配信するために、Google は自社のプライバシーポリシーに従って、端末の<strong>広告 ID</strong>、IP アドレス、端末とアプリに関する技術情報を処理することがあります。</p>
+  <p>欧州経済領域、英国、スイスでは、最初の広告の前に <strong>Google の同意フォーム(UMP)</strong>が表示され、パーソナライズ広告を許可するか拒否するかを選べます。この選択は、ゲーム内(「遊び方」→「広告のプライバシー」)からいつでも変更できます。パーソナライズを拒否しても広告は表示されますが、あなたのプロフィールに基づくものではなくなります。</p>
+  <p>詳しくはこちら:<a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google プライバシーポリシー</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>。</p>
+
+  <h3>3.6 友だちの招待</h3>
+  <p>「友だちを招待」ボタンを押すと、あらかじめ文章が入った状態でスマートフォンの共有メニューが開きます。使うアプリと送る相手を選ぶのはあなたです。ゲームが連絡先を読み取ることはありません。</p>
+  <p>ゲームは特別なシステム権限を要求しません。位置情報、連絡先、カメラ、マイク、ファイルにはアクセスしません。</p>
+
+  <h2>4. 法的根拠(GDPR)</h2>
+  <ul>
+    <li><strong>1対1とランキング:</strong>プレイすることであなたが求めるサービスの提供(GDPR 第6条1項(b))、およびゲームを正常かつ公平に保つという当方の正当な利益(第6条1項(f))。</li>
+    <li><strong>パーソナライズ広告:</strong>あなたの同意(第6条1項(a))。同意は Google のフォームで付与・撤回できます。</li>
+    <li><strong>パーソナライズされていない広告:</strong>無料ゲームを運営するための正当な利益。</li>
+  </ul>
+
+  <h2>5. データの保存期間</h2>
+  <ul>
+    <li><strong>ランキング(ニックネーム、国、トロフィー):</strong>プレイヤー ID が有効で、削除のご依頼がない間。</li>
+    <li><strong>1対1の対戦:</strong>終了後は保存されません。</li>
+    <li><strong>広告データ:</strong>Google の定める保存期間に従います。</li>
+  </ul>
+
+  <h2>6. データの共有先</h2>
+  <p>ゲームを動かすための事業者にのみ、その目的に限って共有します。</p>
+  <ul>
+    <li><strong>Unity Technologies</strong>(Unity Gaming Services:Authentication、Lobby、Relay、Leaderboards、Cloud Code)— 匿名の識別、1対1、ランキング。</li>
+    <li><strong>Google</strong>(AdMob と UMP)— 広告と同意。</li>
+  </ul>
+  <p><strong>データを販売することはなく</strong>、マーケティング目的で第三者に提供することもありません。法令または権限のある機関から求められた場合にのみ、情報を開示します。</p>
+
+  <h2>7. 国外へのデータ移転</h2>
+  <p>Unity と Google は、欧州連合の域外(たとえば米国)のサーバーでデータを処理することがあります。その場合は、欧州委員会が承認した<strong>標準契約条項</strong>および GDPR が定めるその他の保護措置に基づいて行われます。</p>
+
+  <h2>8. あなたの権利</h2>
+  <p>あなたには、ご自身のデータへのアクセス、訂正、削除の請求、処理への異議申立てや処理の制限、持ち運び可能な形式でのデータの受け取りを求める権利があります。また、<a href="https://www.apda.ad" rel="noopener" target="_blank">アンドラデータ保護機関</a>またはお住まいの国の監督機関に苦情を申し立てることもできます。</p>
+  <div class="note">
+    <p>これらの権利を行使するには、ランキングで使っている<strong>ニックネーム</strong>を添えて <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> までご連絡ください。ほかにあなたを特定する手段がないため、ニックネームがないとデータを見つけることができません。1か月以内に回答します。</p>
+  </div>
+  <p>ゲームをアンインストールするか、Android の設定からデータを消去すると、端末内のデータはすべて削除されます。ランキングの記録も削除したい場合は、メールでご依頼ください。1か月以内に対応します。</p>
+
+  <h2>9. お子さまについて</h2>
+  <p>Cat Tower はどなたでも遊べるゲームです。年齢をお聞きすることはなく、未成年者を特定するためのデータも収集しません。ゲーム内に購入はありません。広告は Google AdMob を通じて、同社のコンテンツポリシーに沿って表示されます。保護者の方で、お子さまが個人情報(たとえばニックネームに)を入力したと思われる場合はご連絡ください。削除します。</p>
+
+  <h2>10. 本ポリシーの変更</h2>
+  <p>データの取り扱いを変更する場合は、このページと上部の日付を更新します。重要な変更の場合は、ゲーム内でもお知らせします。</p>
+</section>
+
+<!-- ═══════════════════════════════ 简体中文 ══════════════════════════════ -->
+<section class="lang-block" id="zh" lang="zh" data-title="隐私政策 — Cat Tower">
+  <h1>Cat Tower 隐私政策</h1>
+  <p class="updated">最后更新:2026年11月13日</p>
+
+  <h2>1. 我们是谁</h2>
+  <p><strong>Cat Tower</strong> 是一款 Android 游戏,由总部位于安道尔的 <strong>Rauxa Games</strong> 开发并发行。Rauxa Games 是本政策所述数据的控制者。</p>
+  <ul>
+    <li>联系方式:<a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Google Play 上的应用 ID:<code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. 简单来说</h2>
+  <ul>
+    <li>玩游戏不需要注册账号,我们也不会索要你的姓名、邮箱或电话号码。</li>
+    <li>游戏免费,没有应用内购买。游戏靠激励广告维持运营:看不看由你决定。</li>
+    <li>你的进度(关卡、卡牌、金币)只保存在你的手机上。</li>
+    <li>为了进行1对1对战并出现在排行榜上,我们使用匿名标识符。排行榜上会显示昵称、国家(两个字母的代码)和奖杯。</li>
+    <li>我们不会向任何人出售数据。</li>
+  </ul>
+
+  <h2>3. 我们处理哪些数据以及原因</h2>
+
+  <h3>3.1 匿名玩家 ID(Unity Authentication)</h3>
+  <p>当你使用1对1或排行榜时,游戏会在 Unity Authentication(Unity Gaming Services 的一项服务)上开启匿名会话。Unity 会为设备分配一个<strong>随机的玩家 ID</strong>;它不关联任何账号、密码、邮箱或姓名。如果你清除应用数据,设备会获得一个新的 ID。</p>
+
+  <h3>3.2 游戏进度(仅保存在设备上)</h3>
+  <p>已通过的关卡、卡牌、金币、你拥有的猫咪和房子、任务以及偏好设置(音乐、语言)<strong>只保存在你的设备上</strong>。我们不会在服务器上保留副本。如果你卸载游戏或清除其数据,这些进度将会丢失。</p>
+
+  <h3>3.3 与好友的1对1和排位赛(Unity Lobby、Relay 和 Cloud Code)</h3>
+  <p>为了与另一部手机对战,游戏会创建一个带<strong>房间码</strong>的房间(和朋友玩),或者寻找一个房间(排位赛),对局通过 Unity 的中继服务器进行。对局期间会交换操作和对局状态;对手可以看到你的昵称和你使用的猫咪。为了建立连接,Unity 的服务器会处理设备的 IP 地址。对局结束后,对局数据不会保留。</p>
+  <p>你的设备上会保存与你对战过的玩家(“好友”)的匿名 ID 列表,用于在游戏中解锁房子。</p>
+
+  <h3>3.4 排行榜(Unity Leaderboards)</h3>
+  <p>在1对1排位赛中,你会赢得或失去<strong>奖杯</strong>,由服务器(Unity Cloud Code)计算。全球排行榜和你所在国家的排行榜上,除分数外还会公开:</p>
+  <ul>
+    <li><strong>昵称</strong>:默认为“Gat”加四位随机数字,你可以修改(2 到 16 个字符)。</li>
+    <li><strong>国家</strong>:两个字母的 ISO 代码(例如“AD”或“ES”)。它<strong>只会</strong>根据设备的区域设置判断<strong>一次</strong>(不使用 GPS 定位,也不使用 IP 地址),之后固定不变。如果无法判断,则使用“ZZ”。</li>
+    <li><strong>奖杯</strong>。</li>
+  </ul>
+  <p>这些信息在游戏中<strong>对其他玩家可见</strong>。其中不包含任何可识别你个人身份的数据,除非是你自己写在昵称里的内容:建议不要使用真实姓名。</p>
+
+  <h3>3.5 广告(Google AdMob)</h3>
+  <p>游戏会展示 Google AdMob 的<strong>激励广告</strong>:由你决定是否观看,以换取游戏内奖励(一个卡包或增援猫咪)。为了投放广告,Google 可能会根据其自身的隐私权政策处理设备的<strong>广告 ID</strong>、IP 地址以及设备和应用的技术信息。</p>
+  <p>在欧洲经济区、英国和瑞士,首次展示广告之前会出现 <strong>Google 的同意表单(UMP)</strong>,你可以在其中接受或拒绝个性化广告。你可以随时在游戏中更改选择(“玩法说明”→“广告隐私”)。如果你拒绝个性化,仍然会看到广告,但不再基于你的个人资料。</p>
+  <p>更多信息:<a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google 隐私权政策</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google 如何使用来自使用其服务的网站或应用的信息</a>。</p>
+
+  <h3>3.6 邀请好友</h3>
+  <p>“邀请好友”按钮会打开手机的分享菜单,并附上一条已写好的消息;使用哪个应用、发给谁都由你选择。游戏不会读取你的通讯录。</p>
+  <p>游戏不请求任何特殊的系统权限:不访问位置、通讯录、相机、麦克风或文件。</p>
+
+  <h2>4. 法律依据(GDPR)</h2>
+  <ul>
+    <li><strong>1对1和排行榜:</strong>履行你在游戏时所请求的服务(《通用数据保护条例》(GDPR)第 6 条第 1 款 (b) 项),以及我们保持游戏正常运行和公平的合法利益(第 6 条第 1 款 (f) 项)。</li>
+    <li><strong>个性化广告:</strong>你的同意(第 6 条第 1 款 (a) 项),你可以在 Google 的表单中给予或撤回。</li>
+    <li><strong>非个性化广告:</strong>为免费游戏提供资金的合法利益。</li>
+  </ul>
+
+  <h2>5. 数据保存多久</h2>
+  <ul>
+    <li><strong>排行榜(昵称、国家和奖杯):</strong>只要你的玩家 ID 仍然有效且你没有要求我们删除。</li>
+    <li><strong>1对1对局:</strong>结束后不保留。</li>
+    <li><strong>广告数据:</strong>按照 Google 的保存期限。</li>
+  </ul>
+
+  <h2>6. 我们与谁共享数据</h2>
+  <p>仅与让游戏得以运行的服务商共享,并且仅用于该目的:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong>(Unity Gaming Services:Authentication、Lobby、Relay、Leaderboards、Cloud Code)— 匿名身份、1对1、排行榜。</li>
+    <li><strong>Google</strong>(AdMob 和 UMP)— 广告和同意。</li>
+  </ul>
+  <p><strong>我们不出售数据</strong>,也不会出于营销目的将其提供给第三方。只有在法律或主管机关要求时,我们才会披露信息。</p>
+
+  <h2>7. 跨境传输</h2>
+  <p>Unity 和 Google 可能会在欧盟以外的服务器(例如美国)上处理数据;在这种情况下,它们依据欧盟委员会批准的<strong>标准合同条款</strong>以及 GDPR 规定的其他保障措施。</p>
+
+  <h2>8. 你的权利</h2>
+  <p>你有权访问、更正你的数据,要求删除数据,反对或限制处理,并以可携带的格式获取数据。你也可以向<a href="https://www.apda.ad" rel="noopener" target="_blank">安道尔数据保护局</a>或你所在国家的监管机构提出投诉。</p>
+  <div class="note">
+    <p>如需行使这些权利,请发送邮件至 <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a>,并注明你在排行榜上使用的<strong>昵称</strong>。没有这一信息我们无法找到你的数据,因为我们没有其他方式识别你。我们将在一个月内答复。</p>
+  </div>
+  <p>如果你卸载游戏或在 Android 设置中清除其数据,设备上的所有数据都会被删除。如果你还希望删除排行榜上的记录,请通过邮件告知,我们将在一个月内处理。</p>
+
+  <h2>9. 未成年人</h2>
+  <p>Cat Tower 适合所有人群。我们不询问年龄,也不收集用于识别未成年人的数据,游戏内没有购买项目。广告通过 Google AdMob 展示,并遵守其内容政策。如果你是父母或监护人,并认为未成年人向我们提供了个人数据(例如写在昵称中),请写信给我们,我们会将其删除。</p>
+
+  <h2>10. 本政策的变更</h2>
+  <p>如果我们改变数据处理方式,将更新本页面和上方的日期。如有重大变更,我们还会在游戏中说明。</p>
+</section>
+
+<!-- ═══════════════════════════════ हिन्दी ════════════════════════════════ -->
+<section class="lang-block" id="hi" lang="hi" data-title="प्राइवेसी पॉलिसी — Cat Tower">
+  <h1>Cat Tower की प्राइवेसी पॉलिसी</h1>
+  <p class="updated">पिछला अपडेट: 13 नवंबर 2026</p>
+
+  <h2>1. हम कौन हैं</h2>
+  <p><strong>Cat Tower</strong> एक Android गेम है, जिसे अंडोरा में स्थित <strong>Rauxa Games</strong> ने बनाया और प्रकाशित किया है। इस पॉलिसी में बताए गए डेटा का नियंत्रक (कंट्रोलर) Rauxa Games है।</p>
+  <ul>
+    <li>संपर्क: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Google Play पर ऐप की आईडी: <code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. संक्षेप में</h2>
+  <ul>
+    <li>खेलने के लिए कोई अकाउंट बनाने की ज़रूरत नहीं है, और हम आपका नाम, ईमेल या फ़ोन नंबर नहीं माँगते।</li>
+    <li>गेम मुफ़्त है और इसमें कोई इन-ऐप ख़रीदारी नहीं है। यह इनाम वाले विज्ञापनों से चलता है: उन्हें देखना या न देखना आपकी मर्ज़ी है।</li>
+    <li>आपकी प्रगति (लेवल, कार्ड, सिक्के) सिर्फ़ आपके फ़ोन में सेव होती है।</li>
+    <li>1 बनाम 1 खेलने और लीडरबोर्ड में दिखने के लिए हम एक गुमनाम पहचानकर्ता इस्तेमाल करते हैं। लीडरबोर्ड में उपनाम, देश (दो अक्षरों का कोड) और ट्रॉफ़ी दिखती हैं।</li>
+    <li>हम किसी को डेटा नहीं बेचते।</li>
+  </ul>
+
+  <h2>3. हम कौन-सा डेटा प्रोसेस करते हैं और क्यों</h2>
+
+  <h3>3.1 गुमनाम प्लेयर आईडी (Unity Authentication)</h3>
+  <p>जब आप 1 बनाम 1 या लीडरबोर्ड इस्तेमाल करते हैं, तो गेम Unity Authentication में एक गुमनाम सेशन शुरू करता है, जो Unity Gaming Services की एक सेवा है। Unity डिवाइस को एक <strong>रैंडम प्लेयर आईडी</strong> देता है; इसके साथ कोई अकाउंट, पासवर्ड, ईमेल या नाम नहीं जुड़ा होता। अगर आप ऐप का डेटा मिटा देते हैं, तो डिवाइस को नई आईडी मिलती है।</p>
+
+  <h3>3.2 गेम की प्रगति (सिर्फ़ डिवाइस पर)</h3>
+  <p>पूरे किए गए लेवल, कार्ड, सिक्के, आपकी बिल्लियाँ और घर, मिशन और आपकी पसंद (संगीत, भाषा) <strong>सिर्फ़ आपके डिवाइस पर</strong> सेव होते हैं। हम अपने सर्वर पर इनकी कोई कॉपी नहीं रखते। अगर आप गेम अनइंस्टॉल करते हैं या उसका डेटा मिटाते हैं, तो यह प्रगति खो जाती है।</p>
+
+  <h3>3.3 दोस्तों के साथ 1 बनाम 1 और रैंक्ड (Unity Lobby, Relay और Cloud Code)</h3>
+  <p>किसी दूसरे फ़ोन के ख़िलाफ़ खेलने के लिए गेम एक <strong>कोड</strong> वाला रूम बनाता है (दोस्त के साथ खेलने के लिए) या कोई रूम खोजता है (रैंक्ड), और मैच Unity के रिले सर्वरों से होकर चलता है। मैच के दौरान चालें और मैच की स्थिति आपस में भेजी जाती हैं; आपके विरोधी को आपका उपनाम और वह बिल्ली दिखती है जिससे आप खेल रहे हैं। कनेक्शन बनाने के लिए Unity के सर्वर डिवाइस का IP पता प्रोसेस करते हैं। मैच ख़त्म होने के बाद उसका डेटा नहीं रखा जाता।</p>
+  <p>आपके डिवाइस पर उन खिलाड़ियों की गुमनाम आईडी की सूची सेव होती है जिनके साथ आपने खेला है (आपके “दोस्त”); इससे गेम में घर अनलॉक होते हैं।</p>
+
+  <h3>3.4 लीडरबोर्ड (Unity Leaderboards)</h3>
+  <p>रैंक्ड 1 बनाम 1 में आप <strong>ट्रॉफ़ी</strong> जीतते या हारते हैं, जिनका हिसाब सर्वर (Unity Cloud Code) लगाता है। स्कोर के साथ-साथ दुनिया के लीडरबोर्ड और आपके देश के लीडरबोर्ड में यह दिखाया जाता है:</p>
+  <ul>
+    <li><strong>उपनाम</strong>: शुरू में “Gat” और चार रैंडम अंक; आप इसे बदल सकते हैं (2 से 16 अक्षर)।</li>
+    <li><strong>देश</strong>, दो अक्षरों के ISO कोड के रूप में (जैसे “AD” या “ES”)। यह डिवाइस की क्षेत्रीय सेटिंग से <strong>सिर्फ़ एक बार</strong> तय होता है — GPS लोकेशन या IP पते से नहीं — और फिर नहीं बदलता। अगर देश तय नहीं हो पाता, तो “ZZ” इस्तेमाल होता है।</li>
+    <li><strong>ट्रॉफ़ी</strong>।</li>
+  </ul>
+  <p>यह जानकारी गेम के अंदर <strong>दूसरे खिलाड़ियों को दिखती है</strong>। इसमें ऐसा कुछ नहीं है जिससे आपकी व्यक्तिगत पहचान हो, सिवाय उसके जो आप ख़ुद उपनाम में लिखें: हमारी सलाह है कि अपना असली नाम इस्तेमाल न करें।</p>
+
+  <h3>3.5 विज्ञापन (Google AdMob)</h3>
+  <p>गेम Google AdMob के <strong>इनाम वाले विज्ञापन</strong> दिखाता है: गेम के अंदर इनाम (कार्ड का एक पैक या मदद वाली बिल्लियाँ) के बदले उन्हें देखना है या नहीं, यह आप तय करते हैं। इन्हें दिखाने के लिए Google अपनी प्राइवेसी पॉलिसी के अनुसार डिवाइस की <strong>विज्ञापन आईडी</strong>, IP पता और डिवाइस व ऐप की तकनीकी जानकारी प्रोसेस कर सकता है।</p>
+  <p>यूरोपीय आर्थिक क्षेत्र, यूनाइटेड किंगडम और स्विट्ज़रलैंड में पहले विज्ञापन से पहले <strong>Google का सहमति फ़ॉर्म (UMP)</strong> दिखता है, जहाँ आप व्यक्तिगत (पर्सनलाइज़्ड) विज्ञापनों को स्वीकार या अस्वीकार कर सकते हैं। आप अपना फ़ैसला गेम में कभी भी बदल सकते हैं (“कैसे खेलें” → “विज्ञापन प्राइवेसी”)। अगर आप पर्सनलाइज़ेशन अस्वीकार करते हैं, तब भी विज्ञापन दिखेंगे, लेकिन वे आपकी प्रोफ़ाइल पर आधारित नहीं होंगे।</p>
+  <p>ज़्यादा जानकारी: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google की निजता नीति</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google उन साइटों और ऐप्स की जानकारी का इस्तेमाल कैसे करता है जो उसकी सेवाएँ इस्तेमाल करती हैं</a>।</p>
+
+  <h3>3.6 दोस्तों को बुलाना</h3>
+  <p>“दोस्त को बुलाओ” बटन फ़ोन का शेयर मेन्यू खोलता है, जिसमें संदेश पहले से लिखा होता है; कौन-सा ऐप इस्तेमाल करना है और किसे भेजना है, यह आप चुनते हैं। गेम आपके कॉन्टैक्ट नहीं पढ़ता।</p>
+  <p>गेम सिस्टम की कोई ख़ास अनुमति नहीं माँगता: यह लोकेशन, कॉन्टैक्ट, कैमरा, माइक्रोफ़ोन या फ़ाइलों तक नहीं पहुँचता।</p>
+
+  <h2>4. क़ानूनी आधार (GDPR)</h2>
+  <ul>
+    <li><strong>1 बनाम 1 और लीडरबोर्ड:</strong> वह सेवा देना जो आप खेलकर हमसे माँगते हैं (GDPR का अनुच्छेद 6(1)(b)) और गेम को चालू व निष्पक्ष बनाए रखने में हमारा वैध हित (अनुच्छेद 6(1)(f))।</li>
+    <li><strong>पर्सनलाइज़्ड विज्ञापन:</strong> आपकी सहमति (अनुच्छेद 6(1)(a)), जो आप Google के फ़ॉर्म में देते या वापस लेते हैं।</li>
+    <li><strong>ग़ैर-पर्सनलाइज़्ड विज्ञापन:</strong> एक मुफ़्त गेम को चलाने का ख़र्च निकालने में वैध हित।</li>
+  </ul>
+
+  <h2>5. हम डेटा कितने समय तक रखते हैं</h2>
+  <ul>
+    <li><strong>लीडरबोर्ड (उपनाम, देश और ट्रॉफ़ी):</strong> जब तक आपकी प्लेयर आईडी सक्रिय है और आप हमसे उसे मिटाने को नहीं कहते।</li>
+    <li><strong>1 बनाम 1 के मैच:</strong> ख़त्म होने के बाद नहीं रखे जाते।</li>
+    <li><strong>विज्ञापन का डेटा:</strong> Google की तय अवधि के अनुसार।</li>
+  </ul>
+
+  <h2>6. हम डेटा किसके साथ साझा करते हैं</h2>
+  <p>सिर्फ़ उन सेवा प्रदाताओं के साथ जो गेम को चलाते हैं, और सिर्फ़ इसी काम के लिए:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Lobby, Relay, Leaderboards, Cloud Code) — गुमनाम पहचान, 1 बनाम 1, लीडरबोर्ड।</li>
+    <li><strong>Google</strong> (AdMob और UMP) — विज्ञापन और सहमति।</li>
+  </ul>
+  <p><strong>हम डेटा नहीं बेचते</strong> और मार्केटिंग के लिए किसी तीसरे पक्ष को नहीं देते। हम जानकारी तभी उजागर करेंगे जब कोई क़ानून या सक्षम प्राधिकरण हमें ऐसा करने के लिए बाध्य करे।</p>
+
+  <h2>7. अंतरराष्ट्रीय ट्रांसफ़र</h2>
+  <p>Unity और Google यूरोपीय संघ के बाहर के सर्वरों पर (जैसे संयुक्त राज्य अमेरिका में) डेटा प्रोसेस कर सकते हैं; ऐसे मामलों में वे यूरोपीय आयोग द्वारा मंज़ूर <strong>मानक अनुबंध धाराओं</strong> और GDPR में दी गई दूसरी सुरक्षा व्यवस्थाओं का सहारा लेते हैं।</p>
+
+  <h2>8. आपके अधिकार</h2>
+  <p>आपको अपने डेटा तक पहुँचने, उसे ठीक कराने, उसे मिटाने की माँग करने, प्रोसेसिंग पर आपत्ति करने या उसे सीमित कराने, और डेटा को पोर्टेबल फ़ॉर्मैट में पाने का अधिकार है। आप <a href="https://www.apda.ad" rel="noopener" target="_blank">अंडोरा की डेटा संरक्षण एजेंसी</a> या अपने देश के निगरानी प्राधिकरण के पास शिकायत भी दर्ज कर सकते हैं।</p>
+  <div class="note">
+    <p>इन अधिकारों का इस्तेमाल करने के लिए <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> पर लिखें और वह <strong>उपनाम</strong> बताएँ जो आप लीडरबोर्ड में इस्तेमाल करते हैं। इसके बिना हम आपका डेटा नहीं ढूँढ सकते, क्योंकि आपको पहचानने का हमारे पास कोई और तरीक़ा नहीं है। हम एक महीने के अंदर जवाब देंगे।</p>
+  </div>
+  <p>अगर आप गेम अनइंस्टॉल करते हैं या Android की सेटिंग से उसका डेटा मिटाते हैं, तो डिवाइस का सारा डेटा हट जाता है। अगर आप चाहते हैं कि लीडरबोर्ड से भी आपकी एंट्री हटाई जाए, तो ईमेल से कहें; हम एक महीने के अंदर ऐसा कर देंगे।</p>
+
+  <h2>9. नाबालिग</h2>
+  <p>Cat Tower हर उम्र के लोगों के लिए उपयुक्त है। हम उम्र नहीं पूछते और नाबालिगों की पहचान के लिए डेटा इकट्ठा नहीं करते, और गेम में कोई ख़रीदारी नहीं है। विज्ञापन Google AdMob के ज़रिए उसकी कंटेंट नीतियों के अनुसार दिखाए जाते हैं। अगर आप माता-पिता या अभिभावक हैं और आपको लगता है कि किसी नाबालिग ने हमें व्यक्तिगत डेटा दिया है (जैसे उपनाम में), तो हमें लिखें और हम उसे हटा देंगे।</p>
+
+  <h2>10. इस पॉलिसी में बदलाव</h2>
+  <p>अगर हम डेटा प्रोसेस करने का तरीक़ा बदलते हैं, तो हम यह पेज और ऊपर दी गई तारीख़ अपडेट करेंगे। बदलाव अहम होने पर हम गेम के अंदर भी इसकी जानकारी देंगे।</p>
+</section>
+
+<!-- ═══════════════════════════════ العربية ═══════════════════════════════ -->
+<section class="lang-block" id="ar" lang="ar" dir="rtl" data-title="سياسة الخصوصية — Cat Tower">
+  <h1>سياسة الخصوصية للعبة Cat Tower</h1>
+  <p class="updated">آخر تحديث: 13 نوفمبر 2026</p>
+
+  <h2>1. من نحن</h2>
+  <p><strong>Cat Tower</strong> لعبة لنظام Android من تطوير ونشر <strong>Rauxa Games</strong>، ومقرها أندورا. Rauxa Games هي المتحكّم في البيانات الموصوفة في هذه السياسة.</p>
+  <ul>
+    <li>للتواصل: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>معرّف التطبيق على Google Play: <code>com.rauxagames.cattower</code></li>
+  </ul>
+
+  <h2>2. باختصار</h2>
+  <ul>
+    <li>لا تحتاج إلى إنشاء حساب لتلعب، ولا نطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك.</li>
+    <li>اللعبة مجانية ولا تحتوي على عمليات شراء داخل التطبيق. تُموَّل بإعلانات بمكافأة: أنت من يختار مشاهدتها أو لا.</li>
+    <li>تقدّمك (المستويات والبطاقات والعملات) يُحفظ على هاتفك فقط.</li>
+    <li>للعب 1 ضد 1 والظهور في الترتيب نستخدم معرّفًا مجهول الهوية. يظهر في الترتيب الاسم المستعار والبلد (رمز من حرفين) والكؤوس.</li>
+    <li>لا نبيع البيانات لأحد.</li>
+  </ul>
+
+  <h2>3. ما البيانات التي نعالجها ولماذا</h2>
+
+  <h3>3.1 معرّف لاعب مجهول الهوية (Unity Authentication)</h3>
+  <p>عندما تستخدم 1 ضد 1 أو الترتيب، تبدأ اللعبة جلسة مجهولة الهوية في Unity Authentication، وهي خدمة من Unity Gaming Services. تمنح Unity الجهاز <strong>معرّف لاعب عشوائيًا</strong>؛ ولا يرتبط به أي حساب أو كلمة مرور أو بريد إلكتروني أو اسم. إذا مسحت بيانات التطبيق، يحصل الجهاز على معرّف جديد.</p>
+
+  <h3>3.2 تقدّم اللعبة (على الجهاز فقط)</h3>
+  <p>المستويات المنجزة والبطاقات والعملات والقطط والبيوت التي تملكها والمهام والتفضيلات (الموسيقى، اللغة) تُحفظ <strong>على جهازك فقط</strong>. لا نحتفظ بأي نسخة منها على خوادمنا. إذا أزلت اللعبة أو مسحت بياناتها، يضيع هذا التقدّم.</p>
+
+  <h3>3.3 لعب 1 ضد 1 مع الأصدقاء والتنافسي (Unity Lobby و Relay و Cloud Code)</h3>
+  <p>للعب ضد هاتف آخر، تنشئ اللعبة غرفة <strong>برمز</strong> (للعب مع صديق) أو تبحث عن غرفة (التنافسي)، وتمرّ المباراة عبر خوادم الترحيل التابعة لـ Unity. أثناء المباراة يجري تبادل الحركات وحالة المباراة؛ ويرى خصمك اسمك المستعار والقط الذي تلعب به. لإنشاء الاتصال، تعالج خوادم Unity عنوان IP الخاص بالجهاز. لا تُحفظ بيانات المباراة بعد انتهائها.</p>
+  <p>تُحفظ على جهازك قائمة بالمعرّفات المجهولة للاعبين الذين لعبت معهم («الأصدقاء»)، وتُستخدم لفتح بيوت في اللعبة.</p>
+
+  <h3>3.4 الترتيب (Unity Leaderboards)</h3>
+  <p>في لعب 1 ضد 1 التنافسي تكسب أو تخسر <strong>كؤوسًا</strong> يحسبها الخادم (Unity Cloud Code). وإلى جانب النتيجة، يُنشر في الترتيب العالمي وفي ترتيب بلدك:</p>
+  <ul>
+    <li><strong>الاسم المستعار</strong>: افتراضيًا «Gat» متبوعًا بأربعة أرقام عشوائية، ويمكنك تغييره (من 2 إلى 16 حرفًا).</li>
+    <li><strong>البلد</strong>، في صورة رمز ISO من حرفين (مثل «AD» أو «ES»). يُستنتج <strong>مرة واحدة فقط</strong> من الإعدادات الإقليمية للجهاز — لا من موقع GPS ولا من عنوان IP — ثم يبقى ثابتًا. وإذا تعذّر تحديده يُستخدم «ZZ».</li>
+    <li><strong>الكؤوس</strong>.</li>
+  </ul>
+  <p>هذه المعلومات <strong>ظاهرة لبقية اللاعبين</strong> داخل اللعبة. ولا يظهر فيها ما يحدّد هويتك الشخصية، إلا ما تختار كتابته في الاسم المستعار: ننصحك بألّا تستخدم اسمك الحقيقي.</p>
+
+  <h3>3.5 الإعلانات (Google AdMob)</h3>
+  <p>تعرض اللعبة <strong>إعلانات بمكافأة</strong> من Google AdMob: أنت من يقرّر مشاهدتها مقابل مكافأة داخل اللعبة (حزمة بطاقات أو قطط دعم). ولعرضها، قد تعالج Google <strong>معرّف الإعلانات</strong> الخاص بالجهاز وعنوان IP ومعلومات تقنية عن الجهاز والتطبيق، وفق سياسة الخصوصية الخاصة بها.</p>
+  <p>في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، يظهر قبل أول إعلان <strong>نموذج الموافقة من Google (UMP)</strong>، حيث يمكنك قبول الإعلانات المخصّصة أو رفضها. ويمكنك تغيير اختيارك في أي وقت من داخل اللعبة («طريقة اللعب» ← «خصوصية الإعلانات»). إذا رفضت التخصيص ستستمر في رؤية الإعلانات، لكنها لن تكون مبنية على ملفك الشخصي.</p>
+  <p>لمزيد من المعلومات: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">سياسة الخصوصية لدى Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">كيف تستخدم Google المعلومات من المواقع والتطبيقات التي تستخدم خدماتها</a>.</p>
+
+  <h3>3.6 دعوة الأصدقاء</h3>
+  <p>زر «ادعُ صديقًا» يفتح قائمة المشاركة في الهاتف برسالة مكتوبة مسبقًا؛ وأنت من يختار التطبيق ومن تُرسلها إليه. اللعبة لا تقرأ جهات اتصالك.</p>
+  <p>لا تطلب اللعبة أي إذن خاص من النظام: فهي لا تصل إلى الموقع ولا جهات الاتصال ولا الكاميرا ولا الميكروفون ولا الملفات.</p>
+
+  <h2>4. الأساس القانوني (GDPR)</h2>
+  <ul>
+    <li><strong>1 ضد 1 والترتيب:</strong> تنفيذ الخدمة التي تطلبها عندما تلعب (المادة 6(1)(ب) من اللائحة العامة لحماية البيانات، GDPR) ومصلحتنا المشروعة في إبقاء اللعبة تعمل وبشكل عادل (المادة 6(1)(و)).</li>
+    <li><strong>الإعلانات المخصّصة:</strong> موافقتك (المادة 6(1)(أ))، التي تمنحها أو تسحبها في نموذج Google.</li>
+    <li><strong>الإعلانات غير المخصّصة:</strong> المصلحة المشروعة في تمويل لعبة مجانية.</li>
+  </ul>
+
+  <h2>5. كم نحتفظ بالبيانات</h2>
+  <ul>
+    <li><strong>الترتيب (الاسم المستعار والبلد والكؤوس):</strong> ما دام معرّف اللاعب الخاص بك نشطًا ولم تطلب منا حذفه.</li>
+    <li><strong>مباريات 1 ضد 1:</strong> لا تُحفظ بعد انتهائها.</li>
+    <li><strong>بيانات الإعلانات:</strong> وفق المدد التي تحدّدها Google.</li>
+  </ul>
+
+  <h2>6. مع من نشارك البيانات</h2>
+  <p>فقط مع مزوّدي الخدمات الذين يشغّلون اللعبة، ولهذا الغرض وحده:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication، Lobby، Relay، Leaderboards، Cloud Code) — الهوية المجهولة، 1 ضد 1، الترتيب.</li>
+    <li><strong>Google</strong> (AdMob و UMP) — الإعلانات والموافقة.</li>
+  </ul>
+  <p><strong>لا نبيع البيانات</strong> ولا نقدّمها لأطراف ثالثة لأغراض التسويق. ولن نكشف عن معلومات إلا إذا ألزمنا بذلك قانون أو سلطة مختصة.</p>
+
+  <h2>7. النقل الدولي للبيانات</h2>
+  <p>قد تعالج Unity و Google البيانات على خوادم خارج الاتحاد الأوروبي (في الولايات المتحدة مثلًا)؛ وفي هذه الحالات تستندان إلى <strong>البنود التعاقدية القياسية</strong> التي أقرّتها المفوضية الأوروبية وإلى الضمانات الأخرى المنصوص عليها في GDPR.</p>
+
+  <h2>8. حقوقك</h2>
+  <p>يحق لك الوصول إلى بياناتك وتصحيحها وطلب حذفها والاعتراض على معالجتها أو تقييدها، والحصول عليها بصيغة قابلة للنقل. ويمكنك أيضًا تقديم شكوى إلى <a href="https://www.apda.ad" rel="noopener" target="_blank">الوكالة الأندورية لحماية البيانات</a> أو إلى السلطة الرقابية في بلدك.</p>
+  <div class="note">
+    <p>لممارسة هذه الحقوق، راسلنا على <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> مع ذكر <strong>الاسم المستعار</strong> الذي تستخدمه في الترتيب. من دونه لا نستطيع العثور على بياناتك، لأنه ليست لدينا طريقة أخرى للتعرّف عليك. سنردّ خلال شهر واحد.</p>
+  </div>
+  <p>إذا أزلت اللعبة أو مسحت بياناتها من إعدادات Android، تُحذف كل البيانات الموجودة على الجهاز. وإذا أردت حذف مركزك من الترتيب أيضًا، فاطلب ذلك بالبريد الإلكتروني وسننفّذه خلال شهر واحد.</p>
+
+  <h2>9. القاصرون</h2>
+  <p>Cat Tower مناسبة لجميع الأعمار. لا نسأل عن العمر ولا نجمع بيانات لتحديد هوية القاصرين، ولا تحتوي اللعبة على عمليات شراء. تُعرض الإعلانات عبر Google AdMob مع الالتزام بسياسات المحتوى الخاصة بها. إذا كنت أبًا أو أمًّا أو وليّ أمر وتعتقد أن قاصرًا زوّدنا ببيانات شخصية (في الاسم المستعار مثلًا)، فراسلنا وسنحذفها.</p>
+
+  <h2>10. التغييرات على هذه السياسة</h2>
+  <p>إذا غيّرنا طريقة معالجتنا للبيانات، فسنحدّث هذه الصفحة والتاريخ المذكور في أعلاها. وعندما يكون التغيير مهمًّا، سنشير إليه داخل اللعبة أيضًا.</p>
+</section>
+
 </article>
 </main>
 
@@ -394,7 +1125,7 @@
 
 <script>
 (function () {
-  var LANGS = ['ca', 'en', 'es'];
+  var LANGS = ['ca', 'en', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'zh', 'hi', 'ar'];
   var KEY = 'rauxagames.lang';
   var buttons = document.querySelectorAll('.langbar button');
   var blocks = document.querySelectorAll('.lang-block');
@@ -409,18 +1140,17 @@
     var h = (window.location.hash || '').replace('#', '').toLowerCase();
     return LANGS.indexOf(h) >= 0 ? h : null;
   }
-  // Qualsevol codi d'idioma (també els 11 de la landing, que comparteix la clau) → ca / es / en.
+  // Qualsevol codi d'idioma (els 11 de la landing, que comparteix la clau); un de desconegut → en.
   function normalize(code) {
     if (!code) return null;
     var base = String(code).toLowerCase().split(/[-_]/)[0];
-    if (base === 'ca' || base === 'es') return base;
-    return 'en';
+    return LANGS.indexOf(base) >= 0 ? base : 'en';
   }
   function fromBrowser() {
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
     for (var i = 0; i < list.length; i++) {
       var base = String(list[i] || '').toLowerCase().split(/[-_]/)[0];
-      if (base === 'ca' || base === 'es' || base === 'en') return base;   // primer idioma conegut de la llista
+      if (LANGS.indexOf(base) >= 0) return base;   // primer idioma conegut de la llista
     }
     return 'en';
   }
@@ -453,7 +1183,7 @@
     if (h) { store(h); apply(h, false); }
   });
 
-  // Prioritat: #hash a l'URL (enllaç directe) → idioma desat → idioma del navegador (ca/es; la resta → en).
+  // Prioritat: #hash a l'URL (enllaç directe) → idioma desat → idioma del navegador (si no és cap dels 11 → en).
   apply(fromHash() || normalize(readStored()) || fromBrowser(), false);
 })();
 </script>
