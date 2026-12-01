@@ -43,7 +43,7 @@ PLAY_HL = {"pt": "pt-PT", "zh": "zh-CN"}   # igual que playUrl() del JS
 # Els jocs: paquet de Google Play (None = encara no hi és) i política de privadesa (ruta des de l'arrel)
 GAMES = {
     "antdefender": {"name": "AntDefender", "package": "com.rauxagames.antdefender",
-                    "privacy": "privacy.html", "privacy_langs": ["ca", "en", "es"], "languages": LANGS},
+                    "privacy": "privacy.html", "privacy_langs": LANGS, "languages": LANGS},
     "cattower": {"name": "Cat Tower", "package": None,   # posar "com.rauxagames.cattower" quan sigui a Play
                  "privacy": "cattower/privacy/", "privacy_langs": LANGS,
                  "languages": ["ca"]},   # (el joc, de moment, només en català)

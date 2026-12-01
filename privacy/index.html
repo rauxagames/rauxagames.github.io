@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privadesa — AntDefender</title>
-<meta name="description" content="Política de privadesa del joc AntDefender (Rauxa Games): quines dades es tracten, per què, amb qui es comparteixen i com exercir els teus drets. Català, English, Español.">
+<meta name="description" content="Política de privadesa del joc AntDefender (Rauxa Games): quines dades es tracten, per què, amb qui es comparteixen i com exercir els teus drets. Català, English, Español, Français, Deutsch, Português, Русский, 日本語, 简体中文, हिन्दी, العربية.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://rauxagames.com/privacy">
 <link rel="icon" type="image/png" sizes="32x32" href="../img/rauxa-favicon-32.png">
@@ -95,6 +95,9 @@
   th { color: var(--muted); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
   footer { border-top: 1px solid var(--border); padding: 20px 0 32px; color: var(--muted); font-size: .9rem; }
   footer nav a { margin-right: 16px; }
+  [dir="rtl"] ul { padding-left: 0; padding-right: 22px; }
+  [dir="rtl"] .note { border-left: 0; border-right: 4px solid var(--accent); }
+  [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
 </style>
 <noscript><style>.lang-block { display: block; } .lang-block + .lang-block { margin-top: 48px; border-top: 3px double var(--border); padding-top: 24px; } .langbar { display: none; }</style></noscript>
 </head>
@@ -105,6 +108,14 @@
     <button type="button" data-lang="ca" lang="ca" aria-pressed="true">Català</button>
     <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
     <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
+    <button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button>
+    <button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button>
+    <button type="button" data-lang="pt" lang="pt" aria-pressed="false">Português</button>
+    <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+    <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="zh" lang="zh" aria-pressed="false">简体中文</button>
+    <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+    <button type="button" data-lang="ar" lang="ar" aria-pressed="false">العربية</button>
   </nav>
 </header>
 
@@ -432,6 +443,862 @@
   <p>Si cambiamos la forma en que tratamos los datos, actualizaremos esta página y la fecha de arriba. Cuando el cambio sea relevante, también lo indicaremos dentro del juego.</p>
 </section>
 
+<!-- ═══════════════════════════════ FRANÇAIS ═════════════════════════════ -->
+<section class="lang-block" id="fr" lang="fr" data-title="Politique de confidentialité — AntDefender">
+  <h1>Politique de confidentialité d'AntDefender</h1>
+  <p class="updated">Dernière mise à jour : 20 septembre 2026</p>
+
+  <h2>1. Qui sommes-nous</h2>
+  <p><strong>AntDefender</strong> est un jeu pour Android développé et publié par <strong>Rauxa Games</strong>, dont le siège est en Andorre. Rauxa Games est le responsable du traitement des données décrites dans cette politique.</p>
+  <ul>
+    <li>Contact : <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Identifiant de l'application sur Google Play : <code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. En bref</h2>
+  <ul>
+    <li>Tu n'as pas besoin de compte, et nous ne demandons jamais ton nom, ton e-mail ni ton numéro de téléphone.</li>
+    <li>Le jeu est gratuit et, dans sa version actuelle, ne propose aucun achat intégré. Il est financé par des publicités avec récompense : c'est toi qui choisis de les regarder ou non.</li>
+    <li>Ta progression est sauvegardée dans le cloud sous un identifiant anonyme, pour que tu ne la perdes pas si tu réinstalles le jeu.</li>
+    <li>Le classement affiche le pseudo que tu choisis, ton pays (code à deux lettres) et tes trophées.</li>
+    <li>Nous recueillons des statistiques de partie (niveau, victoire ou défaite, durée…) pour équilibrer le jeu, sur des serveurs situés dans l'Union européenne.</li>
+    <li>Nous ne vendons jamais tes données.</li>
+  </ul>
+
+  <h2>3. Quelles données nous traitons et pourquoi</h2>
+
+  <h3>3.1 Identifiant anonyme de joueur (Unity Authentication)</h3>
+  <p>Lorsque tu ouvres le jeu, une session anonyme est ouverte sur Unity Authentication, un service d'Unity Gaming Services. Unity attribue à ton appareil un <strong>identifiant de joueur aléatoire</strong> ; aucun compte, mot de passe, e-mail ni nom n'y est associé. Cet identifiant est le fil qui relie ta progression dans le cloud, ta position au classement et tes statistiques de partie. Si tu effaces les données de l'application ou réinitialises ta progression depuis les Réglages, l'appareil reçoit un nouvel identifiant.</p>
+
+  <h3>3.2 Progression du jeu dans le cloud (Unity Cloud Save)</h3>
+  <p>Pour que tu puisses récupérer ta partie après une réinstallation ou un changement d'appareil, nous conservons une copie de ta progression dans Unity Cloud Save, liée à l'identifiant anonyme : niveau atteint et étoiles par niveau ; pièces, gemmes et gelée royale ; disposition et niveau des bâtiments de ta base ; améliorations et héros débloqués ; conseils du tutoriel déjà vus ; et tes préférences de jeu (volume, langue, vibration). Le pseudo de la section 3.3 l'accompagne. La copie est envoyée automatiquement lorsque tu mets le jeu en arrière-plan ou changes d'écran.</p>
+
+  <h3>3.3 Classement (Unity Leaderboards)</h3>
+  <p>Quand tu réussis des niveaux, tes trophées sont envoyés au classement mondial et à celui de ton pays. Avec le score, les informations suivantes sont publiées :</p>
+  <ul>
+    <li>Le <strong>pseudo</strong> que tu as choisi dans Réglages → Profil (de 3 à 15 caractères). Si tu n'en as pas choisi, un nom automatique du type « Heroi-XXXXXX », dérivé de l'identifiant de joueur, est utilisé.</li>
+    <li>Ton <strong>pays</strong>, sous forme de code ISO à deux lettres (par exemple « AD » ou « ES »). Il est déduit <strong>une seule fois</strong> des paramètres régionaux de l'appareil — ni du GPS ni de ton adresse IP — puis reste figé. S'il ne peut pas être déterminé, « ZZ » est utilisé.</li>
+    <li>Tes <strong>trophées</strong> (somme de niveau × étoiles sur les niveaux que tu as réussis).</li>
+  </ul>
+  <p>Ces informations sont <strong>visibles par les autres joueurs</strong> dans le jeu. Depuis le classement, les autres joueurs peuvent aussi voir comment ta base est organisée (bâtiments et niveaux), tout comme tu peux voir la leur. Rien de ce qui t'identifie personnellement n'est affiché, sauf ce que tu décides d'écrire comme pseudo : nous te recommandons de ne pas utiliser ton vrai nom.</p>
+
+  <h3>3.4 Journal des événements du jeu</h3>
+  <p>Le jeu tient sur ton appareil un journal des actions effectuées en jeu (fin de partie, constructions et améliorations, collectes des dépôts, récompenses de mission, gelée royale dépensée pour accélérer des travaux, objets obtenus), avec ton solde de pièces, de gemmes et de gelée ainsi que ton niveau à ce moment-là. Il sert à détecter la triche et les incohérences dans l'économie du jeu. Seul un <strong>résumé</strong> (compteurs totaux et les quelque 60 dernières entrées) est envoyé à Unity Cloud Save, lié à l'identifiant anonyme. Il ne contient ni texte libre ni donnée personnelle.</p>
+
+  <h3>3.5 Statistiques de partie (Supabase, Irlande)</h3>
+  <p>À la fin de chaque partie — victoire ou défaite — le jeu envoie une ligne à une base de données appartenant à Rauxa Games, hébergée chez Supabase en Irlande (Union européenne), avec exactement ces champs :</p>
+  <table>
+    <tr><th>Champ</th><th>Contenu</th></tr>
+    <tr><td>Identifiant de joueur</td><td>L'identifiant anonyme du point 3.1</td></tr>
+    <tr><td>Pseudo</td><td>Comme au point 3.3</td></tr>
+    <tr><td>Niveau</td><td>Niveau joué</td></tr>
+    <tr><td>Victoire</td><td>Oui / non</td></tr>
+    <tr><td>Vagues</td><td>Vague atteinte</td></tr>
+    <tr><td>Pièces</td><td>Pièces collectées pendant la partie</td></tr>
+    <tr><td>Durée</td><td>Durée de la partie en secondes</td></tr>
+    <tr><td>Version</td><td>Version de l'application</td></tr>
+    <tr><td>Plateforme</td><td>Par exemple « Android »</td></tr>
+  </table>
+  <p>Le serveur ajoute la date et l'heure. Nous nous en servons pour voir quels niveaux sont trop difficiles ou trop faciles et améliorer le jeu. Aucun SDK d'analyse tiers ni aucun identifiant publicitaire n'intervient.</p>
+
+  <h3>3.6 Publicités (Google AdMob)</h3>
+  <p>Le jeu affiche des <strong>publicités avec récompense</strong> de Google AdMob : tu décides de les regarder ou non en échange d'une récompense dans le jeu. Pour les diffuser, Google peut traiter l'<strong>identifiant publicitaire</strong> de ton appareil, ton adresse IP et des informations techniques sur l'appareil et l'application, conformément à sa propre politique de confidentialité.</p>
+  <p>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le <strong>formulaire de consentement de Google (UMP)</strong> s'affiche avant la première publicité ; tu peux y accepter ou refuser les publicités personnalisées. Tu peux modifier ton choix à tout moment depuis les Réglages du jeu. Si tu refuses la personnalisation, tu continueras à voir des publicités, mais elles ne seront pas basées sur ton profil.</p>
+  <p>En savoir plus : <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Règles de confidentialité de Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Comment Google utilise les informations des sites et applications qui utilisent ses services</a>.</p>
+
+  <h3>3.7 Connexions techniques</h3>
+  <p>Pour empêcher d'accélérer la construction de la base en changeant l'horloge de l'appareil, le jeu demande l'heure à un serveur : il envoie une requête vide à Google ou à Cloudflare et ne lit que l'en-tête de date de la réponse. Comme pour toute connexion Internet, ces serveurs voient l'adresse IP de l'appareil ; le jeu ne leur envoie rien d'autre.</p>
+  <p>Le jeu ne demande aucune autorisation système particulière : il n'accède ni à ta position, ni à tes contacts, ni à l'appareil photo, ni au micro, ni aux fichiers.</p>
+
+  <h2>4. Base juridique (RGPD)</h2>
+  <ul>
+    <li><strong>Progression dans le cloud, classement, journal des événements et statistiques de partie :</strong> exécution du service que tu demandes en jouant (art. 6.1.b du RGPD) et notre intérêt légitime à maintenir un jeu fonctionnel, équitable et équilibré (art. 6.1.f).</li>
+    <li><strong>Publicités personnalisées :</strong> ton consentement (art. 6.1.a), donné ou retiré dans le formulaire de Google.</li>
+    <li><strong>Publicités non personnalisées :</strong> intérêt légitime à financer un jeu gratuit.</li>
+  </ul>
+
+  <h2>5. Combien de temps nous conservons tes données</h2>
+  <ul>
+    <li><strong>Progression dans le cloud, classement et résumé des événements :</strong> tant que ton identifiant de joueur reste actif, c'est-à-dire tant que le jeu est installé et que tu ne nous as pas demandé de le supprimer. Un identifiant qui n'est plus utilisé devient inerte : plus aucun appareil ne peut y accéder.</li>
+    <li><strong>Statistiques de partie :</strong> elles sont conservées pour des analyses agrégées. Lorsque nous recevons une demande de suppression, nous effaçons les lignes liées à ton identifiant.</li>
+    <li><strong>Données publicitaires :</strong> selon les durées de conservation de Google.</li>
+  </ul>
+
+  <h2>6. Avec qui nous partageons les données</h2>
+  <p>Uniquement avec les prestataires qui font fonctionner le jeu, et seulement à cette fin :</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services : Authentication, Cloud Save, Leaderboards, Cloud Code) — identité anonyme, progression, classement.</li>
+    <li><strong>Supabase, Inc.</strong> (base de données hébergée en Irlande, UE) — statistiques de partie.</li>
+    <li><strong>Google</strong> (AdMob et UMP) — publicités et consentement.</li>
+  </ul>
+  <p><strong>Nous ne vendons pas tes données</strong> et ne les cédons pas à des tiers à des fins de marketing. Nous ne divulguerions des informations que si la loi ou une autorité compétente nous y obligeait.</p>
+
+  <h2>7. Transferts internationaux</h2>
+  <p>Les statistiques de partie sont stockées en Irlande. Unity et Google peuvent traiter des données sur des serveurs situés hors de l'Union européenne (par exemple aux États-Unis) ; dans ce cas, ils s'appuient sur les <strong>clauses contractuelles types</strong> approuvées par la Commission européenne et sur les autres garanties prévues par le RGPD.</p>
+
+  <h2>8. Tes droits</h2>
+  <p>Tu as le droit d'accéder à tes données, de les rectifier, de les faire effacer, de t'opposer à leur traitement ou de le limiter, et de les recevoir dans un format portable. Tu peux aussi introduire une réclamation auprès de l'<a href="https://www.apda.ad" rel="noopener" target="_blank">Agence andorrane de protection des données</a> ou de l'autorité de contrôle de ton pays.</p>
+  <div class="note">
+    <p>Pour les exercer, écris à <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> en indiquant le <strong>pseudo</strong> que tu utilises au classement (Réglages → Profil) et, si tu l'as sous la main, ton identifiant de joueur. Le pseudo automatique « Heroi-XXXXXX » en contient déjà les premiers caractères. Sans cette référence, nous ne pouvons pas retrouver tes données, car nous n'avons aucun autre moyen de savoir qui tu es. Nous répondrons dans un délai d'un mois.</p>
+  </div>
+  <p>Désinstaller le jeu, ou effacer ses données depuis les paramètres d'Android, supprime toutes les données locales de l'appareil. Si tu veux aussi que la copie dans le cloud, ton entrée au classement et les statistiques liées à ton identifiant de joueur soient supprimées, demande-le par e-mail et nous le ferons dans un délai d'un mois.</p>
+
+  <h2>9. Mineurs</h2>
+  <p>AntDefender convient à tous les publics. Nous ne demandons pas l'âge et ne collectons pas de données permettant d'identifier des mineurs, et le jeu ne propose aucun achat. Les publicités sont diffusées via Google AdMob selon ses règles de contenu adapté aux familles. Si tu es parent ou tuteur et que tu penses qu'un mineur nous a fourni des données personnelles (par exemple dans un pseudo), écris-nous et nous les supprimerons.</p>
+
+  <h2>10. Modifications de cette politique</h2>
+  <p>Si nous changeons la façon dont nous traitons les données, nous mettrons à jour cette page et la date indiquée en haut. En cas de changement important, nous te préviendrons aussi dans le jeu.</p>
+</section>
+
+<!-- ═══════════════════════════════ DEUTSCH ══════════════════════════════ -->
+<section class="lang-block" id="de" lang="de" data-title="Datenschutzerklärung — AntDefender">
+  <h1>Datenschutzerklärung von AntDefender</h1>
+  <p class="updated">Letzte Aktualisierung: 20. September 2026</p>
+
+  <h2>1. Wer wir sind</h2>
+  <p><strong>AntDefender</strong> ist ein Android-Spiel, das von <strong>Rauxa Games</strong> mit Sitz in Andorra entwickelt und veröffentlicht wird. Rauxa Games ist der Verantwortliche für die in dieser Erklärung beschriebene Datenverarbeitung.</p>
+  <ul>
+    <li>Kontakt: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>App-ID bei Google Play: <code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. Kurz gesagt</h2>
+  <ul>
+    <li>Du brauchst kein Konto, und wir fragen nie nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer.</li>
+    <li>Das Spiel ist kostenlos und hat in der aktuellen Version keine In-App-Käufe. Es finanziert sich durch Werbung mit Belohnung: Du entscheidest, ob du sie ansiehst.</li>
+    <li>Dein Fortschritt wird unter einer anonymen Kennung in der Cloud gesichert, damit du ihn bei einer Neuinstallation nicht verlierst.</li>
+    <li>In der Rangliste sind der von dir gewählte Spitzname, dein Land (Zwei-Buchstaben-Code) und deine Trophäen zu sehen.</li>
+    <li>Wir erfassen Spielstatistiken (Level, Sieg oder Niederlage, Dauer …), um das Spiel auszubalancieren, auf Servern in der Europäischen Union.</li>
+    <li>Wir verkaufen deine Daten niemals.</li>
+  </ul>
+
+  <h2>3. Welche Daten wir verarbeiten und warum</h2>
+
+  <h3>3.1 Anonyme Spielerkennung (Unity Authentication)</h3>
+  <p>Wenn du das Spiel öffnest, wird eine anonyme Sitzung bei Unity Authentication gestartet, einem Dienst der Unity Gaming Services. Unity weist deinem Gerät eine <strong>zufällige Spielerkennung</strong> zu; damit sind weder Konto, Passwort, E-Mail-Adresse noch Name verknüpft. Diese Kennung ist der Faden, der deinen Cloud-Fortschritt, deine Position in der Rangliste und deine Spielstatistiken verbindet. Wenn du die App-Daten löschst oder deinen Fortschritt in den Einstellungen zurücksetzt, erhält das Gerät eine neue Kennung.</p>
+
+  <h3>3.2 Spielfortschritt in der Cloud (Unity Cloud Save)</h3>
+  <p>Damit du dein Spiel nach einer Neuinstallation oder einem Gerätewechsel wiederherstellen kannst, speichern wir eine Kopie deines Fortschritts in Unity Cloud Save, verknüpft mit der anonymen Kennung: erreichtes Level und Sterne pro Level; Münzen, Edelsteine und Gelée Royale; Anordnung und Stufe der Gebäude in deiner Basis; Verbesserungen und freigeschaltete Helden; bereits gesehene Tutorial-Tipps; und deine Spieleinstellungen (Lautstärke, Sprache, Vibration). Der Spitzname aus Abschnitt 3.3 wird mitgespeichert. Die Kopie wird automatisch hochgeladen, wenn du das Spiel in den Hintergrund schickst oder den Bildschirm wechselst.</p>
+
+  <h3>3.3 Rangliste (Unity Leaderboards)</h3>
+  <p>Wenn du Level schaffst, werden deine Trophäen an die weltweite Rangliste und an die deines Landes übermittelt. Zusammen mit der Punktzahl wird Folgendes veröffentlicht:</p>
+  <ul>
+    <li>Der <strong>Spitzname</strong>, den du unter Einstellungen → Profil gewählt hast (3 bis 15 Zeichen). Hast du keinen gewählt, wird ein automatischer Name wie „Heroi-XXXXXX“ verwendet, der aus der Spielerkennung abgeleitet ist.</li>
+    <li>Dein <strong>Land</strong> als ISO-Code mit zwei Buchstaben (zum Beispiel „AD“ oder „ES“). Es wird <strong>einmalig</strong> aus den Regionaleinstellungen des Geräts abgeleitet — nicht aus GPS oder deiner IP-Adresse — und danach nicht mehr geändert. Lässt es sich nicht bestimmen, wird „ZZ“ verwendet.</li>
+    <li>Deine <strong>Trophäen</strong> (Summe aus Level × Sterne über die geschafften Level).</li>
+  </ul>
+  <p>Diese Angaben sind für <strong>andere Spieler</strong> im Spiel <strong>sichtbar</strong>. Über die Rangliste können andere Spieler auch sehen, wie deine Basis aufgebaut ist (Gebäude und ihre Stufen), so wie du ihre sehen kannst. Es wird nichts angezeigt, was dich persönlich identifiziert, außer dem, was du selbst als Spitznamen eingibst — wir empfehlen, nicht deinen echten Namen zu verwenden.</p>
+
+  <h3>3.4 Ereignisprotokoll des Spiels</h3>
+  <p>Das Spiel führt auf deinem Gerät ein Protokoll der Aktionen im Spiel (Ende einer Partie, Bauten und Verbesserungen, Einsammeln aus den Lagern, Missionsbelohnungen, zum Beschleunigen von Arbeiten ausgegebenes Gelée Royale, erhaltene Gegenstände), zusammen mit deinem Stand an Münzen, Edelsteinen und Gelée Royale und deinem Level zu diesem Zeitpunkt. Es dient dazu, Betrug und Unstimmigkeiten in der Spielökonomie zu erkennen. Nur eine <strong>Zusammenfassung</strong> (Gesamtzähler und die letzten etwa 60 Einträge) wird in Unity Cloud Save hochgeladen, verknüpft mit der anonymen Kennung. Sie enthält weder Freitext noch personenbezogene Daten.</p>
+
+  <h3>3.5 Spielstatistiken (Supabase, Irland)</h3>
+  <p>Am Ende jeder Partie — ob Sieg oder Niederlage — sendet das Spiel eine Zeile an eine Datenbank von Rauxa Games, die bei Supabase in Irland (Europäische Union) gehostet wird, mit genau diesen Feldern:</p>
+  <table>
+    <tr><th>Feld</th><th>Inhalt</th></tr>
+    <tr><td>Spielerkennung</td><td>Die anonyme Kennung aus 3.1</td></tr>
+    <tr><td>Spitzname</td><td>Wie in 3.3</td></tr>
+    <tr><td>Level</td><td>Gespieltes Level</td></tr>
+    <tr><td>Sieg</td><td>Ja / nein</td></tr>
+    <tr><td>Wellen</td><td>Erreichte Welle</td></tr>
+    <tr><td>Münzen</td><td>In der Partie gesammelte Münzen</td></tr>
+    <tr><td>Dauer</td><td>Länge der Partie in Sekunden</td></tr>
+    <tr><td>Version</td><td>Version der App</td></tr>
+    <tr><td>Plattform</td><td>Zum Beispiel „Android“</td></tr>
+  </table>
+  <p>Der Server fügt Datum und Uhrzeit hinzu. Wir nutzen das, um zu sehen, welche Level zu schwer oder zu leicht sind, und das Spiel zu verbessern. Es ist kein Analyse-SDK eines Drittanbieters und keine Werbe-ID beteiligt.</p>
+
+  <h3>3.6 Werbung (Google AdMob)</h3>
+  <p>Das Spiel zeigt <strong>Werbung mit Belohnung</strong> von Google AdMob: Du entscheidest, ob du sie im Tausch gegen eine Belohnung im Spiel ansiehst. Um sie auszuliefern, kann Google die <strong>Werbe-ID</strong> deines Geräts, die IP-Adresse sowie technische Informationen über Gerät und App gemäß seiner eigenen Datenschutzerklärung verarbeiten.</p>
+  <p>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz wird vor der ersten Anzeige das <strong>Einwilligungsformular von Google (UMP)</strong> angezeigt, in dem du personalisierte Werbung annehmen oder ablehnen kannst. Du kannst deine Entscheidung jederzeit in den Einstellungen des Spiels ändern. Wenn du die Personalisierung ablehnst, siehst du weiterhin Werbung, nur nicht auf Grundlage deines Profils.</p>
+  <p>Mehr dazu: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Datenschutzerklärung von Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Wie Google Informationen von Websites und Apps verwendet, die seine Dienste nutzen</a>.</p>
+
+  <h3>3.7 Technische Verbindungen</h3>
+  <p>Damit der Bau der Basis nicht durch Verstellen der Geräteuhr beschleunigt werden kann, fragt das Spiel die Uhrzeit bei einem Server ab: Es sendet eine leere Anfrage an Google oder Cloudflare und liest nur die Datumsangabe im Kopf der Antwort. Wie bei jeder Internetverbindung sehen diese Server die IP-Adresse des Geräts; sonst sendet das Spiel ihnen nichts.</p>
+  <p>Das Spiel verlangt keine besonderen Systemberechtigungen: Es greift weder auf deinen Standort, deine Kontakte, die Kamera, das Mikrofon noch auf Dateien zu.</p>
+
+  <h2>4. Rechtsgrundlage (DSGVO)</h2>
+  <ul>
+    <li><strong>Cloud-Fortschritt, Rangliste, Ereignisprotokoll und Spielstatistiken:</strong> Erbringung des Dienstes, den du durch das Spielen anforderst (Art. 6 Abs. 1 lit. b DSGVO), und unser berechtigtes Interesse an einem funktionierenden, fairen und ausgewogenen Spiel (Art. 6 Abs. 1 lit. f).</li>
+    <li><strong>Personalisierte Werbung:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a), die du über das Formular von Google erteilst oder widerrufst.</li>
+    <li><strong>Nicht personalisierte Werbung:</strong> berechtigtes Interesse an der Finanzierung eines kostenlosen Spiels.</li>
+  </ul>
+
+  <h2>5. Wie lange wir deine Daten aufbewahren</h2>
+  <ul>
+    <li><strong>Cloud-Fortschritt, Rangliste und Ereigniszusammenfassung:</strong> solange deine Spielerkennung aktiv ist — also solange das Spiel installiert ist und du uns nicht um Löschung gebeten hast. Eine nicht mehr genutzte Kennung wird inaktiv: Kein Gerät kann mehr darauf zugreifen.</li>
+    <li><strong>Spielstatistiken:</strong> werden für zusammengefasste Auswertungen aufbewahrt. Wenn wir einen Löschantrag erhalten, entfernen wir die mit deiner Kennung verknüpften Zeilen.</li>
+    <li><strong>Werbedaten:</strong> gemäß den Aufbewahrungsfristen von Google.</li>
+  </ul>
+
+  <h2>6. Mit wem wir Daten teilen</h2>
+  <p>Nur mit den Anbietern, die das Spiel betreiben, und nur zu diesem Zweck:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Cloud Save, Leaderboards, Cloud Code) — anonyme Identität, Fortschritt, Rangliste.</li>
+    <li><strong>Supabase, Inc.</strong> (in Irland, EU, gehostete Datenbank) — Spielstatistiken.</li>
+    <li><strong>Google</strong> (AdMob und UMP) — Werbung und Einwilligung.</li>
+  </ul>
+  <p><strong>Wir verkaufen deine Daten nicht</strong> und geben sie nicht zu Marketingzwecken an Dritte weiter. Wir würden Informationen nur offenlegen, wenn uns das Gesetz oder eine zuständige Behörde dazu verpflichtet.</p>
+
+  <h2>7. Internationale Übermittlungen</h2>
+  <p>Die Spielstatistiken werden in Irland gespeichert. Unity und Google können Daten auf Servern außerhalb der Europäischen Union verarbeiten (zum Beispiel in den USA); in diesen Fällen stützen sie sich auf die von der Europäischen Kommission genehmigten <strong>Standardvertragsklauseln</strong> und die weiteren in der DSGVO vorgesehenen Garantien.</p>
+
+  <h2>8. Deine Rechte</h2>
+  <p>Du hast das Recht auf Auskunft über deine Daten, auf Berichtigung und Löschung, auf Widerspruch gegen die Verarbeitung oder deren Einschränkung sowie darauf, die Daten in einem übertragbaren Format zu erhalten. Du kannst außerdem Beschwerde bei der <a href="https://www.apda.ad" rel="noopener" target="_blank">andorranischen Datenschutzbehörde</a> oder bei der Aufsichtsbehörde deines Landes einlegen.</p>
+  <div class="note">
+    <p>Um sie auszuüben, schreibe an <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> und nenne den <strong>Spitznamen</strong>, den du in der Rangliste verwendest (Einstellungen → Profil), und, falls du sie zur Hand hast, deine Spielerkennung. Der automatische Spitzname „Heroi-XXXXXX“ enthält bereits deren erste Zeichen. Ohne diese Angabe können wir deine Daten nicht finden, weil wir keine andere Möglichkeit haben zu erkennen, wer du bist. Wir antworten innerhalb eines Monats.</p>
+  </div>
+  <p>Wenn du das Spiel deinstallierst oder seine Daten in den Android-Einstellungen löschst, werden alle lokalen Daten auf dem Gerät entfernt. Wenn auch die Kopie in der Cloud, dein Eintrag in der Rangliste und die mit deiner Spielerkennung verknüpften Statistiken gelöscht werden sollen, bitte uns per E-Mail darum; wir erledigen das innerhalb eines Monats.</p>
+
+  <h2>9. Minderjährige</h2>
+  <p>AntDefender ist für alle Altersgruppen geeignet. Wir fragen nicht nach dem Alter und erheben keine Daten, um Minderjährige zu identifizieren, und das Spiel hat keine Käufe. Werbung wird über Google AdMob gemäß dessen Richtlinien für familienfreundliche Inhalte ausgeliefert. Wenn du Elternteil oder Vormund bist und glaubst, dass ein Kind uns personenbezogene Daten mitgeteilt hat (zum Beispiel in einem Spitznamen), schreibe uns, und wir löschen sie.</p>
+
+  <h2>10. Änderungen dieser Erklärung</h2>
+  <p>Wenn wir die Art der Datenverarbeitung ändern, aktualisieren wir diese Seite und das Datum oben. Bei wesentlichen Änderungen informieren wir dich auch im Spiel.</p>
+</section>
+
+<!-- ═══════════════════════════════ PORTUGUÊS ════════════════════════════ -->
+<section class="lang-block" id="pt" lang="pt" data-title="Política de privacidade — AntDefender">
+  <h1>Política de privacidade do AntDefender</h1>
+  <p class="updated">Última atualização: 20 de setembro de 2026</p>
+
+  <h2>1. Quem somos</h2>
+  <p><strong>AntDefender</strong> é um jogo para Android desenvolvido e publicado pela <strong>Rauxa Games</strong>, com sede em Andorra. A Rauxa Games é a responsável pelo tratamento dos dados descritos nesta política.</p>
+  <ul>
+    <li>Contacto: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Identificador da aplicação no Google Play: <code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. Em poucas palavras</h2>
+  <ul>
+    <li>Não precisas de conta e nunca pedimos o teu nome, e-mail ou número de telefone.</li>
+    <li>O jogo é gratuito e, na versão atual, não tem compras na aplicação. É financiado por anúncios com recompensa: tu escolhes se os queres ver.</li>
+    <li>O teu progresso é guardado na nuvem com um identificador anónimo, para não o perderes se reinstalares o jogo.</li>
+    <li>A classificação mostra a alcunha que escolheres, o teu país (código de duas letras) e os teus troféus.</li>
+    <li>Recolhemos estatísticas de partida (nível, vitória ou derrota, duração…) para equilibrar o jogo, em servidores na União Europeia.</li>
+    <li>Nunca vendemos os teus dados.</li>
+  </ul>
+
+  <h2>3. Que dados tratamos e porquê</h2>
+
+  <h3>3.1 Identificador anónimo de jogador (Unity Authentication)</h3>
+  <p>Quando abres o jogo, é iniciada uma sessão anónima no Unity Authentication, um serviço do Unity Gaming Services. A Unity atribui ao teu dispositivo um <strong>código de jogador aleatório</strong>; não há conta, palavra-passe, e-mail nem nome associados. Esse código é o fio que liga o teu progresso na nuvem, a tua posição na classificação e as tuas estatísticas de partida. Se apagares os dados da aplicação ou reiniciares o progresso nas Definições, o dispositivo recebe um código novo.</p>
+
+  <h3>3.2 Progresso do jogo na nuvem (Unity Cloud Save)</h3>
+  <p>Para poderes recuperar o jogo depois de o reinstalar ou de mudar de dispositivo, guardamos uma cópia do teu progresso no Unity Cloud Save, associada ao identificador anónimo: nível alcançado e estrelas por nível; moedas, gemas e geleia real; disposição e nível dos edifícios da tua base; melhorias e heróis desbloqueados; dicas do tutorial já vistas; e as tuas preferências de jogo (volume, idioma, vibração). A alcunha da secção 3.3 vai incluída. A cópia é enviada automaticamente quando pões o jogo em segundo plano ou mudas de ecrã.</p>
+
+  <h3>3.3 Classificação (Unity Leaderboards)</h3>
+  <p>Quando superas níveis, os teus troféus são enviados para a classificação mundial e para a do teu país. Juntamente com a pontuação, é publicado o seguinte:</p>
+  <ul>
+    <li>A <strong>alcunha</strong> que escolheste em Definições → Perfil (de 3 a 15 caracteres). Se não tiveres escolhido nenhuma, usa-se um nome automático do tipo «Heroi-XXXXXX», derivado do código de jogador.</li>
+    <li>O teu <strong>país</strong>, como código ISO de duas letras (por exemplo «AD» ou «ES»). É deduzido <strong>uma única vez</strong> das definições regionais do dispositivo — não do GPS nem do teu endereço IP — e depois fica fixo. Se não for possível determiná-lo, usa-se «ZZ».</li>
+    <li>Os teus <strong>troféus</strong> (soma de nível × estrelas dos níveis que superaste).</li>
+  </ul>
+  <p>Estas informações são <strong>visíveis para os outros jogadores</strong> dentro do jogo. A partir da classificação, os outros jogadores também podem ver como a tua base está organizada (edifícios e respetivos níveis), tal como tu podes ver a deles. Não é mostrado nada que te identifique pessoalmente, exceto o que decidires escrever como alcunha: recomendamos que não uses o teu nome verdadeiro.</p>
+
+  <h3>3.4 Registo de eventos do jogo</h3>
+  <p>O jogo mantém no teu dispositivo um registo das ações realizadas no jogo (fim de partida, construções e melhorias, recolhas dos depósitos, recompensas de missão, geleia real gasta para acelerar obras, objetos obtidos), juntamente com o teu saldo de moedas, gemas e geleia e o teu nível nesse momento. Serve para detetar batota e incoerências na economia do jogo. Apenas um <strong>resumo</strong> (contadores totais e as últimas cerca de 60 entradas) é enviado para o Unity Cloud Save, associado ao identificador anónimo. Não contém texto livre nem dados pessoais.</p>
+
+  <h3>3.5 Estatísticas de partida (Supabase, Irlanda)</h3>
+  <p>No fim de cada partida — vitória ou derrota — o jogo envia uma linha para uma base de dados da Rauxa Games alojada na Supabase, na Irlanda (União Europeia), com exatamente estes campos:</p>
+  <table>
+    <tr><th>Campo</th><th>Conteúdo</th></tr>
+    <tr><td>Código de jogador</td><td>O identificador anónimo do ponto 3.1</td></tr>
+    <tr><td>Alcunha</td><td>Como no ponto 3.3</td></tr>
+    <tr><td>Nível</td><td>Nível jogado</td></tr>
+    <tr><td>Vitória</td><td>Sim / não</td></tr>
+    <tr><td>Vagas</td><td>Vaga alcançada</td></tr>
+    <tr><td>Moedas</td><td>Moedas recolhidas durante a partida</td></tr>
+    <tr><td>Duração</td><td>Duração da partida em segundos</td></tr>
+    <tr><td>Versão</td><td>Versão da aplicação</td></tr>
+    <tr><td>Plataforma</td><td>Por exemplo «Android»</td></tr>
+  </table>
+  <p>O servidor acrescenta a data e a hora. Usamos estes dados para ver que níveis são demasiado difíceis ou demasiado fáceis e melhorar o jogo. Não intervém nenhum SDK de análise de terceiros nem nenhum identificador de publicidade.</p>
+
+  <h3>3.6 Anúncios (Google AdMob)</h3>
+  <p>O jogo mostra <strong>anúncios com recompensa</strong> do Google AdMob: tu decides se os vês em troca de uma recompensa dentro do jogo. Para os apresentar, a Google pode tratar o <strong>identificador de publicidade</strong> do teu dispositivo, o endereço IP e informações técnicas sobre o dispositivo e a aplicação, de acordo com a sua própria política de privacidade.</p>
+  <p>No Espaço Económico Europeu, no Reino Unido e na Suíça, antes do primeiro anúncio aparece o <strong>formulário de consentimento da Google (UMP)</strong>, onde podes aceitar ou recusar os anúncios personalizados. Podes alterar a tua escolha em qualquer momento nas Definições do jogo. Se recusares a personalização, continuarás a ver anúncios, mas não baseados no teu perfil.</p>
+  <p>Mais informações: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Política de Privacidade da Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Como a Google utiliza as informações de sites ou aplicações que usam os seus serviços</a>.</p>
+
+  <h3>3.7 Ligações técnicas</h3>
+  <p>Para impedir que se acelere a construção da base alterando o relógio do dispositivo, o jogo pede a hora a um servidor: faz um pedido vazio à Google ou à Cloudflare e lê apenas o cabeçalho de data da resposta. Como em qualquer ligação à Internet, esses servidores veem o endereço IP do dispositivo; o jogo não lhes envia mais nada.</p>
+  <p>O jogo não pede nenhuma permissão especial do sistema: não acede à tua localização, aos contactos, à câmara, ao microfone nem aos ficheiros.</p>
+
+  <h2>4. Base jurídica (RGPD)</h2>
+  <ul>
+    <li><strong>Progresso na nuvem, classificação, registo de eventos e estatísticas de partida:</strong> execução do serviço que pedes ao jogar (art. 6.º, n.º 1, alínea b), do RGPD) e o nosso interesse legítimo em manter o jogo funcional, justo e equilibrado (art. 6.º, n.º 1, alínea f)).</li>
+    <li><strong>Anúncios personalizados:</strong> o teu consentimento (art. 6.º, n.º 1, alínea a)), dado ou retirado no formulário da Google.</li>
+    <li><strong>Anúncios não personalizados:</strong> interesse legítimo em financiar um jogo gratuito.</li>
+  </ul>
+
+  <h2>5. Durante quanto tempo conservamos os teus dados</h2>
+  <ul>
+    <li><strong>Progresso na nuvem, classificação e resumo de eventos:</strong> enquanto o teu código de jogador continuar ativo, ou seja, enquanto tiveres o jogo instalado e não nos tiveres pedido para o apagar. Um código que deixa de ser usado fica inerte: nenhum dispositivo volta a ter acesso a ele.</li>
+    <li><strong>Estatísticas de partida:</strong> são conservadas para análise agregada. Quando recebemos um pedido de eliminação, apagamos as linhas associadas ao teu código.</li>
+    <li><strong>Dados de anúncios:</strong> de acordo com os prazos de conservação da Google.</li>
+  </ul>
+
+  <h2>6. Com quem partilhamos os dados</h2>
+  <p>Apenas com os fornecedores que fazem o jogo funcionar, e só para essa finalidade:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Cloud Save, Leaderboards, Cloud Code) — identidade anónima, progresso, classificação.</li>
+    <li><strong>Supabase, Inc.</strong> (base de dados alojada na Irlanda, UE) — estatísticas de partida.</li>
+    <li><strong>Google</strong> (AdMob e UMP) — anúncios e consentimento.</li>
+  </ul>
+  <p><strong>Não vendemos os teus dados</strong> nem os cedemos a terceiros para fins de marketing. Só divulgaríamos informações se a lei ou uma autoridade competente nos obrigasse.</p>
+
+  <h2>7. Transferências internacionais</h2>
+  <p>As estatísticas de partida ficam armazenadas na Irlanda. A Unity e a Google podem tratar dados em servidores fora da União Europeia (por exemplo, nos Estados Unidos); nesses casos, baseiam-se nas <strong>cláusulas contratuais-tipo</strong> aprovadas pela Comissão Europeia e nas demais garantias previstas no RGPD.</p>
+
+  <h2>8. Os teus direitos</h2>
+  <p>Tens o direito de aceder aos teus dados, de os retificar, de pedir que sejam apagados, de te opores ao tratamento ou de o limitares, e de os receberes num formato portátil. Também podes apresentar uma reclamação junto da <a href="https://www.apda.ad" rel="noopener" target="_blank">Agência Andorrana de Proteção de Dados</a> ou da autoridade de controlo do teu país.</p>
+  <div class="note">
+    <p>Para os exerceres, escreve para <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> indicando a <strong>alcunha</strong> que usas na classificação (Definições → Perfil) e, se o tiveres à mão, o teu código de jogador. A alcunha automática «Heroi-XXXXXX» já contém os primeiros caracteres desse código. Sem esta referência não conseguimos localizar os teus dados, porque não temos outra forma de saber quem és. Responderemos no prazo de um mês.</p>
+  </div>
+  <p>Desinstalar o jogo, ou apagar os dados dele nas definições do Android, elimina todos os dados locais do dispositivo. Se também quiseres que a cópia na nuvem, a tua entrada na classificação e as estatísticas associadas ao teu código de jogador sejam eliminadas, pede-nos por e-mail e fá-lo-emos no prazo de um mês.</p>
+
+  <h2>9. Menores</h2>
+  <p>O AntDefender é adequado para todas as idades. Não pedimos a idade nem recolhemos dados para identificar menores, e o jogo não tem compras. Os anúncios são apresentados através do Google AdMob, de acordo com as suas políticas de conteúdo adequado para famílias. Se és pai, mãe ou tutor e achas que um menor nos forneceu dados pessoais (por exemplo, numa alcunha), escreve-nos e eliminá-los-emos.</p>
+
+  <h2>10. Alterações a esta política</h2>
+  <p>Se mudarmos a forma como tratamos os dados, atualizaremos esta página e a data indicada no topo. Em caso de alterações relevantes, também te avisaremos dentro do jogo.</p>
+</section>
+
+<!-- ═══════════════════════════════ РУССКИЙ ══════════════════════════════ -->
+<section class="lang-block" id="ru" lang="ru" data-title="Политика конфиденциальности — AntDefender">
+  <h1>Политика конфиденциальности AntDefender</h1>
+  <p class="updated">Последнее обновление: 20 сентября 2026 г.</p>
+
+  <h2>1. Кто мы</h2>
+  <p><strong>AntDefender</strong> — игра для Android, которую разрабатывает и публикует студия <strong>Rauxa Games</strong>, находящаяся в Андорре. Rauxa Games является оператором (контролёром) данных, обработка которых описана в этой политике.</p>
+  <ul>
+    <li>Контакт: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Идентификатор приложения в Google Play: <code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. Коротко</h2>
+  <ul>
+    <li>Аккаунт не нужен, и мы никогда не спрашиваем имя, адрес электронной почты или номер телефона.</li>
+    <li>Игра бесплатная, и в текущей версии в ней нет покупок. Она существует за счёт рекламы с вознаграждением: смотреть её или нет, решаешь ты.</li>
+    <li>Твой прогресс сохраняется в облаке под анонимным идентификатором, чтобы он не пропал при переустановке.</li>
+    <li>В рейтинге видны выбранный тобой ник, страна (двухбуквенный код) и трофеи.</li>
+    <li>Мы собираем статистику матчей (уровень, победа или поражение, длительность…), чтобы балансировать игру; она хранится на серверах в Европейском союзе.</li>
+    <li>Мы никогда не продаём твои данные.</li>
+  </ul>
+
+  <h2>3. Какие данные мы обрабатываем и зачем</h2>
+
+  <h3>3.1 Анонимный идентификатор игрока (Unity Authentication)</h3>
+  <p>Когда ты открываешь игру, начинается анонимный сеанс в Unity Authentication — сервисе Unity Gaming Services. Unity присваивает твоему устройству <strong>случайный идентификатор игрока</strong>; с ним не связаны ни аккаунт, ни пароль, ни почта, ни имя. Этот идентификатор связывает твой прогресс в облаке, место в рейтинге и статистику матчей. Если стереть данные приложения или сбросить прогресс в Настройках, устройство получит новый идентификатор.</p>
+
+  <h3>3.2 Игровой прогресс в облаке (Unity Cloud Save)</h3>
+  <p>Чтобы ты мог восстановить игру после переустановки или смены устройства, мы храним копию твоего прогресса в Unity Cloud Save, привязанную к анонимному идентификатору: достигнутый уровень и звёзды за каждый уровень; монеты, самоцветы и маточное молочко; расположение и уровень построек на твоей базе; улучшения и открытых героев; уже показанные подсказки обучения; настройки игры (громкость, язык, вибрация). Вместе с этим сохраняется ник из раздела 3.3. Копия отправляется автоматически, когда ты сворачиваешь игру или переходишь на другой экран.</p>
+
+  <h3>3.3 Рейтинг (Unity Leaderboards)</h3>
+  <p>Когда ты проходишь уровни, твои трофеи отправляются в мировой рейтинг и в рейтинг твоей страны. Вместе с результатом публикуются:</p>
+  <ul>
+    <li><strong>Ник</strong>, выбранный в разделе Настройки → Профиль (от 3 до 15 символов). Если ник не выбран, используется автоматическое имя вида «Heroi-XXXXXX», составленное на основе идентификатора игрока.</li>
+    <li><strong>Страна</strong> в виде двухбуквенного кода ISO (например, «AD» или «ES»). Она определяется <strong>один раз</strong> по региональным настройкам устройства — не по GPS и не по IP-адресу — и после этого не меняется. Если определить её не удаётся, используется «ZZ».</li>
+    <li><strong>Трофеи</strong> (сумма «уровень × звёзды» по пройденным уровням).</li>
+  </ul>
+  <p>Эти сведения <strong>видны другим игрокам</strong> в игре. Из рейтинга другие игроки могут также посмотреть, как устроена твоя база (постройки и их уровни), — так же, как ты можешь посмотреть их базы. Ничего, что идентифицирует тебя лично, не показывается, кроме того, что ты сам введёшь в качестве ника: советуем не использовать настоящее имя.</p>
+
+  <h3>3.4 Журнал игровых событий</h3>
+  <p>Игра ведёт на твоём устройстве журнал игровых действий (окончание матча, строительство и улучшения, сбор со складов, награды за задания, маточное молочко, потраченное на ускорение работ, полученные предметы) вместе с остатком монет, самоцветов и молочка и твоим уровнем на этот момент. Он нужен, чтобы выявлять жульничество и несоответствия в игровой экономике. В Unity Cloud Save отправляется только <strong>сводка</strong> (итоговые счётчики и примерно 60 последних записей), привязанная к анонимному идентификатору. В ней нет ни свободного текста, ни персональных данных.</p>
+
+  <h3>3.5 Статистика матчей (Supabase, Ирландия)</h3>
+  <p>В конце каждого матча — и при победе, и при поражении — игра отправляет одну строку в базу данных Rauxa Games, размещённую в Supabase в Ирландии (Европейский союз), ровно с такими полями:</p>
+  <table>
+    <tr><th>Поле</th><th>Содержимое</th></tr>
+    <tr><td>Идентификатор игрока</td><td>Анонимный идентификатор из п. 3.1</td></tr>
+    <tr><td>Ник</td><td>Как в п. 3.3</td></tr>
+    <tr><td>Уровень</td><td>Сыгранный уровень</td></tr>
+    <tr><td>Победа</td><td>Да / нет</td></tr>
+    <tr><td>Волны</td><td>Достигнутая волна</td></tr>
+    <tr><td>Монеты</td><td>Монеты, собранные за матч</td></tr>
+    <tr><td>Длительность</td><td>Длительность матча в секундах</td></tr>
+    <tr><td>Версия</td><td>Версия приложения</td></tr>
+    <tr><td>Платформа</td><td>Например, «Android»</td></tr>
+  </table>
+  <p>Сервер добавляет дату и время. Эти данные помогают нам понять, какие уровни слишком сложные или слишком простые, и улучшать игру. Сторонние аналитические SDK и рекламный идентификатор здесь не используются.</p>
+
+  <h3>3.6 Реклама (Google AdMob)</h3>
+  <p>В игре показывается <strong>реклама с вознаграждением</strong> от Google AdMob: ты сам решаешь, смотреть ли её в обмен на награду в игре. Для показа рекламы Google может обрабатывать <strong>рекламный идентификатор</strong> твоего устройства, IP-адрес и технические сведения об устройстве и приложении в соответствии со своей политикой конфиденциальности.</p>
+  <p>В Европейской экономической зоне, Великобритании и Швейцарии перед первым объявлением показывается <strong>форма согласия Google (UMP)</strong>, где можно принять персонализированную рекламу или отказаться от неё. Изменить выбор можно в любой момент в Настройках игры. При отказе от персонализации реклама всё равно будет показываться, но не на основе твоего профиля.</p>
+  <p>Подробнее: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Политика конфиденциальности Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Как Google использует информацию с сайтов и из приложений, работающих с его сервисами</a>.</p>
+
+  <h3>3.7 Технические соединения</h3>
+  <p>Чтобы нельзя было ускорить строительство базы, переведя часы устройства, игра запрашивает время у сервера: она отправляет пустой запрос в Google или Cloudflare и читает только заголовок с датой из ответа. Как и при любом интернет-соединении, эти серверы видят IP-адрес устройства; больше игра им ничего не передаёт.</p>
+  <p>Игра не запрашивает никаких особых системных разрешений: у неё нет доступа к местоположению, контактам, камере, микрофону и файлам.</p>
+
+  <h2>4. Правовое основание (GDPR)</h2>
+  <ul>
+    <li><strong>Прогресс в облаке, рейтинг, журнал событий и статистика матчей:</strong> оказание услуги, которую ты запрашиваешь, когда играешь (ст. 6(1)(b) Общего регламента ЕС по защите данных, GDPR), и наш законный интерес в том, чтобы игра работала, была честной и сбалансированной (ст. 6(1)(f)).</li>
+    <li><strong>Персонализированная реклама:</strong> твоё согласие (ст. 6(1)(a)), которое даётся или отзывается в форме Google.</li>
+    <li><strong>Неперсонализированная реклама:</strong> законный интерес в финансировании бесплатной игры.</li>
+  </ul>
+
+  <h2>5. Как долго мы храним твои данные</h2>
+  <ul>
+    <li><strong>Прогресс в облаке, рейтинг и сводка событий:</strong> пока твой идентификатор игрока активен, то есть пока игра установлена и ты не попросил нас удалить данные. Идентификатор, который больше не используется, становится неактивным: ни одно устройство уже не может получить к нему доступ.</li>
+    <li><strong>Статистика матчей:</strong> хранится для обобщённого анализа. Получив запрос на удаление, мы удаляем строки, связанные с твоим идентификатором.</li>
+    <li><strong>Рекламные данные:</strong> в соответствии со сроками хранения Google.</li>
+  </ul>
+
+  <h2>6. Кому мы передаём данные</h2>
+  <p>Только поставщикам, которые обеспечивают работу игры, и только для этой цели:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Cloud Save, Leaderboards, Cloud Code) — анонимная идентификация, прогресс, рейтинг.</li>
+    <li><strong>Supabase, Inc.</strong> (база данных, размещённая в Ирландии, ЕС) — статистика матчей.</li>
+    <li><strong>Google</strong> (AdMob и UMP) — реклама и согласие.</li>
+  </ul>
+  <p><strong>Мы не продаём твои данные</strong> и не передаём их третьим лицам в маркетинговых целях. Мы раскрыли бы информацию только по требованию закона или компетентного органа.</p>
+
+  <h2>7. Международная передача данных</h2>
+  <p>Статистика матчей хранится в Ирландии. Unity и Google могут обрабатывать данные на серверах за пределами Европейского союза (например, в США); в этих случаях они опираются на <strong>стандартные договорные условия</strong>, утверждённые Европейской комиссией, и на другие гарантии, предусмотренные GDPR.</p>
+
+  <h2>8. Твои права</h2>
+  <p>Ты имеешь право получить доступ к своим данным, исправить их, добиться их удаления, возразить против обработки или ограничить её, а также получить данные в переносимом формате. Кроме того, ты можешь подать жалобу в <a href="https://www.apda.ad" rel="noopener" target="_blank">Агентство по защите данных Андорры</a> или в надзорный орган своей страны.</p>
+  <div class="note">
+    <p>Чтобы воспользоваться этими правами, напиши на <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> и укажи <strong>ник</strong>, под которым ты участвуешь в рейтинге (Настройки → Профиль), и, если он под рукой, идентификатор игрока. Автоматический ник «Heroi-XXXXXX» уже содержит его первые символы. Без этих сведений мы не сможем найти твои данные, потому что у нас нет другого способа определить, кто ты. Мы ответим в течение одного месяца.</p>
+  </div>
+  <p>Удаление игры или очистка её данных в настройках Android стирает все локальные данные на устройстве. Если ты хочешь, чтобы были удалены также копия в облаке, твоя запись в рейтинге и статистика, связанная с твоим идентификатором игрока, напиши нам по почте, и мы сделаем это в течение одного месяца.</p>
+
+  <h2>9. Несовершеннолетние</h2>
+  <p>AntDefender подходит для любого возраста. Мы не спрашиваем возраст и не собираем данные, позволяющие идентифицировать несовершеннолетних, а в игре нет покупок. Реклама показывается через Google AdMob в соответствии с его правилами в отношении контента, подходящего для семейной аудитории. Если ты родитель или опекун и считаешь, что ребёнок сообщил нам персональные данные (например, в нике), напиши нам, и мы их удалим.</p>
+
+  <h2>10. Изменения этой политики</h2>
+  <p>Если мы изменим порядок обработки данных, мы обновим эту страницу и дату вверху. О существенных изменениях мы также сообщим в игре.</p>
+</section>
+
+<!-- ═══════════════════════════════ 日本語 ════════════════════════════════ -->
+<section class="lang-block" id="ja" lang="ja" data-title="プライバシーポリシー — AntDefender">
+  <h1>AntDefender プライバシーポリシー</h1>
+  <p class="updated">最終更新日:2026年9月20日</p>
+
+  <h2>1. 運営者について</h2>
+  <p><strong>AntDefender</strong> は、アンドラに拠点を置く <strong>Rauxa Games</strong> が開発・配信する Android 向けゲームです。本ポリシーに記載するデータ処理の管理者は Rauxa Games です。</p>
+  <ul>
+    <li>お問い合わせ:<a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Google Play のアプリ ID:<code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. かんたんに言うと</h2>
+  <ul>
+    <li>アカウントは不要で、名前・メールアドレス・電話番号をお聞きすることはありません。</li>
+    <li>ゲームは無料で、現在のバージョンにはアプリ内課金がありません。リワード広告で運営しており、見るかどうかはあなたが選べます。</li>
+    <li>進行状況は匿名の識別子でクラウドにバックアップされるため、再インストールしても失われません。</li>
+    <li>ランキングには、あなたが選んだニックネーム、国(2文字のコード)、トロフィーが表示されます。</li>
+    <li>ゲームバランスの調整のため、プレイの統計(レベル、勝敗、所要時間など)を欧州連合内のサーバーに収集します。</li>
+    <li>あなたのデータを販売することは決してありません。</li>
+  </ul>
+
+  <h2>3. 取り扱うデータとその目的</h2>
+
+  <h3>3.1 匿名のプレイヤー ID(Unity Authentication)</h3>
+  <p>ゲームを開くと、Unity Gaming Services のサービスである Unity Authentication に匿名でサインインします。Unity は端末に<strong>ランダムなプレイヤー ID</strong> を割り当てます。この ID にアカウント、パスワード、メールアドレス、名前は紐づいていません。この ID が、クラウド上の進行状況、ランキングの順位、プレイの統計を結びつけます。アプリのデータを消去するか、設定から進行状況をリセットすると、端末には新しい ID が割り当てられます。</p>
+
+  <h3>3.2 クラウド上のゲーム進行状況(Unity Cloud Save)</h3>
+  <p>再インストールや機種変更の後でもゲームを復元できるよう、進行状況のコピーを匿名 ID に紐づけて Unity Cloud Save に保存します。内容は、到達したレベルとレベルごとの星、コイン・ジェム・ロイヤルゼリー、基地の建物の配置とレベル、強化と解放済みのヒーロー、表示済みのチュートリアルのヒント、ゲームの設定(音量、言語、バイブレーション)です。3.3 のニックネームも一緒に保存されます。コピーは、ゲームをバックグラウンドにしたときや画面を切り替えたときに自動的にアップロードされます。</p>
+
+  <h3>3.3 ランキング(Unity Leaderboards)</h3>
+  <p>レベルをクリアすると、トロフィーが世界ランキングとあなたの国のランキングに送信されます。スコアとともに、次の情報が公開されます。</p>
+  <ul>
+    <li>設定 → プロフィールで選んだ<strong>ニックネーム</strong>(3〜15文字)。選んでいない場合は、プレイヤー ID から作られる「Heroi-XXXXXX」のような自動の名前が使われます。</li>
+    <li><strong>国</strong>:2文字の ISO コード(例:「AD」「ES」)。端末の地域設定から<strong>一度だけ</strong>判定され(GPS や IP アドレスは使いません)、その後は固定されます。判定できない場合は「ZZ」になります。</li>
+    <li><strong>トロフィー</strong>(クリアしたレベルの「レベル × 星」の合計)。</li>
+  </ul>
+  <p>これらの情報は、ゲーム内で<strong>ほかのプレイヤーに表示されます</strong>。また、ほかのプレイヤーはランキングからあなたの基地の構成(建物とそのレベル)を見ることができ、あなたも相手の基地を見ることができます。ニックネームにご自身で入力した内容を除き、個人を特定できる情報は表示されません。本名は使わないことをおすすめします。</p>
+
+  <h3>3.4 ゲーム内イベントの記録</h3>
+  <p>ゲームは、ゲーム内の行動(プレイの終了、建設と強化、倉庫からの回収、ミッション報酬、作業の短縮に使ったロイヤルゼリー、入手したアイテム)の記録を、その時点のコイン・ジェム・ゼリーの残高とレベルとともに端末内に保存します。これは不正行為やゲーム内経済の矛盾を検出するために使われます。Unity Cloud Save にアップロードされるのは、匿名 ID に紐づいた<strong>要約</strong>(合計のカウンターと直近およそ60件の記録)のみです。自由記述のテキストや個人データは含まれません。</p>
+
+  <h3>3.5 プレイの統計(Supabase、アイルランド)</h3>
+  <p>プレイが終わるたびに(勝敗にかかわらず)、ゲームは Rauxa Games が所有し、アイルランド(欧州連合)の Supabase でホストされているデータベースに、次の項目だけを含む1行を送信します。</p>
+  <table>
+    <tr><th>項目</th><th>内容</th></tr>
+    <tr><td>プレイヤー ID</td><td>3.1 の匿名の識別子</td></tr>
+    <tr><td>ニックネーム</td><td>3.3 のとおり</td></tr>
+    <tr><td>レベル</td><td>プレイしたレベル</td></tr>
+    <tr><td>勝利</td><td>はい / いいえ</td></tr>
+    <tr><td>ウェーブ</td><td>到達したウェーブ</td></tr>
+    <tr><td>コイン</td><td>プレイ中に集めたコイン</td></tr>
+    <tr><td>所要時間</td><td>プレイ時間(秒)</td></tr>
+    <tr><td>バージョン</td><td>アプリのバージョン</td></tr>
+    <tr><td>プラットフォーム</td><td>例:「Android」</td></tr>
+  </table>
+  <p>日時はサーバーが追加します。どのレベルが難しすぎるか、簡単すぎるかを把握してゲームを改善するために使います。第三者の解析 SDK や広告 ID は使用していません。</p>
+
+  <h3>3.6 広告(Google AdMob)</h3>
+  <p>ゲームでは Google AdMob の<strong>リワード広告</strong>を表示します。ゲーム内の報酬と引き換えに見るかどうかは、あなたが決められます。広告を配信するために、Google は自社のプライバシーポリシーに従って、端末の<strong>広告 ID</strong>、IP アドレス、端末とアプリに関する技術情報を処理することがあります。</p>
+  <p>欧州経済領域、英国、スイスでは、最初の広告の前に <strong>Google の同意フォーム(UMP)</strong>が表示され、パーソナライズ広告を許可するか拒否するかを選べます。この選択は、ゲームの設定からいつでも変更できます。パーソナライズを拒否しても広告は表示されますが、あなたのプロフィールに基づくものではなくなります。</p>
+  <p>詳しくはこちら:<a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google プライバシーポリシー</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>。</p>
+
+  <h3>3.7 技術的な通信</h3>
+  <p>端末の時計を変更して基地の建設を早めることを防ぐため、ゲームはサーバーに時刻を問い合わせます。Google または Cloudflare に中身のないリクエストを送り、応答の日付ヘッダーだけを読み取ります。通常のインターネット接続と同じく、これらのサーバーには端末の IP アドレスが伝わりますが、ゲームがそれ以外の情報を送ることはありません。</p>
+  <p>ゲームは特別なシステム権限を要求しません。位置情報、連絡先、カメラ、マイク、ファイルにはアクセスしません。</p>
+
+  <h2>4. 法的根拠(GDPR)</h2>
+  <ul>
+    <li><strong>クラウド上の進行状況、ランキング、イベントの記録、プレイの統計:</strong>プレイすることであなたが求めるサービスの提供(GDPR 第6条1項(b))、およびゲームを正常・公平でバランスのとれた状態に保つという当方の正当な利益(第6条1項(f))。</li>
+    <li><strong>パーソナライズ広告:</strong>あなたの同意(第6条1項(a))。同意は Google のフォームで付与・撤回できます。</li>
+    <li><strong>パーソナライズされていない広告:</strong>無料ゲームを運営するための正当な利益。</li>
+  </ul>
+
+  <h2>5. データの保存期間</h2>
+  <ul>
+    <li><strong>クラウド上の進行状況、ランキング、イベントの要約:</strong>プレイヤー ID が有効な間、つまりゲームがインストールされていて、削除のご依頼がない間。使われなくなった ID は無効になり、どの端末からもアクセスできなくなります。</li>
+    <li><strong>プレイの統計:</strong>集計分析のために保存します。削除のご依頼を受けた場合は、あなたの ID に紐づく行を削除します。</li>
+    <li><strong>広告データ:</strong>Google の定める保存期間に従います。</li>
+  </ul>
+
+  <h2>6. データの共有先</h2>
+  <p>ゲームを動かすための事業者にのみ、その目的に限って共有します。</p>
+  <ul>
+    <li><strong>Unity Technologies</strong>(Unity Gaming Services:Authentication、Cloud Save、Leaderboards、Cloud Code)— 匿名の識別、進行状況、ランキング。</li>
+    <li><strong>Supabase, Inc.</strong>(アイルランド(EU)でホストされているデータベース)— プレイの統計。</li>
+    <li><strong>Google</strong>(AdMob と UMP)— 広告と同意。</li>
+  </ul>
+  <p><strong>あなたのデータを販売することはなく</strong>、マーケティング目的で第三者に提供することもありません。法令または権限のある機関から求められた場合にのみ、情報を開示します。</p>
+
+  <h2>7. 国外へのデータ移転</h2>
+  <p>プレイの統計はアイルランドに保存されます。Unity と Google は、欧州連合の域外(たとえば米国)のサーバーでデータを処理することがあります。その場合は、欧州委員会が承認した<strong>標準契約条項</strong>および GDPR が定めるその他の保護措置に基づいて行われます。</p>
+
+  <h2>8. あなたの権利</h2>
+  <p>あなたには、ご自身のデータへのアクセス、訂正、削除、処理への異議申立てや処理の制限、持ち運び可能な形式でのデータの受け取りを求める権利があります。また、<a href="https://www.apda.ad" rel="noopener" target="_blank">アンドラデータ保護機関</a>またはお住まいの国の監督機関に苦情を申し立てることもできます。</p>
+  <div class="note">
+    <p>これらの権利を行使するには、ランキングで使っている<strong>ニックネーム</strong>(設定 → プロフィール)と、お手元にあればプレイヤー ID を添えて、<a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> までご連絡ください。自動のニックネーム「Heroi-XXXXXX」には、プレイヤー ID の先頭の文字がすでに含まれています。ほかにあなたを特定する手段がないため、この情報がないとデータを見つけることができません。1か月以内に回答します。</p>
+  </div>
+  <p>ゲームをアンインストールするか、Android の設定からデータを消去すると、端末内のデータはすべて削除されます。クラウド上のコピー、ランキングの記録、プレイヤー ID に紐づく統計も削除したい場合は、メールでご依頼ください。1か月以内に対応します。</p>
+
+  <h2>9. お子さまについて</h2>
+  <p>AntDefender はどなたでも遊べるゲームです。年齢をお聞きすることはなく、未成年者を特定するためのデータも収集しません。ゲーム内に購入はありません。広告は Google AdMob を通じて、同社のファミリー向けコンテンツポリシーに沿って配信されます。保護者の方で、お子さまが個人情報(たとえばニックネームに)を入力したと思われる場合はご連絡ください。削除します。</p>
+
+  <h2>10. 本ポリシーの変更</h2>
+  <p>データの取り扱いを変更する場合は、このページと上部の日付を更新します。重要な変更の場合は、ゲーム内でもお知らせします。</p>
+</section>
+
+<!-- ═══════════════════════════════ 简体中文 ══════════════════════════════ -->
+<section class="lang-block" id="zh" lang="zh" data-title="隐私政策 — AntDefender">
+  <h1>AntDefender 隐私政策</h1>
+  <p class="updated">最后更新:2026年9月20日</p>
+
+  <h2>1. 我们是谁</h2>
+  <p><strong>AntDefender</strong> 是一款 Android 游戏,由总部位于安道尔的 <strong>Rauxa Games</strong> 开发并发行。Rauxa Games 是本政策所述数据处理的控制者。</p>
+  <ul>
+    <li>联系方式:<a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Google Play 上的应用 ID:<code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. 简单来说</h2>
+  <ul>
+    <li>你不需要账号,我们也从不索要你的姓名、邮箱或电话号码。</li>
+    <li>游戏免费,当前版本没有应用内购买。游戏靠激励广告维持运营:看不看由你决定。</li>
+    <li>你的进度会以匿名标识符备份到云端,重新安装也不会丢失。</li>
+    <li>排行榜会显示你选择的昵称、你的国家(两个字母的代码)和你的奖杯。</li>
+    <li>我们会收集对局统计(关卡、胜负、时长等)用于平衡游戏,数据存放在欧盟境内的服务器上。</li>
+    <li>我们绝不出售你的数据。</li>
+  </ul>
+
+  <h2>3. 我们处理哪些数据以及原因</h2>
+
+  <h3>3.1 匿名玩家 ID(Unity Authentication)</h3>
+  <p>当你打开游戏时,游戏会在 Unity Authentication(Unity Gaming Services 的一项服务)上开启匿名会话。Unity 会为你的设备分配一个<strong>随机的玩家 ID</strong>;它不关联任何账号、密码、邮箱或姓名。这个 ID 把你的云端进度、排行榜名次和对局统计联系在一起。如果你清除应用数据或在设置中重置进度,设备会获得一个新的 ID。</p>
+
+  <h3>3.2 云端游戏进度(Unity Cloud Save)</h3>
+  <p>为了让你在重新安装或更换设备后能够恢复游戏,我们会在 Unity Cloud Save 中保存一份与匿名 ID 关联的进度副本:已达到的关卡和每关的星数;金币、宝石和蜂王浆;基地中建筑的布局和等级;升级项和已解锁的英雄;已看过的教程提示;以及你的游戏偏好(音量、语言、振动)。3.3 节中的昵称也会一并保存。当你把游戏切到后台或切换界面时,副本会自动上传。</p>
+
+  <h3>3.3 排行榜(Unity Leaderboards)</h3>
+  <p>当你通过关卡时,你的奖杯会提交到全球排行榜和你所在国家的排行榜。除分数外,还会公开以下内容:</p>
+  <ul>
+    <li>你在“设置 → 个人资料”中选择的<strong>昵称</strong>(3 到 15 个字符)。如果没有选择,则使用根据玩家 ID 生成的自动名称,例如“Heroi-XXXXXX”。</li>
+    <li>你的<strong>国家</strong>:两个字母的 ISO 代码(例如“AD”或“ES”)。它<strong>只会</strong>根据设备的区域设置判断<strong>一次</strong>(不使用 GPS,也不使用你的 IP 地址),之后固定不变。如果无法判断,则使用“ZZ”。</li>
+    <li>你的<strong>奖杯</strong>(已通过关卡的“关卡 × 星数”之和)。</li>
+  </ul>
+  <p>这些信息在游戏中<strong>对其他玩家可见</strong>。其他玩家还可以从排行榜查看你的基地布局(建筑及其等级),你也可以查看他们的。除了你自己填写的昵称之外,不会显示任何可识别你个人身份的内容:建议不要使用真实姓名。</p>
+
+  <h3>3.4 游戏事件记录</h3>
+  <p>游戏会在你的设备上保存游戏内操作的记录(对局结束、建造和升级、从仓库收取、任务奖励、为加速工程而消耗的蜂王浆、获得的物品),以及当时的金币、宝石、蜂王浆余额和你的等级。它用于发现作弊行为和游戏经济中的异常。上传到 Unity Cloud Save 的只有与匿名 ID 关联的<strong>摘要</strong>(各项总计和最近约 60 条记录)。其中不包含任何自由文本和个人数据。</p>
+
+  <h3>3.5 对局统计(Supabase,爱尔兰)</h3>
+  <p>每局结束时(无论胜负),游戏会向 Rauxa Games 自有的、托管在爱尔兰(欧盟)Supabase 上的数据库发送一行数据,其中只包含以下字段:</p>
+  <table>
+    <tr><th>字段</th><th>内容</th></tr>
+    <tr><td>玩家 ID</td><td>3.1 节中的匿名标识符</td></tr>
+    <tr><td>昵称</td><td>同 3.3 节</td></tr>
+    <tr><td>关卡</td><td>所玩的关卡</td></tr>
+    <tr><td>胜利</td><td>是 / 否</td></tr>
+    <tr><td>波数</td><td>到达的波数</td></tr>
+    <tr><td>金币</td><td>本局收集的金币</td></tr>
+    <tr><td>时长</td><td>对局时长(秒)</td></tr>
+    <tr><td>版本</td><td>应用版本</td></tr>
+    <tr><td>平台</td><td>例如“Android”</td></tr>
+  </table>
+  <p>日期和时间由服务器添加。我们用这些数据了解哪些关卡太难或太容易,从而改进游戏。其中不涉及任何第三方分析 SDK,也不涉及广告 ID。</p>
+
+  <h3>3.6 广告(Google AdMob)</h3>
+  <p>游戏会展示 Google AdMob 的<strong>激励广告</strong>:由你决定是否观看,以换取游戏内奖励。为了投放广告,Google 可能会根据其自身的隐私权政策处理你设备的<strong>广告 ID</strong>、IP 地址以及设备和应用的技术信息。</p>
+  <p>在欧洲经济区、英国和瑞士,首次展示广告之前会显示 <strong>Google 的同意表单(UMP)</strong>,你可以在其中接受或拒绝个性化广告。你可以随时在游戏的设置中更改选择。如果你拒绝个性化,仍然会看到广告,只是不再基于你的个人资料。</p>
+  <p>了解更多:<a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google 隐私权政策</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google 如何使用来自使用其服务的网站或应用的信息</a>。</p>
+
+  <h3>3.7 技术连接</h3>
+  <p>为了防止通过修改设备时钟来加快基地建造,游戏会向服务器查询时间:它向 Google 或 Cloudflare 发送一个空请求,并且只读取响应中的日期标头。和任何互联网连接一样,这些服务器会看到设备的 IP 地址;除此之外,游戏不会向它们发送任何内容。</p>
+  <p>游戏不请求任何特殊的系统权限:不访问你的位置、通讯录、相机、麦克风或文件。</p>
+
+  <h2>4. 法律依据(GDPR)</h2>
+  <ul>
+    <li><strong>云端进度、排行榜、事件记录和对局统计:</strong>履行你在游戏时所请求的服务(《通用数据保护条例》(GDPR)第 6 条第 1 款 (b) 项),以及我们保持游戏正常运行、公平和平衡的合法利益(第 6 条第 1 款 (f) 项)。</li>
+    <li><strong>个性化广告:</strong>你的同意(第 6 条第 1 款 (a) 项),通过 Google 的表单给予或撤回。</li>
+    <li><strong>非个性化广告:</strong>为免费游戏提供资金的合法利益。</li>
+  </ul>
+
+  <h2>5. 你的数据保存多久</h2>
+  <ul>
+    <li><strong>云端进度、排行榜和事件摘要:</strong>只要你的玩家 ID 仍然有效,也就是说,只要你安装着游戏且没有要求我们删除。不再使用的 ID 会失效:任何设备都无法再访问它。</li>
+    <li><strong>对局统计:</strong>保留用于汇总分析。收到删除请求后,我们会删除与你的 ID 关联的数据行。</li>
+    <li><strong>广告数据:</strong>按照 Google 的保存期限。</li>
+  </ul>
+
+  <h2>6. 我们与谁共享数据</h2>
+  <p>仅与让游戏得以运行的服务商共享,并且仅用于该目的:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong>(Unity Gaming Services:Authentication、Cloud Save、Leaderboards、Cloud Code)— 匿名身份、进度、排行榜。</li>
+    <li><strong>Supabase, Inc.</strong>(托管在爱尔兰(欧盟)的数据库)— 对局统计。</li>
+    <li><strong>Google</strong>(AdMob 和 UMP)— 广告和同意。</li>
+  </ul>
+  <p><strong>我们不出售你的数据</strong>,也不会出于营销目的将其提供给第三方。只有在法律或主管机关要求时,我们才会披露信息。</p>
+
+  <h2>7. 跨境传输</h2>
+  <p>对局统计存储在爱尔兰。Unity 和 Google 可能会在欧盟以外的服务器(例如美国)上处理数据;在这种情况下,它们依据欧盟委员会批准的<strong>标准合同条款</strong>以及 GDPR 规定的其他保障措施。</p>
+
+  <h2>8. 你的权利</h2>
+  <p>你有权访问、更正你的数据,要求删除数据,反对或限制处理,并以可携带的格式获取数据。你也可以向<a href="https://www.apda.ad" rel="noopener" target="_blank">安道尔数据保护局</a>或你所在国家的监管机构提出投诉。</p>
+  <div class="note">
+    <p>如需行使这些权利,请发送邮件至 <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a>,并注明你在排行榜上使用的<strong>昵称</strong>(设置 → 个人资料),如果方便,也请附上你的玩家 ID。自动昵称“Heroi-XXXXXX”中已经包含了玩家 ID 的前几位字符。没有这些信息我们无法找到你的数据,因为我们没有其他方式知道你是谁。我们将在一个月内答复。</p>
+  </div>
+  <p>卸载游戏或在 Android 设置中清除其数据,会删除设备上的所有本地数据。如果你还希望删除云端副本、排行榜记录以及与你的玩家 ID 关联的统计数据,请通过邮件告知,我们将在一个月内处理。</p>
+
+  <h2>9. 未成年人</h2>
+  <p>AntDefender 适合所有年龄段。我们不询问年龄,也不收集用于识别未成年人的数据,游戏内没有购买项目。广告通过 Google AdMob 投放,并遵守其适合家庭的内容政策。如果你是父母或监护人,并认为未成年人向我们提供了个人数据(例如写在昵称中),请写信给我们,我们会将其删除。</p>
+
+  <h2>10. 本政策的变更</h2>
+  <p>如果我们改变数据处理方式,将更新本页面和上方的日期。如有重大变更,我们还会在游戏内通知你。</p>
+</section>
+
+<!-- ═══════════════════════════════ हिन्दी ════════════════════════════════ -->
+<section class="lang-block" id="hi" lang="hi" data-title="प्राइवेसी पॉलिसी — AntDefender">
+  <h1>AntDefender की प्राइवेसी पॉलिसी</h1>
+  <p class="updated">पिछला अपडेट: 20 सितंबर 2026</p>
+
+  <h2>1. हम कौन हैं</h2>
+  <p><strong>AntDefender</strong> एक Android गेम है, जिसे अंडोरा में स्थित <strong>Rauxa Games</strong> ने बनाया और प्रकाशित किया है। इस पॉलिसी में बताई गई डेटा प्रोसेसिंग का नियंत्रक (कंट्रोलर) Rauxa Games है।</p>
+  <ul>
+    <li>संपर्क: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>Google Play पर ऐप की आईडी: <code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. संक्षेप में</h2>
+  <ul>
+    <li>आपको अकाउंट की ज़रूरत नहीं है, और हम कभी आपका नाम, ईमेल या फ़ोन नंबर नहीं माँगते।</li>
+    <li>गेम मुफ़्त है और इसके मौजूदा वर्शन में कोई इन-ऐप ख़रीदारी नहीं है। यह इनाम वाले विज्ञापनों से चलता है: उन्हें देखना या न देखना आपकी मर्ज़ी है।</li>
+    <li>आपकी प्रगति एक गुमनाम पहचानकर्ता के तहत क्लाउड में बैकअप होती है, ताकि दोबारा इंस्टॉल करने पर वह न खोए।</li>
+    <li>लीडरबोर्ड में आपका चुना हुआ उपनाम, आपका देश (दो अक्षरों का कोड) और आपकी ट्रॉफी दिखती हैं।</li>
+    <li>गेम को संतुलित करने के लिए हम मैच के आँकड़े (लेवल, जीत या हार, अवधि…) इकट्ठा करते हैं, जो यूरोपीय संघ में स्थित सर्वरों पर रखे जाते हैं।</li>
+    <li>हम आपका डेटा कभी नहीं बेचते।</li>
+  </ul>
+
+  <h2>3. हम कौन-सा डेटा प्रोसेस करते हैं और क्यों</h2>
+
+  <h3>3.1 गुमनाम प्लेयर आईडी (Unity Authentication)</h3>
+  <p>जब आप गेम खोलते हैं, तो Unity Authentication में एक गुमनाम सेशन शुरू होता है, जो Unity Gaming Services की एक सेवा है। Unity आपके डिवाइस को एक <strong>रैंडम प्लेयर आईडी</strong> देता है; इसके साथ कोई अकाउंट, पासवर्ड, ईमेल या नाम नहीं जुड़ा होता। यही आईडी आपकी क्लाउड प्रगति, लीडरबोर्ड में आपकी जगह और आपके मैच के आँकड़ों को आपस में जोड़ती है। अगर आप ऐप का डेटा मिटाते हैं या सेटिंग्स से अपनी प्रगति रीसेट करते हैं, तो डिवाइस को नई आईडी मिलती है।</p>
+
+  <h3>3.2 क्लाउड में गेम की प्रगति (Unity Cloud Save)</h3>
+  <p>ताकि आप दोबारा इंस्टॉल करने या डिवाइस बदलने के बाद अपना गेम वापस पा सकें, हम आपकी प्रगति की एक कॉपी Unity Cloud Save में रखते हैं, जो गुमनाम आईडी से जुड़ी होती है: पहुँचा हुआ लेवल और हर लेवल के स्टार; सिक्के, रत्न और रॉयल जेली; आपके बेस की इमारतों की जगह और उनका लेवल; अपग्रेड और अनलॉक किए गए नायक; ट्यूटोरियल के देखे जा चुके सुझाव; और आपकी गेम सेटिंग (आवाज़, भाषा, वाइब्रेशन)। खंड 3.3 का उपनाम भी इसके साथ सेव होता है। जब आप गेम को बैकग्राउंड में भेजते हैं या स्क्रीन बदलते हैं, तो कॉपी अपने आप अपलोड हो जाती है।</p>
+
+  <h3>3.3 लीडरबोर्ड (Unity Leaderboards)</h3>
+  <p>जब आप लेवल पार करते हैं, तो आपकी ट्रॉफी दुनिया के लीडरबोर्ड और आपके देश के लीडरबोर्ड में भेजी जाती हैं। स्कोर के साथ-साथ यह जानकारी दिखाई जाती है:</p>
+  <ul>
+    <li>वह <strong>उपनाम</strong> जो आपने सेटिंग्स → प्रोफ़ाइल में चुना है (3 से 15 अक्षर)। अगर आपने कोई नहीं चुना है, तो प्लेयर आईडी से बना “Heroi-XXXXXX” जैसा अपने आप बना नाम इस्तेमाल होता है।</li>
+    <li>आपका <strong>देश</strong>, दो अक्षरों के ISO कोड के रूप में (जैसे “AD” या “ES”)। यह डिवाइस की क्षेत्रीय सेटिंग से <strong>सिर्फ़ एक बार</strong> तय होता है — GPS या आपके IP पते से नहीं — और फिर नहीं बदलता। अगर देश तय नहीं हो पाता, तो “ZZ” इस्तेमाल होता है।</li>
+    <li>आपकी <strong>ट्रॉफी</strong> (पार किए गए लेवलों में लेवल × स्टार का जोड़)।</li>
+  </ul>
+  <p>यह जानकारी गेम के अंदर <strong>दूसरे खिलाड़ियों को दिखती है</strong>। लीडरबोर्ड से दूसरे खिलाड़ी यह भी देख सकते हैं कि आपका बेस कैसे बना है (इमारतें और उनके लेवल), ठीक वैसे ही जैसे आप उनका बेस देख सकते हैं। ऐसा कुछ नहीं दिखाया जाता जिससे आपकी व्यक्तिगत पहचान हो, सिवाय उसके जो आप ख़ुद उपनाम में लिखें: हमारी सलाह है कि अपना असली नाम इस्तेमाल न करें।</p>
+
+  <h3>3.4 गेम की घटनाओं का रिकॉर्ड</h3>
+  <p>गेम आपके डिवाइस पर गेम के अंदर की गई गतिविधियों (मैच का अंत, निर्माण और अपग्रेड, भंडारों से संग्रह, मिशन के इनाम, काम तेज़ करने में ख़र्च की गई रॉयल जेली, मिली हुई चीज़ें) का रिकॉर्ड रखता है, साथ में उस समय के आपके सिक्के, रत्न और जेली का बैलेंस और आपका लेवल। इसका इस्तेमाल धोखाधड़ी और गेम की अर्थव्यवस्था में गड़बड़ियाँ पकड़ने के लिए होता है। Unity Cloud Save में सिर्फ़ एक <strong>सारांश</strong> (कुल गिनतियाँ और पिछली लगभग 60 एंट्री) अपलोड होता है, जो गुमनाम आईडी से जुड़ा होता है। इसमें कोई खुला टेक्स्ट या व्यक्तिगत डेटा नहीं होता।</p>
+
+  <h3>3.5 मैच के आँकड़े (Supabase, आयरलैंड)</h3>
+  <p>हर मैच के अंत में — जीत हो या हार — गेम Rauxa Games के अपने डेटाबेस में एक पंक्ति भेजता है, जो आयरलैंड (यूरोपीय संघ) में Supabase पर होस्ट है, और उसमें ठीक ये फ़ील्ड होते हैं:</p>
+  <table>
+    <tr><th>फ़ील्ड</th><th>सामग्री</th></tr>
+    <tr><td>प्लेयर आईडी</td><td>3.1 वाला गुमनाम पहचानकर्ता</td></tr>
+    <tr><td>उपनाम</td><td>जैसा 3.3 में है</td></tr>
+    <tr><td>लेवल</td><td>खेला गया लेवल</td></tr>
+    <tr><td>जीत</td><td>हाँ / नहीं</td></tr>
+    <tr><td>लहरें</td><td>जिस लहर तक पहुँचे</td></tr>
+    <tr><td>सिक्के</td><td>मैच में इकट्ठा किए गए सिक्के</td></tr>
+    <tr><td>अवधि</td><td>मैच की लंबाई, सेकंड में</td></tr>
+    <tr><td>वर्शन</td><td>ऐप का वर्शन</td></tr>
+    <tr><td>प्लैटफ़ॉर्म</td><td>जैसे “Android”</td></tr>
+  </table>
+  <p>तारीख़ और समय सर्वर जोड़ता है। इससे हम देखते हैं कि कौन-से लेवल बहुत कठिन या बहुत आसान हैं, और गेम को बेहतर बनाते हैं। इसमें किसी तीसरे पक्ष का एनालिटिक्स SDK या कोई विज्ञापन आईडी शामिल नहीं है।</p>
+
+  <h3>3.6 विज्ञापन (Google AdMob)</h3>
+  <p>गेम Google AdMob के <strong>इनाम वाले विज्ञापन</strong> दिखाता है: गेम के अंदर इनाम के बदले उन्हें देखना है या नहीं, यह आप तय करते हैं। इन्हें दिखाने के लिए Google अपनी प्राइवेसी पॉलिसी के अनुसार आपके डिवाइस की <strong>विज्ञापन आईडी</strong>, IP पता और डिवाइस व ऐप की तकनीकी जानकारी प्रोसेस कर सकता है।</p>
+  <p>यूरोपीय आर्थिक क्षेत्र, यूनाइटेड किंगडम और स्विट्ज़रलैंड में पहले विज्ञापन से पहले <strong>Google का सहमति फ़ॉर्म (UMP)</strong> दिखाया जाता है, जहाँ आप पर्सनलाइज़्ड विज्ञापनों को स्वीकार या अस्वीकार कर सकते हैं। आप अपना फ़ैसला गेम की सेटिंग्स से कभी भी बदल सकते हैं। अगर आप पर्सनलाइज़ेशन अस्वीकार करते हैं, तब भी विज्ञापन दिखेंगे, बस वे आपकी प्रोफ़ाइल पर आधारित नहीं होंगे।</p>
+  <p>ज़्यादा जानकारी: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google की निजता नीति</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google उन साइटों और ऐप्स की जानकारी का इस्तेमाल कैसे करता है जो उसकी सेवाएँ इस्तेमाल करती हैं</a>।</p>
+
+  <h3>3.7 तकनीकी कनेक्शन</h3>
+  <p>डिवाइस की घड़ी बदलकर बेस का निर्माण तेज़ करने से रोकने के लिए गेम एक सर्वर से समय पूछता है: यह Google या Cloudflare को एक ख़ाली अनुरोध भेजता है और जवाब का सिर्फ़ तारीख़ वाला हेडर पढ़ता है। किसी भी इंटरनेट कनेक्शन की तरह, ये सर्वर डिवाइस का IP पता देखते हैं; गेम उन्हें और कुछ नहीं भेजता।</p>
+  <p>गेम सिस्टम की कोई ख़ास अनुमति नहीं माँगता: यह आपकी लोकेशन, कॉन्टैक्ट, कैमरा, माइक्रोफ़ोन या फ़ाइलों तक नहीं पहुँचता।</p>
+
+  <h2>4. क़ानूनी आधार (GDPR)</h2>
+  <ul>
+    <li><strong>क्लाउड प्रगति, लीडरबोर्ड, घटनाओं का रिकॉर्ड और मैच के आँकड़े:</strong> वह सेवा देना जो आप खेलकर माँगते हैं (GDPR का अनुच्छेद 6(1)(b)) और गेम को चालू, निष्पक्ष और संतुलित बनाए रखने में हमारा वैध हित (अनुच्छेद 6(1)(f))।</li>
+    <li><strong>पर्सनलाइज़्ड विज्ञापन:</strong> आपकी सहमति (अनुच्छेद 6(1)(a)), जो Google के फ़ॉर्म से दी या वापस ली जाती है।</li>
+    <li><strong>ग़ैर-पर्सनलाइज़्ड विज्ञापन:</strong> एक मुफ़्त गेम को चलाने का ख़र्च निकालने में वैध हित।</li>
+  </ul>
+
+  <h2>5. हम आपका डेटा कितने समय तक रखते हैं</h2>
+  <ul>
+    <li><strong>क्लाउड प्रगति, लीडरबोर्ड और घटनाओं का सारांश:</strong> जब तक आपकी प्लेयर आईडी सक्रिय है — यानी जब तक गेम इंस्टॉल है और आपने हमसे उसे मिटाने को नहीं कहा है। जो आईडी अब इस्तेमाल नहीं होती वह निष्क्रिय हो जाती है: कोई भी डिवाइस उस तक दोबारा नहीं पहुँच सकता।</li>
+    <li><strong>मैच के आँकड़े:</strong> सामूहिक विश्लेषण के लिए रखे जाते हैं। मिटाने का अनुरोध मिलने पर हम आपकी आईडी से जुड़ी पंक्तियाँ हटा देते हैं।</li>
+    <li><strong>विज्ञापन का डेटा:</strong> Google की तय अवधि के अनुसार।</li>
+  </ul>
+
+  <h2>6. हम डेटा किसके साथ साझा करते हैं</h2>
+  <p>सिर्फ़ उन सेवा प्रदाताओं के साथ जो गेम को चलाते हैं, और सिर्फ़ इसी काम के लिए:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication, Cloud Save, Leaderboards, Cloud Code) — गुमनाम पहचान, प्रगति, लीडरबोर्ड।</li>
+    <li><strong>Supabase, Inc.</strong> (आयरलैंड, यूरोपीय संघ में होस्ट किया गया डेटाबेस) — मैच के आँकड़े।</li>
+    <li><strong>Google</strong> (AdMob और UMP) — विज्ञापन और सहमति।</li>
+  </ul>
+  <p><strong>हम आपका डेटा नहीं बेचते</strong> और मार्केटिंग के लिए किसी तीसरे पक्ष को नहीं देते। हम जानकारी तभी उजागर करेंगे जब क़ानून या कोई सक्षम प्राधिकरण हमें ऐसा करने के लिए बाध्य करे।</p>
+
+  <h2>7. अंतरराष्ट्रीय ट्रांसफ़र</h2>
+  <p>मैच के आँकड़े आयरलैंड में रखे जाते हैं। Unity और Google यूरोपीय संघ के बाहर के सर्वरों पर (जैसे संयुक्त राज्य अमेरिका में) डेटा प्रोसेस कर सकते हैं; ऐसे मामलों में वे यूरोपीय आयोग द्वारा मंज़ूर <strong>मानक अनुबंध धाराओं</strong> और GDPR में दी गई दूसरी सुरक्षा व्यवस्थाओं का सहारा लेते हैं।</p>
+
+  <h2>8. आपके अधिकार</h2>
+  <p>आपको अपने डेटा तक पहुँचने, उसे ठीक कराने, उसे मिटवाने, उसकी प्रोसेसिंग पर आपत्ति करने या उसे सीमित कराने, और डेटा को पोर्टेबल फ़ॉर्मैट में पाने का अधिकार है। आप <a href="https://www.apda.ad" rel="noopener" target="_blank">अंडोरा की डेटा संरक्षण एजेंसी</a> या अपने देश के निगरानी प्राधिकरण के पास शिकायत भी दर्ज कर सकते हैं।</p>
+  <div class="note">
+    <p>इन अधिकारों का इस्तेमाल करने के लिए <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> पर लिखें और वह <strong>उपनाम</strong> बताएँ जो आप लीडरबोर्ड में इस्तेमाल करते हैं (सेटिंग्स → प्रोफ़ाइल) और, अगर आपके पास हो, तो अपनी प्लेयर आईडी भी। अपने आप बने उपनाम “Heroi-XXXXXX” में उसके शुरुआती अक्षर पहले से होते हैं। इस जानकारी के बिना हम आपका डेटा नहीं ढूँढ सकते, क्योंकि यह जानने का हमारे पास कोई और तरीक़ा नहीं है कि आप कौन हैं। हम एक महीने के अंदर जवाब देंगे।</p>
+  </div>
+  <p>गेम अनइंस्टॉल करने या Android की सेटिंग से उसका डेटा मिटाने पर डिवाइस का सारा स्थानीय डेटा हट जाता है। अगर आप चाहते हैं कि क्लाउड की कॉपी, लीडरबोर्ड की आपकी एंट्री और आपकी प्लेयर आईडी से जुड़े आँकड़े भी हटाए जाएँ, तो ईमेल से कहें; हम एक महीने के अंदर ऐसा कर देंगे।</p>
+
+  <h2>9. नाबालिग</h2>
+  <p>AntDefender हर उम्र के लोगों के लिए उपयुक्त है। हम उम्र नहीं पूछते और नाबालिगों की पहचान के लिए डेटा इकट्ठा नहीं करते, और गेम में कोई ख़रीदारी नहीं है। विज्ञापन Google AdMob के ज़रिए उसकी परिवार के अनुकूल कंटेंट नीतियों के तहत दिखाए जाते हैं। अगर आप माता-पिता या अभिभावक हैं और आपको लगता है कि किसी नाबालिग ने हमें व्यक्तिगत डेटा दिया है (जैसे उपनाम में), तो हमें लिखें और हम उसे हटा देंगे।</p>
+
+  <h2>10. इस पॉलिसी में बदलाव</h2>
+  <p>अगर हम डेटा प्रोसेस करने का तरीक़ा बदलते हैं, तो हम यह पेज और ऊपर दी गई तारीख़ अपडेट करेंगे। अहम बदलावों की जानकारी हम गेम के अंदर भी देंगे।</p>
+</section>
+
+<!-- ═══════════════════════════════ العربية ═══════════════════════════════ -->
+<section class="lang-block" id="ar" lang="ar" dir="rtl" data-title="سياسة الخصوصية — AntDefender">
+  <h1>سياسة الخصوصية للعبة AntDefender</h1>
+  <p class="updated">آخر تحديث: 20 سبتمبر 2026</p>
+
+  <h2>1. من نحن</h2>
+  <p><strong>AntDefender</strong> لعبة لنظام Android من تطوير ونشر <strong>Rauxa Games</strong>، ومقرها أندورا. Rauxa Games هي المتحكّم في معالجة البيانات الموصوفة في هذه السياسة.</p>
+  <ul>
+    <li>للتواصل: <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a></li>
+    <li>معرّف التطبيق على Google Play: <code>com.rauxagames.antdefender</code></li>
+  </ul>
+
+  <h2>2. باختصار</h2>
+  <ul>
+    <li>لا تحتاج إلى حساب، ولا نطلب أبدًا اسمك أو بريدك الإلكتروني أو رقم هاتفك.</li>
+    <li>اللعبة مجانية، ولا تحتوي في نسختها الحالية على عمليات شراء داخل التطبيق. تُموَّل بإعلانات بمكافأة: أنت من يختار مشاهدتها أو لا.</li>
+    <li>يُحفظ تقدّمك احتياطيًا في السحابة تحت معرّف مجهول الهوية، حتى لا تفقده إذا أعدت تثبيت اللعبة.</li>
+    <li>تعرض قائمة المتصدرين الاسم المستعار الذي تختاره وبلدك (رمز من حرفين) وجوائزك.</li>
+    <li>نجمع إحصاءات المباريات (المستوى، الفوز أو الخسارة، المدة…) لموازنة اللعبة، على خوادم داخل الاتحاد الأوروبي.</li>
+    <li>لا نبيع بياناتك أبدًا.</li>
+  </ul>
+
+  <h2>3. ما البيانات التي نعالجها ولماذا</h2>
+
+  <h3>3.1 معرّف لاعب مجهول الهوية (Unity Authentication)</h3>
+  <p>عندما تفتح اللعبة، تبدأ جلسة مجهولة الهوية في Unity Authentication، وهي خدمة من Unity Gaming Services. تمنح Unity جهازك <strong>معرّف لاعب عشوائيًا</strong>؛ ولا يرتبط به أي حساب أو كلمة مرور أو بريد إلكتروني أو اسم. هذا المعرّف هو الخيط الذي يربط تقدّمك في السحابة ومركزك في قائمة المتصدرين وإحصاءات مبارياتك. إذا مسحت بيانات التطبيق أو أعدت ضبط تقدّمك من الإعدادات، يحصل الجهاز على معرّف جديد.</p>
+
+  <h3>3.2 تقدّم اللعبة في السحابة (Unity Cloud Save)</h3>
+  <p>لكي تتمكّن من استعادة لعبتك بعد إعادة التثبيت أو تغيير الجهاز، نحفظ نسخة من تقدّمك في Unity Cloud Save مرتبطة بالمعرّف المجهول: المستوى الذي وصلت إليه والنجوم في كل مستوى؛ العملات والجواهر والهلام الملكي؛ توزيع مباني قاعدتك ومستوياتها؛ الترقيات والأبطال المفتوحين؛ نصائح الشرح التي سبق عرضها؛ وتفضيلات اللعبة (الصوت، اللغة، الاهتزاز). ويُحفظ معها الاسم المستعار المذكور في القسم 3.3. تُرفع النسخة تلقائيًا عندما ترسل اللعبة إلى الخلفية أو تنتقل بين الشاشات.</p>
+
+  <h3>3.3 قائمة المتصدرين (Unity Leaderboards)</h3>
+  <p>عندما تجتاز المستويات، تُرسل جوائزك إلى قائمة المتصدرين العالمية وإلى قائمة بلدك. وإلى جانب النتيجة يُنشر ما يلي:</p>
+  <ul>
+    <li><strong>الاسم المستعار</strong> الذي اخترته في الإعدادات ← الملف الشخصي (من 3 إلى 15 حرفًا). إذا لم تختر اسمًا، يُستخدم اسم تلقائي مثل «Heroi-XXXXXX» مشتق من معرّف اللاعب.</li>
+    <li><strong>بلدك</strong>، في صورة رمز ISO من حرفين (مثل «AD» أو «ES»). يُستنتج <strong>مرة واحدة</strong> من الإعدادات الإقليمية للجهاز — لا من GPS ولا من عنوان IP — ثم يُثبَّت. وإذا تعذّر تحديده يُستخدم «ZZ».</li>
+    <li><strong>جوائزك</strong> (مجموع المستوى × النجوم في المستويات التي اجتزتها).</li>
+  </ul>
+  <p>هذه المعلومات <strong>ظاهرة للاعبين الآخرين</strong> داخل اللعبة. ومن قائمة المتصدرين يستطيع اللاعبون الآخرون أيضًا رؤية كيفية تنظيم قاعدتك (المباني ومستوياتها)، كما تستطيع أنت رؤية قواعدهم. لا يُعرض أي شيء يحدّد هويتك الشخصية، سوى ما تختار كتابته اسمًا مستعارًا: ننصحك بألّا تستخدم اسمك الحقيقي.</p>
+
+  <h3>3.4 سجل أحداث اللعبة</h3>
+  <p>تحتفظ اللعبة على جهازك بسجل للأفعال داخل اللعبة (نهاية المباراة، البناء والترقيات، الجمع من المخازن، مكافآت المهام، الهلام الملكي المصروف لتسريع الأعمال، الأغراض التي حصلت عليها)، مع رصيدك من العملات والجواهر والهلام ومستواك في تلك اللحظة. ويُستخدم لاكتشاف الغش والتناقضات في اقتصاد اللعبة. لا يُرفع إلى Unity Cloud Save سوى <strong>ملخّص</strong> (العدّادات الإجمالية وآخر نحو 60 إدخالًا) مرتبط بالمعرّف المجهول. ولا يحتوي على نص حرّ ولا على بيانات شخصية.</p>
+
+  <h3>3.5 إحصاءات المباريات (Supabase، أيرلندا)</h3>
+  <p>في نهاية كل مباراة — فوزًا كانت أو خسارة — ترسل اللعبة سطرًا واحدًا إلى قاعدة بيانات تملكها Rauxa Games ومستضافة لدى Supabase في أيرلندا (الاتحاد الأوروبي)، بهذه الحقول بالضبط:</p>
+  <table>
+    <tr><th>الحقل</th><th>المحتوى</th></tr>
+    <tr><td>معرّف اللاعب</td><td>المعرّف المجهول المذكور في 3.1</td></tr>
+    <tr><td>الاسم المستعار</td><td>كما في 3.3</td></tr>
+    <tr><td>المستوى</td><td>المستوى الذي لُعب</td></tr>
+    <tr><td>الفوز</td><td>نعم / لا</td></tr>
+    <tr><td>الموجات</td><td>الموجة التي وصلت إليها</td></tr>
+    <tr><td>العملات</td><td>العملات المجموعة خلال المباراة</td></tr>
+    <tr><td>المدة</td><td>مدة المباراة بالثواني</td></tr>
+    <tr><td>الإصدار</td><td>إصدار التطبيق</td></tr>
+    <tr><td>المنصة</td><td>مثل «Android»</td></tr>
+  </table>
+  <p>يضيف الخادم التاريخ والوقت. نستخدم ذلك لمعرفة المستويات الصعبة جدًا أو السهلة جدًا وتحسين اللعبة. ولا يدخل في ذلك أي SDK تحليلات تابع لطرف ثالث ولا أي معرّف إعلانات.</p>
+
+  <h3>3.6 الإعلانات (Google AdMob)</h3>
+  <p>تعرض اللعبة <strong>إعلانات بمكافأة</strong> من Google AdMob: أنت من يقرّر مشاهدتها مقابل مكافأة داخل اللعبة. ولعرضها، قد تعالج Google <strong>معرّف الإعلانات</strong> الخاص بجهازك وعنوان IP ومعلومات تقنية عن الجهاز والتطبيق، وفق سياسة الخصوصية الخاصة بها.</p>
+  <p>في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، يُعرض قبل أول إعلان <strong>نموذج الموافقة من Google (UMP)</strong>، حيث يمكنك قبول الإعلانات المخصّصة أو رفضها. ويمكنك تغيير اختيارك في أي وقت من إعدادات اللعبة. إذا رفضت التخصيص ستستمر في رؤية الإعلانات، لكنها لن تكون مبنية على ملفك الشخصي.</p>
+  <p>لمزيد من المعلومات: <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">سياسة الخصوصية لدى Google</a> · <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">كيف تستخدم Google المعلومات من المواقع والتطبيقات التي تستخدم خدماتها</a>.</p>
+
+  <h3>3.7 الاتصالات التقنية</h3>
+  <p>لمنع تسريع بناء القاعدة بتغيير ساعة الجهاز، تسأل اللعبة خادمًا عن الوقت: ترسل طلبًا فارغًا إلى Google أو Cloudflare وتقرأ فقط ترويسة التاريخ في الرد. وكما في أي اتصال بالإنترنت، ترى هذه الخوادم عنوان IP الخاص بالجهاز؛ ولا ترسل اللعبة إليها أي شيء آخر.</p>
+  <p>لا تطلب اللعبة أي إذن خاص من النظام: فهي لا تصل إلى موقعك ولا جهات اتصالك ولا الكاميرا ولا الميكروفون ولا الملفات.</p>
+
+  <h2>4. الأساس القانوني (GDPR)</h2>
+  <ul>
+    <li><strong>التقدّم في السحابة وقائمة المتصدرين وسجل الأحداث وإحصاءات المباريات:</strong> تنفيذ الخدمة التي تطلبها عندما تلعب (المادة 6(1)(ب) من اللائحة العامة لحماية البيانات، GDPR) ومصلحتنا المشروعة في إبقاء اللعبة تعمل بشكل عادل ومتوازن (المادة 6(1)(و)).</li>
+    <li><strong>الإعلانات المخصّصة:</strong> موافقتك (المادة 6(1)(أ))، التي تُمنح أو تُسحب عبر نموذج Google.</li>
+    <li><strong>الإعلانات غير المخصّصة:</strong> المصلحة المشروعة في تمويل لعبة مجانية.</li>
+  </ul>
+
+  <h2>5. كم نحتفظ ببياناتك</h2>
+  <ul>
+    <li><strong>التقدّم في السحابة وقائمة المتصدرين وملخّص الأحداث:</strong> ما دام معرّف اللاعب الخاص بك نشطًا، أي ما دامت اللعبة مثبّتة ولم تطلب منا حذفه. المعرّف الذي لم يعد مستخدمًا يصبح خاملًا: لا يستطيع أي جهاز الوصول إليه بعد ذلك.</li>
+    <li><strong>إحصاءات المباريات:</strong> تُحفظ للتحليل الإجمالي. وعندما نتلقّى طلب حذف، نزيل الأسطر المرتبطة بمعرّفك.</li>
+    <li><strong>بيانات الإعلانات:</strong> وفق مدد الاحتفاظ التي تحدّدها Google.</li>
+  </ul>
+
+  <h2>6. مع من نشارك البيانات</h2>
+  <p>فقط مع مزوّدي الخدمات الذين يشغّلون اللعبة، ولهذا الغرض وحده:</p>
+  <ul>
+    <li><strong>Unity Technologies</strong> (Unity Gaming Services: Authentication، Cloud Save، Leaderboards، Cloud Code) — الهوية المجهولة، التقدّم، قائمة المتصدرين.</li>
+    <li><strong>Supabase, Inc.</strong> (قاعدة بيانات مستضافة في أيرلندا، الاتحاد الأوروبي) — إحصاءات المباريات.</li>
+    <li><strong>Google</strong> (AdMob و UMP) — الإعلانات والموافقة.</li>
+  </ul>
+  <p><strong>لا نبيع بياناتك</strong> ولا نقدّمها لأطراف ثالثة لأغراض التسويق. ولن نكشف عن معلومات إلا إذا ألزمنا بذلك القانون أو سلطة مختصة.</p>
+
+  <h2>7. النقل الدولي للبيانات</h2>
+  <p>تُخزَّن إحصاءات المباريات في أيرلندا. وقد تعالج Unity و Google البيانات على خوادم خارج الاتحاد الأوروبي (في الولايات المتحدة مثلًا)؛ وفي هذه الحالات تستندان إلى <strong>البنود التعاقدية القياسية</strong> التي أقرّتها المفوضية الأوروبية وإلى الضمانات الأخرى المنصوص عليها في GDPR.</p>
+
+  <h2>8. حقوقك</h2>
+  <p>يحق لك الوصول إلى بياناتك وتصحيحها وحذفها والاعتراض على معالجتها أو تقييدها، والحصول عليها بصيغة قابلة للنقل. ويمكنك أيضًا تقديم شكوى إلى <a href="https://www.apda.ad" rel="noopener" target="_blank">الوكالة الأندورية لحماية البيانات</a> أو إلى السلطة الرقابية في بلدك.</p>
+  <div class="note">
+    <p>لممارسة هذه الحقوق، راسلنا على <a href="mailto:rauxa.antdefender@gmail.com">rauxa.antdefender@gmail.com</a> مع ذكر <strong>الاسم المستعار</strong> الذي تستخدمه في قائمة المتصدرين (الإعدادات ← الملف الشخصي)، ومعرّف اللاعب إن كان متاحًا لديك. الاسم المستعار التلقائي «Heroi-XXXXXX» يحتوي أصلًا على أحرفه الأولى. من دون هذه المعلومة لا نستطيع العثور على بياناتك، لأنه ليست لدينا طريقة أخرى لمعرفة من أنت. سنردّ خلال شهر واحد.</p>
+  </div>
+  <p>إزالة اللعبة، أو مسح بياناتها من إعدادات Android، يحذف كل البيانات المحلية الموجودة على الجهاز. وإذا أردت أيضًا حذف النسخة السحابية ومدخلك في قائمة المتصدرين والإحصاءات المرتبطة بمعرّف اللاعب الخاص بك، فاطلب ذلك بالبريد الإلكتروني وسننفّذه خلال شهر واحد.</p>
+
+  <h2>9. القاصرون</h2>
+  <p>AntDefender مناسبة لجميع الأعمار. لا نسأل عن العمر ولا نجمع بيانات لتحديد هوية القاصرين، ولا تحتوي اللعبة على عمليات شراء. تُعرض الإعلانات عبر Google AdMob وفق سياساتها للمحتوى المناسب للعائلات. إذا كنت أبًا أو أمًّا أو وليّ أمر وتعتقد أن قاصرًا زوّدنا ببيانات شخصية (في اسم مستعار مثلًا)، فراسلنا وسنحذفها.</p>
+
+  <h2>10. التغييرات على هذه السياسة</h2>
+  <p>إذا غيّرنا طريقة تعاملنا مع البيانات، فسنحدّث هذه الصفحة والتاريخ المذكور في أعلاها. وفي حالة التغييرات المهمة سنعلمك بها داخل اللعبة أيضًا.</p>
+</section>
+
 </article>
 </main>
 
@@ -445,7 +1312,7 @@
 
 <script>
 (function () {
-  var LANGS = ['ca', 'en', 'es'];
+  var LANGS = ['ca', 'en', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'zh', 'hi', 'ar'];
   var KEY = 'rauxagames.lang';
   var buttons = document.querySelectorAll('.langbar button');
   var blocks = document.querySelectorAll('.lang-block');
@@ -460,18 +1327,17 @@
     var h = (window.location.hash || '').replace('#', '').toLowerCase();
     return LANGS.indexOf(h) >= 0 ? h : null;
   }
-  // Qualsevol codi d'idioma (també els 11 de la landing, que comparteix la clau) → ca / es / en.
+  // Qualsevol codi d'idioma (els 11 de la landing, que comparteix la clau); un de desconegut → en.
   function normalize(code) {
     if (!code) return null;
     var base = String(code).toLowerCase().split(/[-_]/)[0];
-    if (base === 'ca' || base === 'es') return base;
-    return 'en';
+    return LANGS.indexOf(base) >= 0 ? base : 'en';
   }
   function fromBrowser() {
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
     for (var i = 0; i < list.length; i++) {
       var base = String(list[i] || '').toLowerCase().split(/[-_]/)[0];
-      if (base === 'ca' || base === 'es' || base === 'en') return base;   // primer idioma conegut de la llista
+      if (LANGS.indexOf(base) >= 0) return base;   // primer idioma conegut de la llista
     }
     return 'en';
   }
@@ -504,7 +1370,7 @@
     if (h) { store(h); apply(h, false); }
   });
 
-  // Prioritat: #hash a l'URL (enllaç directe) → idioma desat → idioma del navegador (ca/es; la resta → en).
+  // Prioritat: #hash a l'URL (enllaç directe) → idioma desat → idioma del navegador (si no és cap dels 11 → en).
   apply(fromHash() || normalize(readStored()) || fromBrowser(), false);
 })();
 </script>
