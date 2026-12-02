@@ -213,7 +213,7 @@
     </div>
     <p class="lead" data-i18n="lead">Your cats want every box in the house. Draw a line from one of your boxes to another and your cats march off to take it, before the rival cats get there. A quick strategy game for Android, played with a single finger.</p>
     <div class="actions">
-      <span class="badge" data-i18n="soon">Coming soon to Google Play</span>
+      <a class="btn btn-primary btn-play" data-play-link href="#" data-i18n="play">▶ Get it on Google Play</a>
     </div>
     <p class="policy-links">
       <a href="cattower/privacy/#en" data-privacy-link><span data-i18n="privacy">Privacy policy</span><span data-i18n="privacyNote"></span></a>
@@ -251,7 +251,7 @@
 
   <ul class="facts">
     <li><strong data-i18n="factStudioLabel">Studio</strong> <span data-i18n="factStudio">Rauxa Games, Andorra. Independent development.</span></li>
-    <li><strong data-i18n="factGameLabel">Game</strong> <span data-i18n="factGame">Cat Tower for Android — package</span> <code dir="ltr">com.rauxagames.cattower</code>. <span data-i18n="soon">Coming soon to Google Play</span>.</li>
+    <li><strong data-i18n="factGameLabel">Game</strong> <span data-i18n="factGame">Cat Tower for Android — package</span> <code dir="ltr">com.rauxagames.cattower</code>. <a data-play-link href="#" data-i18n="factGameLink">Available on Google Play</a>.</li>
     <li><strong data-i18n="factContactLabel">Contact</strong> <a href="mailto:rauxa.antdefender@gmail.com" dir="ltr">rauxa.antdefender@gmail.com</a></li>
   </ul>
   <p class="policy-links"><a href="./" data-home-link data-i18n="moreGames">More games from Rauxa Games</a> · <a href="antdefender/" data-game-link="antdefender">AntDefender</a></p>
@@ -303,7 +303,8 @@
       navHome: "Inici",
       rights: "Tots els drets reservats.",
       featuresTitle: "Com es juga",
-      soon: "Aviat a Google Play",
+      play: "▶ Descarrega-la a Google Play",
+      factGameLink: "Disponible a Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
     en: {
@@ -337,7 +338,8 @@
       navHome: "Home",
       rights: "All rights reserved.",
       featuresTitle: "How it plays",
-      soon: "Coming soon to Google Play",
+      play: "▶ Get it on Google Play",
+      factGameLink: "Available on Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
     es: {
@@ -371,7 +373,8 @@
       navHome: "Inicio",
       rights: "Todos los derechos reservados.",
       featuresTitle: "Cómo se juega",
-      soon: "Próximamente en Google Play",
+      play: "▶ Descárgalo en Google Play",
+      factGameLink: "Disponible en Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
     fr: {
@@ -405,7 +408,8 @@
       navHome: "Accueil",
       rights: "Tous droits réservés.",
       featuresTitle: "Comment on joue",
-      soon: "Bientôt sur Google Play",
+      play: "▶ Disponible sur Google Play",
+      factGameLink: "Disponible sur Google Play",
       eyebrow: "Rauxa Games · Andorre"
     },
     de: {
@@ -439,7 +443,8 @@
       navHome: "Startseite",
       rights: "Alle Rechte vorbehalten.",
       featuresTitle: "So wird gespielt",
-      soon: "Bald bei Google Play",
+      play: "▶ Jetzt bei Google Play",
+      factGameLink: "Erhältlich bei Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
     pt: {
@@ -473,7 +478,8 @@
       navHome: "Início",
       rights: "Todos os direitos reservados.",
       featuresTitle: "Como se joga",
-      soon: "Em breve no Google Play",
+      play: "▶ Disponível no Google Play",
+      factGameLink: "Disponível no Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
     ru: {
@@ -507,7 +513,8 @@
       navHome: "Главная",
       rights: "Все права защищены.",
       featuresTitle: "Как играть",
-      soon: "Скоро в Google Play",
+      play: "▶ Скачать в Google Play",
+      factGameLink: "Доступно в Google Play",
       eyebrow: "Rauxa Games · Андорра"
     },
     ja: {
@@ -541,7 +548,8 @@
       navHome: "ホーム",
       rights: "無断転載を禁じます。",
       featuresTitle: "遊び方",
-      soon: "Google Play で近日公開",
+      play: "▶ Google Play で手に入れよう",
+      factGameLink: "Google Play で配信中",
       eyebrow: "Rauxa Games · アンドラ"
     },
     zh: {
@@ -575,7 +583,8 @@
       navHome: "首页",
       rights: "版权所有。",
       featuresTitle: "玩法",
-      soon: "即将登陆 Google Play",
+      play: "▶ 在 Google Play 下载",
+      factGameLink: "已在 Google Play 上架",
       eyebrow: "Rauxa Games · 安道尔"
     },
     hi: {
@@ -609,7 +618,8 @@
       navHome: "होम",
       rights: "सर्वाधिकार सुरक्षित।",
       featuresTitle: "कैसे खेलें",
-      soon: "जल्द ही Google Play पर",
+      play: "▶ Google Play पर पाएँ",
+      factGameLink: "Google Play पर उपलब्ध",
       eyebrow: "Rauxa Games · अंडोरा"
     },
     ar: {
@@ -643,7 +653,8 @@
       navHome: "الرئيسية",
       rights: "جميع الحقوق محفوظة.",
       featuresTitle: "طريقة اللعب",
-      soon: "قريباً على Google Play",
+      play: "▶ احصل عليها من Google Play",
+      factGameLink: "متوفرة على Google Play",
       eyebrow: "Rauxa Games · أندورا"
     }
   };
@@ -656,7 +667,7 @@
   // Els jocs: Google Play (null = encara no hi és) i la política (des de l'arrel; idiomes amb versió pròpia)
   var GAMES = {
     antdefender: { play: 'https://play.google.com/store/apps/details?id=com.rauxagames.antdefender', privacy: 'privacy.html', privacyLangs: ['ca', 'en', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'zh', 'hi', 'ar'] },
-    cattower: { play: null, privacy: 'cattower/privacy/', privacyLangs: ['ca', 'en', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'zh', 'hi', 'ar'] }
+    cattower: { play: 'https://play.google.com/store/apps/details?id=com.rauxagames.cattower', privacy: 'cattower/privacy/', privacyLangs: ['ca', 'en', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'zh', 'hi', 'ar'] }
   };
   var PAGE = 'cattower';
   var PLAY_HL = { pt: 'pt-PT', zh: 'zh-CN' };

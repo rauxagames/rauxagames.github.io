@@ -5,7 +5,7 @@ pt, ru, ja, zh, hi, ar — àrab en RTL). Es publica amb GitHub Pages (`main` / 
 |---|---|---|
 | `/` i `/<xx>/` | Portada de l'estudi: fitxa de cada joc | `src/estudi.html` |
 | `/antdefender/` i `/antdefender/<xx>/` | AntDefender (galeria dels 10 mons) | `src/antdefender.html` |
-| `/cattower/` i `/cattower/<xx>/` | Cat Tower (de moment «aviat a Google Play») | `src/cattower.html` |
+| `/cattower/` i `/cattower/<xx>/` | Cat Tower (a Google Play des del 2-des-2026) | `src/cattower.html` |
 | `/privacy` (`privacy.html` i `privacy/index.html`) | Política d'AntDefender (ca/en/es) | a mà |
 | `/cattower/privacy/` | Política de Cat Tower (ca/en/es) | a mà |
 | `/app-ads.txt` | AdMob (un sol compte per a tots els jocs) | a mà |
