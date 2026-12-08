@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Enllaç d'una sala d'1 contra 1 de Cat Tower (pàgina feta a mà; no la genera tools/build_i18n.py).
+     El joc comparteix https://rauxagames.com/cattower/sala/?c=CODI. El botó obre el joc a la sala (cattower://sala?c=CODI)
+     i, si el joc no hi és, Android porta a Google Play. Els textos són al diccionari T de sota (11 idiomes). -->
+<title>Cat Tower: join my room</title>
+<meta name="description" content="A friend has invited you to play Cat Tower 1 vs 1. Open the game in their room or get it free on Google Play.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cat Tower">
+<meta property="og:title" content="Cat Tower: join my room">
+<meta property="og:description" content="A friend has invited you to play Cat Tower 1 vs 1. Tap to join the room.">
+<meta property="og:image" content="https://rauxagames.com/img/cattower/og-image.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/cattower/favicon-32.png">
+<style>
+  :root {
+    --bg: #f6f3ea; --surface: #ffffff; --text: #23201a; --muted: #6b655a;
+    --accent: #b8541c; --accent-text: #ffffff; --border: #e2dccd;
+    --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17150f; --surface: #201d16; --text: #efe9dc; --muted: #a39b8b;
+      --accent: #e5813e; --accent-text: #17150f; --border: #332e24;
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; line-height: 1.5;
+  }
+  main { max-width: 460px; margin: 0 auto; padding: 20px 16px 40px; text-align: center; }
+  .banner { width: 100%; height: auto; border-radius: 16px; box-shadow: var(--shadow); display: block; }
+  h1 { font-size: 1.5rem; margin: 22px 0 6px; text-wrap: balance; }
+  p { margin: 8px 0; color: var(--muted); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    box-shadow: var(--shadow); padding: 18px 16px; margin-top: 18px;
+  }
+  .code {
+    font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 2.2rem; font-weight: 700;
+    letter-spacing: .14em; color: var(--text); margin: 4px 0 2px; direction: ltr; overflow-wrap: anywhere;
+  }
+  .btn {
+    display: block; width: 100%; padding: 15px 18px; margin-top: 12px; border-radius: 12px;
+    font-size: 1.1rem; font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer;
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-text); }
+  .btn-ghost { background: transparent; color: var(--accent); border-color: var(--accent); }
+  .small { font-size: .92rem; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img class="banner" src="../../img/cattower/banner.webp" width="1024" height="500" alt="Cat Tower">
+  <h1 id="title">A friend has invited you to play Cat Tower</h1>
+  <p id="lead">Tap the button to join their room. If you don't have the game yet, you'll get it free on Google Play.</p>
+
+  <div class="card" id="roomCard" hidden>
+    <p class="small" id="codeLabel">Room code</p>
+    <div class="code" id="code"></div>
+    <a class="btn btn-primary" id="open" href="#">Open the game</a>
+    <p class="small" id="manual">If the game doesn't open in the room: go to “1 vs 1”, tap “I have a code” and type this code.</p>
+  </div>
+
+  <a class="btn btn-ghost" id="store" href="https://play.google.com/store/apps/details?id=com.rauxagames.cattower&utm_source=sala&utm_medium=enllac">Get it on Google Play</a>
+  <p class="small" id="note" hidden>Cat Tower is an Android game: open this link on an Android phone or tablet.</p>
+  <p class="small" id="after" hidden>Just installed it? Come back to this link and tap “Open the game”.</p>
+</main>
+<script>
+(function () {
+  var T = {
+    en: { title: "A friend has invited you to play Cat Tower", lead: "Tap the button to join their room. If you don't have the game yet, you'll get it free on Google Play.", codeLabel: "Room code", open: "Open the game", manual: "If the game doesn't open in the room: go to “1 vs 1”, tap “I have a code” and type this code.", store: "Get it on Google Play", note: "Cat Tower is an Android game: open this link on an Android phone or tablet.", after: "Just installed it? Come back to this link and tap “Open the game”.", noCode: "Cat Tower: cats that conquer towers of boxes. Free for Android." },
+    ca: { title: "Un amic t'ha convidat a jugar a Cat Tower", lead: "Toca el botó per entrar a la seva sala. Si encara no tens el joc, el podràs baixar gratis de Google Play.", codeLabel: "Codi de la sala", open: "Obre el joc", manual: "Si el joc no s'obre a la sala: entra a «1 contra 1», toca «Tinc un codi» i escriu aquest codi.", store: "Baixa'l a Google Play", note: "Cat Tower és un joc d'Android: obre aquest enllaç en un mòbil o una tauleta Android.", after: "L'acabes d'instal·lar? Torna a aquest enllaç i toca «Obre el joc».", noCode: "Cat Tower: gats que conquereixen torres de caixes. Gratis per a Android." },
+    es: { title: "Un amigo te ha invitado a jugar a Cat Tower", lead: "Toca el botón para entrar en su sala. Si aún no tienes el juego, podrás descargarlo gratis en Google Play.", codeLabel: "Código de la sala", open: "Abrir el juego", manual: "Si el juego no se abre en la sala: entra en «1 contra 1», toca «Tengo un código» y escribe este código.", store: "Descárgalo en Google Play", note: "Cat Tower es un juego de Android: abre este enlace en un móvil o una tableta Android.", after: "¿Lo acabas de instalar? Vuelve a este enlace y toca «Abrir el juego».", noCode: "Cat Tower: gatos que conquistan torres de cajas. Gratis para Android." },
+    fr: { title: "Un ami t'invite à jouer à Cat Tower", lead: "Touche le bouton pour rejoindre sa salle. Si tu n'as pas encore le jeu, tu pourras le télécharger gratuitement sur Google Play.", codeLabel: "Code de la salle", open: "Ouvrir le jeu", manual: "Si le jeu ne s'ouvre pas dans la salle : va dans « 1 contre 1 », touche « J'ai un code » et saisis ce code.", store: "Télécharger sur Google Play", note: "Cat Tower est un jeu Android : ouvre ce lien sur un téléphone ou une tablette Android.", after: "Tu viens de l'installer ? Reviens sur ce lien et touche « Ouvrir le jeu ».", noCode: "Cat Tower : des chats qui conquièrent des tours de cartons. Gratuit sur Android." },
+    de: { title: "Ein Freund lädt dich zu Cat Tower ein", lead: "Tippe auf den Button, um seinem Raum beizutreten. Wenn du das Spiel noch nicht hast, bekommst du es kostenlos bei Google Play.", codeLabel: "Raumcode", open: "Spiel öffnen", manual: "Falls das Spiel den Raum nicht öffnet: Gehe zu „1 gegen 1“, tippe auf „Ich hab einen Code“ und gib diesen Code ein.", store: "Bei Google Play laden", note: "Cat Tower ist ein Android-Spiel: Öffne diesen Link auf einem Android-Handy oder -Tablet.", after: "Gerade installiert? Kehre zu diesem Link zurück und tippe auf „Spiel öffnen“.", noCode: "Cat Tower: Katzen erobern Türme aus Kartons. Kostenlos für Android." },
+    pt: { title: "Um amigo convidou você para jogar Cat Tower", lead: "Toque no botão para entrar na sala dele. Se ainda não tem o jogo, baixe grátis no Google Play.", codeLabel: "Código da sala", open: "Abrir o jogo", manual: "Se o jogo não abrir na sala: entre em “1 contra 1”, toque em “Tenho um código” e digite este código.", store: "Baixar no Google Play", note: "Cat Tower é um jogo para Android: abra este link em um celular ou tablet Android.", after: "Acabou de instalar? Volte a este link e toque em “Abrir o jogo”.", noCode: "Cat Tower: gatos que conquistam torres de caixas. Grátis para Android." },
+    ru: { title: "Друг приглашает тебя сыграть в Cat Tower", lead: "Нажми кнопку, чтобы войти в его комнату. Если игры ещё нет, её можно бесплатно скачать в Google Play.", codeLabel: "Код комнаты", open: "Открыть игру", manual: "Если игра не открылась в комнате: зайди в «1 на 1», нажми «У меня есть код» и введи этот код.", store: "Скачать в Google Play", note: "Cat Tower — игра для Android: открой эту ссылку на телефоне или планшете Android.", after: "Только что установил? Вернись к этой ссылке и нажми «Открыть игру».", noCode: "Cat Tower: коты захватывают башни из коробок. Бесплатно для Android." },
+    ja: { title: "友だちがCat Towerに招待しています", lead: "ボタンをタップしてルームに入りましょう。ゲームをまだ持っていない場合は、Google Playで無料で入手できます。", codeLabel: "ルームコード", open: "ゲームを開く", manual: "ルームが開かない場合：「1対1」に入り、「コードを持っている」をタップしてこのコードを入力してください。", store: "Google Playで入手", note: "Cat TowerはAndroid用のゲームです。Androidのスマホかタブレットでこのリンクを開いてください。", after: "インストールしたばかりですか？このリンクに戻って「ゲームを開く」をタップしてください。", noCode: "Cat Tower：ネコたちが段ボールの塔を征服するゲーム。Android向け、無料。" },
+    zh: { title: "好友邀请你一起玩 Cat Tower", lead: "点击按钮进入好友的房间。如果还没有这款游戏，可以在 Google Play 免费下载。", codeLabel: "房间代码", open: "打开游戏", manual: "如果游戏没有进入房间：进入“1对1”，点击“我有代码”，然后输入这个代码。", store: "在 Google Play 下载", note: "Cat Tower 是一款 Android 游戏：请在 Android 手机或平板上打开此链接。", after: "刚刚安装好？回到这个链接，点击“打开游戏”。", noCode: "Cat Tower：猫咪征服纸箱塔。Android 免费游戏。" },
+    hi: { title: "एक दोस्त ने आपको Cat Tower खेलने बुलाया है", lead: "उनके रूम में आने के लिए बटन पर टैप करें। अगर गेम अभी आपके पास नहीं है, तो इसे Google Play से मुफ़्त में डाउनलोड करें।", codeLabel: "रूम कोड", open: "गेम खोलें", manual: "अगर गेम रूम में नहीं खुलता: “1 बनाम 1” में जाएँ, “मेरे पास कोड है” पर टैप करें और यह कोड लिखें।", store: "Google Play से डाउनलोड करें", note: "Cat Tower एक Android गेम है: इस लिंक को Android फ़ोन या टैबलेट पर खोलें।", after: "अभी इंस्टॉल किया? इस लिंक पर वापस आएँ और “गेम खोलें” पर टैप करें।", noCode: "Cat Tower: बिल्लियाँ जो डिब्बों के टावर जीतती हैं। Android के लिए मुफ़्त।" },
+    ar: { title: "صديق يدعوك للعب Cat Tower", lead: "اضغط على الزر لدخول غرفته. إذا لم تكن اللعبة لديك بعد، يمكنك تنزيلها مجانًا من Google Play.", codeLabel: "رمز الغرفة", open: "افتح اللعبة", manual: "إذا لم تفتح اللعبة الغرفة: ادخل إلى «1 ضد 1»، اضغط «لدي كود» واكتب هذا الرمز.", store: "نزّلها من Google Play", note: "Cat Tower لعبة لنظام Android: افتح هذا الرابط على هاتف أو جهاز لوحي Android.", after: "ثبّتها للتو؟ ارجع إلى هذا الرابط واضغط «افتح اللعبة».", noCode: "Cat Tower: قطط تغزو أبراج الصناديق. مجانًا على Android." }
+  };
+
+  var lang = (navigator.language || "en").toLowerCase().split("-")[0];
+  if (!T[lang]) lang = "en";
+  var t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  var $ = function (id) { return document.getElementById(id); };
+
+  // el codi de la sala: només lletres i xifres (res del que vingui a l'adreça s'escriu com a HTML)
+  var m = /[?&]c=([A-Za-z0-9]{4,12})(?:&|$)/.exec(location.search);
+  var code = m ? m[1].toUpperCase() : "";
+  var android = /Android/i.test(navigator.userAgent);
+  // Google Play desa el «referrer» amb la instal·lació i el joc el llegeix el primer cop que s'obre (Install Referrer):
+  // així qui baixa el joc des d'aquí entra a la sala sense tornar a tocar l'enllaç
+  var ref = "utm_source=sala&utm_medium=enllac&utm_campaign=sala_" + lang + (code ? "&sala=" + code : "");
+  var play = "https://play.google.com/store/apps/details?id=com.rauxagames.cattower&referrer=" + encodeURIComponent(ref);
+
+  $("store").textContent = t.store;
+  $("store").href = play;
+  $("note").textContent = t.note;
+  $("note").hidden = android;
+
+  if (!code) {                       // sense codi: només la descàrrega
+    $("title").textContent = "Cat Tower";
+    $("lead").textContent = t.noCode;
+    document.title = "Cat Tower";
+    return;
+  }
+
+  document.title = "Cat Tower · " + code;
+  $("title").textContent = t.title;
+  $("lead").textContent = t.lead;
+  $("codeLabel").textContent = t.codeLabel;
+  $("code").textContent = code;
+  $("open").textContent = t.open;
+  $("manual").textContent = t.manual;
+  $("after").textContent = t.after;
+  $("roomCard").hidden = false;
+  $("after").hidden = !android;
+
+  // Android: l'adreça intent:// obre el joc a la sala; si el joc no hi és, el navegador va a Google Play
+  // (browser_fallback_url). Fora d'Android no hi ha joc: el botó porta a la fitxa de Play.
+  $("open").href = android
+    ? "intent://sala?c=" + code + "#Intent;scheme=cattower;package=com.rauxagames.cattower;S.browser_fallback_url=" + encodeURIComponent(play) + ";end"
+    : play;
+})();
+</script>
+</body>
+</html>

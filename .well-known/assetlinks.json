@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rauxagames.cattower",
+      "sha256_cert_fingerprints": [
+        "E8:F9:DF:7F:90:16:5A:9B:9F:D2:A4:64:95:26:24:D3:91:C0:AE:8E:17:B5:16:A7:25:EF:65:E3:51:54:C5:80"
+      ]
+    }
+  }
+]

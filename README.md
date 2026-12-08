@@ -8,6 +8,8 @@ pt, ru, ja, zh, hi, ar — àrab en RTL). Es publica amb GitHub Pages (`main` / 
 | `/cattower/` i `/cattower/<xx>/` | Cat Tower (a Google Play des del 2-des-2026) | `src/cattower.html` |
 | `/privacy` (`privacy.html` i `privacy/index.html`) | Política d'AntDefender (ca/en/es) | a mà |
 | `/cattower/privacy/` | Política de Cat Tower (ca/en/es) | a mà |
+| `/cattower/sala/?c=CODI` | Enllaç d'una sala d'1 contra 1 de Cat Tower: obre el joc a la sala o porta a Google Play (11 idiomes segons el navegador; `PVP.md` del repo `cat_tower`). **No moure-la**: el joc la comparteix | a mà |
+| `/.well-known/assetlinks.json` | Perquè Android obri Cat Tower directament amb l'enllaç de sala (empremta pública de la clau de signatura de Play). **No moure'l** (funciona pel `.nojekyll`) | a mà |
 | `/app-ads.txt` | AdMob (un sol compte per a tots els jocs) | a mà |
 
 **No moure mai `/privacy` ni `/app-ads.txt`**: són les adreces que té la fitxa de Google Play d'AntDefender (i la
