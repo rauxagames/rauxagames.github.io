@@ -28,7 +28,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://rauxagames.com/"
-LASTMOD = "2026-12-02"
+LASTMOD = "2026-12-12"
 ROOT_LANG = "en"   # contingut estàtic de les pàgines x-default (coincideix amb el que veu Googlebot amb JS)
 EMAIL = "rauxa.antdefender@gmail.com"
 
@@ -273,6 +273,8 @@ def render(src, page, lang, fixed, all_d):
         g = re.search(r'data-game-link="(\w+)"', tag)
         if g:
             return re.sub(r'href="[^"]*"', 'href="%s%s/%s"' % (prefix, g.group(1), here), tag, count=1)
+        if "data-demo-link" in tag:   # la demo jugable de Cat Tower (cattower/play/), en l'idioma de la pàgina
+            return re.sub(r'href="[^"]*"', 'href="%scattower/play/?lang=%s"' % (prefix, lang), tag, count=1)
         if "data-home-link" in tag:
             return re.sub(r'href="[^"]*"', 'href="%s"' % ((prefix + here) or "./"), tag, count=1)
         return tag

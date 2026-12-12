@@ -359,6 +359,7 @@
     <p class="lead" data-i18n="lead">आपकी बिल्लियों को घर का हर डिब्बा चाहिए। अपने डिब्बे से दूसरे डिब्बे तक एक रेखा खींचें और आपकी बिल्लियाँ विरोधी बिल्लियों से पहले उसे जीतने निकल पड़ेंगी। Android के लिए एक तेज़ रणनीति गेम, जो एक ही उंगली से खेला जाता है।</p>
     <div class="actions">
       <a class="btn btn-primary btn-play" data-play-link href="https://play.google.com/store/apps/details?id=com.rauxagames.cattower&amp;hl=hi&amp;referrer=utm_source%3Dweb%26utm_medium%3Dsite%26utm_campaign%3Dlanding_hi" data-i18n="play">▶ Google Play पर पाएँ</a>
+      <a class="btn" data-demo-link href="../../cattower/play/?lang=hi" data-i18n="demo">🎮 ब्राउज़र में अभी आज़माओ</a>
     </div>
     <p class="policy-links">
       <a href="../../cattower/privacy/#hi" data-privacy-link><span data-i18n="privacy">गोपनीयता नीति</span><span data-i18n="privacyNote"></span></a>
@@ -462,6 +463,7 @@
       rights: "Tots els drets reservats.",
       featuresTitle: "Com es juga",
       play: "▶ Descarrega-la a Google Play",
+      demo: "🎮 Prova'l ara al navegador",
       factGameLink: "Disponible a Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
@@ -497,6 +499,7 @@
       rights: "All rights reserved.",
       featuresTitle: "How it plays",
       play: "▶ Get it on Google Play",
+      demo: "🎮 Try it now in your browser",
       factGameLink: "Available on Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
@@ -532,6 +535,7 @@
       rights: "Todos los derechos reservados.",
       featuresTitle: "Cómo se juega",
       play: "▶ Descárgalo en Google Play",
+      demo: "🎮 Pruébalo ahora en el navegador",
       factGameLink: "Disponible en Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
@@ -567,6 +571,7 @@
       rights: "Tous droits réservés.",
       featuresTitle: "Comment on joue",
       play: "▶ Disponible sur Google Play",
+      demo: "🎮 Essaie-le dans ton navigateur",
       factGameLink: "Disponible sur Google Play",
       eyebrow: "Rauxa Games · Andorre"
     },
@@ -602,6 +607,7 @@
       rights: "Alle Rechte vorbehalten.",
       featuresTitle: "So wird gespielt",
       play: "▶ Jetzt bei Google Play",
+      demo: "🎮 Jetzt im Browser ausprobieren",
       factGameLink: "Erhältlich bei Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
@@ -637,6 +643,7 @@
       rights: "Todos os direitos reservados.",
       featuresTitle: "Como se joga",
       play: "▶ Disponível no Google Play",
+      demo: "🎮 Experimente agora no navegador",
       factGameLink: "Disponível no Google Play",
       eyebrow: "Rauxa Games · Andorra"
     },
@@ -672,6 +679,7 @@
       rights: "Все права защищены.",
       featuresTitle: "Как играть",
       play: "▶ Скачать в Google Play",
+      demo: "🎮 Попробуй прямо в браузере",
       factGameLink: "Доступно в Google Play",
       eyebrow: "Rauxa Games · Андорра"
     },
@@ -707,6 +715,7 @@
       rights: "無断転載を禁じます。",
       featuresTitle: "遊び方",
       play: "▶ Google Play で手に入れよう",
+      demo: "🎮 ブラウザで今すぐ遊ぶ",
       factGameLink: "Google Play で配信中",
       eyebrow: "Rauxa Games · アンドラ"
     },
@@ -742,6 +751,7 @@
       rights: "版权所有。",
       featuresTitle: "玩法",
       play: "▶ 在 Google Play 下载",
+      demo: "🎮 在浏览器中立即试玩",
       factGameLink: "已在 Google Play 上架",
       eyebrow: "Rauxa Games · 安道尔"
     },
@@ -777,6 +787,7 @@
       rights: "सर्वाधिकार सुरक्षित।",
       featuresTitle: "कैसे खेलें",
       play: "▶ Google Play पर पाएँ",
+      demo: "🎮 ब्राउज़र में अभी आज़माओ",
       factGameLink: "Google Play पर उपलब्ध",
       eyebrow: "Rauxa Games · अंडोरा"
     },
@@ -812,6 +823,7 @@
       rights: "جميع الحقوق محفوظة.",
       featuresTitle: "طريقة اللعب",
       play: "▶ احصل عليها من Google Play",
+      demo: "🎮 جرّبها الآن في المتصفح",
       factGameLink: "متوفرة على Google Play",
       eyebrow: "Rauxa Games · أندورا"
     }
@@ -884,6 +896,8 @@
     select.value = lang;
     var links = document.querySelectorAll('[data-play-link]');
     for (i = 0; i < links.length; i++) links[i].setAttribute('href', playUrl(links[i].getAttribute('data-play-link') || PAGE, lang));
+    links = document.querySelectorAll('[data-demo-link]');   // la demo jugable, en l'idioma de la pàgina
+    for (i = 0; i < links.length; i++) links[i].setAttribute('href', ROOT + 'cattower/play/?lang=' + lang);
     links = document.querySelectorAll('[data-privacy-link]');
     for (i = 0; i < links.length; i++) {
       var g = GAMES[links[i].getAttribute('data-privacy-link') || PAGE];
