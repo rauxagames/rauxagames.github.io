@@ -223,6 +223,15 @@ def lang_links(page, current, d, prefix):
     return "\n  ".join(out)
 
 
+# Static guides are edited directly. Keep inbound links and sitemap on rebuild.
+GUIDES = {
+    "en": ("games-like-kingshot-ads.html", "Looking for a game like the Kingshot ads?"),
+    "es": ("juego-como-anuncios-kingshot.html", "¿Buscas un juego como el de los anuncios de Kingshot?"),
+    "ca": ("joc-com-anuncis-kingshot.html", "Busques un joc com el dels anuncis de Kingshot?"),
+}
+GUIDE_DATE = "2026-12-17"
+
+
 def render(src, page, lang, fixed, all_d):
     d = all_d[lang]
     prefix = prefix_of(page, fixed)
@@ -287,6 +296,12 @@ def render(src, page, lang, fixed, all_d):
     body = re.sub(r"(<!-- LANGLINKS:BEGIN -->).*?(<!-- LANGLINKS:END -->)",
                   lambda m: m.group(1) + "\n  " + lang_links(page, lang if fixed else None, d, prefix) + "\n  " + m.group(2),
                   body, count=1, flags=re.S)
+    if page == "antdefender" and lang in GUIDES:
+        route, label = GUIDES[lang]
+        anchor = '<h2 data-i18n="featuresTitle">'
+        if body.count(anchor) != 1:
+            raise ValueError("Missing AntDefender features heading")
+        body = body.replace(anchor, '<p><a href="/%s">%s</a></p>\n    ' % (route, esc_t(label)) + anchor)
     s = s[:body_start] + body + s[script_start:]
 
     # rutes de les imatges (a les fonts, des de l'arrel)
@@ -303,13 +318,22 @@ def sitemap():
         for u in [None] + [l for l in LANGS if l != ROOT_LANG]:   # /en/ no hi surt: la seva canònica és l'arrel
             out.append("  <url>")
             out.append("    <loc>%s</loc>" % page_url(page, u))
-            out.append("    <lastmod>%s</lastmod>" % LASTMOD)
+            modified = GUIDE_DATE if page == "antdefender" and (u or ROOT_LANG) in GUIDES else LASTMOD
+            out.append("    <lastmod>%s</lastmod>" % max(modified, LASTMOD))
             for l in LANGS:
                 out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, canon_url(page, l)))
             out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % page_url(page, None))
             out.append("  </url>")
     for p in ("privacy", "cattower/privacy/"):
         out.append("  <url>\n    <loc>%s%s</loc>\n    <lastmod>%s</lastmod>\n  </url>" % (SITE, p, LASTMOD))
+    for route, _ in GUIDES.values():
+        out.append("  <url>")
+        out.append("    <loc>%s%s</loc>" % (SITE, route))
+        out.append("    <lastmod>%s</lastmod>" % GUIDE_DATE)
+        for lang, (other, _) in GUIDES.items():
+            out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>' % (lang, SITE, other))
+        out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>' % (SITE, GUIDES[ROOT_LANG][0]))
+        out.append("  </url>")
     out.append("</urlset>")
     return "\n".join(out) + "\n"
 
