@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/antdefender/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/antdefender/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/antdefender/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/antdefender/es/"/>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/antdefender/ca/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/antdefender/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/antdefender/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/antdefender/es/"/>
@@ -210,7 +210,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/antdefender/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/antdefender/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/antdefender/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/antdefender/es/"/>
@@ -535,5 +535,29 @@
   <url>
     <loc>https://rauxagames.com/cattower/privacy/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/games-like-kingshot-ads.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/juego-como-anuncios-kingshot.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/joc-com-anuncis-kingshot.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
   </url>
 </urlset>
