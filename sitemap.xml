@@ -226,7 +226,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/antdefender/fr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/antdefender/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/antdefender/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/antdefender/es/"/>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/antdefender/de/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/antdefender/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/antdefender/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/antdefender/es/"/>
@@ -258,7 +258,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/antdefender/pt/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/antdefender/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/antdefender/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/antdefender/es/"/>
@@ -542,6 +542,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-comme-pub-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
   </url>
   <url>
@@ -550,6 +553,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-comme-pub-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
   </url>
   <url>
@@ -558,6 +564,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-comme-pub-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/jeu-comme-pub-kingshot.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-comme-pub-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/spiel-wie-kingshot-werbung.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-comme-pub-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/jogo-como-anuncios-kingshot.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-como-anuncios-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-com-anuncis-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-comme-pub-kingshot.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
   </url>
 </urlset>
