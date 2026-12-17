@@ -228,6 +228,9 @@ GUIDES = {
     "en": ("games-like-kingshot-ads.html", "Looking for a game like the Kingshot ads?"),
     "es": ("juego-como-anuncios-kingshot.html", "¿Buscas un juego como el de los anuncios de Kingshot?"),
     "ca": ("joc-com-anuncis-kingshot.html", "Busques un joc com el dels anuncis de Kingshot?"),
+    "fr": ("jeu-comme-pub-kingshot.html", "Tu cherches un jeu comme dans la pub de Kingshot ?"),
+    "de": ("spiel-wie-kingshot-werbung.html", "Suchst du ein Spiel wie in der Kingshot-Werbung?"),
+    "pt": ("jogo-como-anuncios-kingshot.html", "Quer um jogo como o dos anúncios de Kingshot?"),
 }
 GUIDE_DATE = "2026-12-17"
 
