@@ -235,6 +235,34 @@ GUIDES = {
 GUIDE_DATE = "2026-12-17"
 
 
+CAT_GUIDES = {
+    "en": [
+        "tower-conquest-game.html",
+        "How to pick your first target in Cat Tower"
+    ],
+    "ca": [
+        "joc-conquesta-torres.html",
+        "Com triar la primera caixa a Cat Tower"
+    ],
+    "es": [
+        "juego-conquista-torres.html",
+        "Cómo elegir tu primera caja en Cat Tower"
+    ],
+    "fr": [
+        "jeu-conquete-tours.html",
+        "Quel carton choisir en premier dans Cat Tower ?"
+    ],
+    "de": [
+        "tuerme-erobern-katzenspiel.html",
+        "Die erste Kiste in Cat Tower erobern"
+    ],
+    "pt": [
+        "jogo-conquista-torres.html",
+        "Como escolher a primeira caixa em Cat Tower"
+    ]
+}
+CAT_DATE = "2026-12-18"
+
 def render(src, page, lang, fixed, all_d):
     d = all_d[lang]
     prefix = prefix_of(page, fixed)
@@ -299,11 +327,12 @@ def render(src, page, lang, fixed, all_d):
     body = re.sub(r"(<!-- LANGLINKS:BEGIN -->).*?(<!-- LANGLINKS:END -->)",
                   lambda m: m.group(1) + "\n  " + lang_links(page, lang if fixed else None, d, prefix) + "\n  " + m.group(2),
                   body, count=1, flags=re.S)
-    if page == "antdefender" and lang in GUIDES:
-        route, label = GUIDES[lang]
+    page_guides = {"antdefender": GUIDES, "cattower": CAT_GUIDES}.get(page, {})
+    if lang in page_guides:
+        route, label = page_guides[lang]
         anchor = '<h2 data-i18n="featuresTitle">'
         if body.count(anchor) != 1:
-            raise ValueError("Missing AntDefender features heading")
+            raise ValueError("Missing features heading for %s" % page)
         body = body.replace(anchor, '<p><a href="/%s">%s</a></p>\n    ' % (route, esc_t(label)) + anchor)
     s = s[:body_start] + body + s[script_start:]
 
@@ -322,6 +351,8 @@ def sitemap():
             out.append("  <url>")
             out.append("    <loc>%s</loc>" % page_url(page, u))
             modified = GUIDE_DATE if page == "antdefender" and (u or ROOT_LANG) in GUIDES else LASTMOD
+            if page == "cattower" and (u or ROOT_LANG) in CAT_GUIDES:
+                modified = CAT_DATE
             out.append("    <lastmod>%s</lastmod>" % max(modified, LASTMOD))
             for l in LANGS:
                 out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, canon_url(page, l)))
@@ -329,14 +360,15 @@ def sitemap():
             out.append("  </url>")
     for p in ("privacy", "cattower/privacy/"):
         out.append("  <url>\n    <loc>%s%s</loc>\n    <lastmod>%s</lastmod>\n  </url>" % (SITE, p, LASTMOD))
-    for route, _ in GUIDES.values():
-        out.append("  <url>")
-        out.append("    <loc>%s%s</loc>" % (SITE, route))
-        out.append("    <lastmod>%s</lastmod>" % GUIDE_DATE)
-        for lang, (other, _) in GUIDES.items():
-            out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>' % (lang, SITE, other))
-        out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>' % (SITE, GUIDES[ROOT_LANG][0]))
-        out.append("  </url>")
+    for guides, updated in ((GUIDES, GUIDE_DATE), (CAT_GUIDES, CAT_DATE)):
+        for route, _ in guides.values():
+            out.append("  <url>")
+            out.append("    <loc>%s%s</loc>" % (SITE, route))
+            out.append("    <lastmod>%s</lastmod>" % updated)
+            for lang, (other, _) in guides.items():
+                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>' % (lang, SITE, other))
+            out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>' % (SITE, guides[ROOT_LANG][0]))
+            out.append("  </url>")
     out.append("</urlset>")
     return "\n".join(out) + "\n"
 
