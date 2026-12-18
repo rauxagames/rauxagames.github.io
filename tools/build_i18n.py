@@ -335,6 +335,21 @@ def render(src, page, lang, fixed, all_d):
             raise ValueError("Missing features heading for %s" % page)
         body = body.replace(anchor, '<p><a href="/%s">%s</a></p>\n    ' % (route, esc_t(label)) + anchor)
     s = s[:body_start] + body + s[script_start:]
+    if page == "cattower" and not fixed:
+        marker = "root.setAttribute('lang', lang);"
+        assert s.count(marker) == 1
+        s = s.replace('<a href="/tower-conquest-game.html">', '<a id="cat-guide" href="/tower-conquest-game.html">')
+        s = s.replace(marker, marker + '''
+    var guides = %s;
+    var guide = document.getElementById('cat-guide');
+    if (guide) {
+      guide.parentElement.hidden = !guides[lang];
+      if (guides[lang]) {
+        guide.href = '/' + guides[lang][0];
+        guide.textContent = guides[lang][1];
+      }
+    }''' % json.dumps(CAT_GUIDES, ensure_ascii=False))
+
 
     # rutes de les imatges (a les fonts, des de l'arrel)
     s = re.sub(r'((?:src|srcset)=")(?:\.\./)*img/', lambda m: m.group(1) + prefix + "img/", s)
