@@ -384,7 +384,7 @@
   </section>
 
   <section class="features">
-    <p><a href="/tower-conquest-game.html">How to pick your first target in Cat Tower</a></p>
+    <p><a id="cat-guide" href="/tower-conquest-game.html">How to pick your first target in Cat Tower</a></p>
     <h2 data-i18n="featuresTitle">How it plays</h2>
     <ul>
       <li data-i18n="f1">Draw a line from your box to another: your cats walk along it and, when they arrive, take the box if they outnumber the cats inside.</li>
@@ -877,6 +877,15 @@
     var dict = I18N[lang], i;
     var root = document.documentElement;
     root.setAttribute('lang', lang);
+    var guides = {"en": ["tower-conquest-game.html", "How to pick your first target in Cat Tower"], "ca": ["joc-conquesta-torres.html", "Com triar la primera caixa a Cat Tower"], "es": ["juego-conquista-torres.html", "Cómo elegir tu primera caja en Cat Tower"], "fr": ["jeu-conquete-tours.html", "Quel carton choisir en premier dans Cat Tower ?"], "de": ["tuerme-erobern-katzenspiel.html", "Die erste Kiste in Cat Tower erobern"], "pt": ["jogo-conquista-torres.html", "Como escolher a primeira caixa em Cat Tower"]};
+    var guide = document.getElementById('cat-guide');
+    if (guide) {
+      guide.parentElement.hidden = !guides[lang];
+      if (guides[lang]) {
+        guide.href = '/' + guides[lang][0];
+        guide.textContent = guides[lang][1];
+      }
+    }
     root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
     var nodes = document.querySelectorAll('[data-i18n]');
     for (i = 0; i < nodes.length; i++) {
