@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/cattower/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/cattower/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/cattower/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/cattower/es/"/>
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/cattower/ca/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/cattower/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/cattower/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/cattower/es/"/>
@@ -386,7 +386,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/cattower/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/cattower/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/cattower/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/cattower/es/"/>
@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/cattower/fr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/cattower/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/cattower/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/cattower/es/"/>
@@ -418,7 +418,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/cattower/de/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/cattower/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/cattower/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/cattower/es/"/>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://rauxagames.com/cattower/pt/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/cattower/ca/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/cattower/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/cattower/es/"/>
@@ -601,5 +601,71 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/spiel-wie-kingshot-werbung.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-como-anuncios-kingshot.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/games-like-kingshot-ads.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/tower-conquest-game.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/tower-conquest-game.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-conquesta-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-conquete-tours.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/tuerme-erobern-katzenspiel.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/tower-conquest-game.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/joc-conquesta-torres.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/tower-conquest-game.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-conquesta-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-conquete-tours.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/tuerme-erobern-katzenspiel.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/tower-conquest-game.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/juego-conquista-torres.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/tower-conquest-game.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-conquesta-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-conquete-tours.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/tuerme-erobern-katzenspiel.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/tower-conquest-game.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/jeu-conquete-tours.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/tower-conquest-game.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-conquesta-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-conquete-tours.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/tuerme-erobern-katzenspiel.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/tower-conquest-game.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/tuerme-erobern-katzenspiel.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/tower-conquest-game.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-conquesta-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-conquete-tours.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/tuerme-erobern-katzenspiel.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/tower-conquest-game.html"/>
+  </url>
+  <url>
+    <loc>https://rauxagames.com/jogo-conquista-torres.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rauxagames.com/tower-conquest-game.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://rauxagames.com/joc-conquesta-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rauxagames.com/juego-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rauxagames.com/jeu-conquete-tours.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rauxagames.com/tuerme-erobern-katzenspiel.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rauxagames.com/jogo-conquista-torres.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rauxagames.com/tower-conquest-game.html"/>
   </url>
 </urlset>
