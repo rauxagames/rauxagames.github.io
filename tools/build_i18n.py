@@ -28,7 +28,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://rauxagames.com/"
-LASTMOD = "2026-12-12"
+LASTMOD = "2026-12-19"
 ROOT_LANG = "en"   # contingut estàtic de les pàgines x-default (coincideix amb el que veu Googlebot amb JS)
 EMAIL = "rauxa.antdefender@gmail.com"
 
